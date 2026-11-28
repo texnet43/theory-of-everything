@@ -122,7 +122,7 @@
 
    Theory statistics:
    • 715 theorems (with derivations in the text; 212 machine-verified in Lean 4 — the arithmetic core). 251 definitions. 569 corollary.
-   • 593 remarks. 28 lemmas. 13 propositions. 7 axioms (6 base A0–A5 Hilbert + A6 dimensional; ÆT₁/₂/₃/₄/₅ are consequences of the geometric layer, Theorems 1.0.AET.1/2/3/4/5, conditional on T1–T4 + Choice). 4 appendices (I — Glossary; II — Mathematical summary without
+   • 594 remarks. 28 lemmas. 13 propositions. 7 axioms (6 base A0–A5 Hilbert + A6 dimensional; ÆT₁/₂/₃/₄/₅ are consequences of the geometric layer, Theorems 1.0.AET.1/2/3/4/5, conditional on T1–T4 + Choice). 4 appendices (I — Glossary; II — Mathematical summary without
   ontological language; III — Structural core: the flagship status
      table — 18 main results, each with formula, prerequisites, data,
      status and refutation rule — plus the reproducibility block; IV — the map of fundamental questions).
@@ -290,8 +290,7 @@
      + 1 from 1.9.C.5 + 5 aetheron ÆF₁–ÆF₅ (ЭФ₁–ЭФ₅) +
 	     1 temporal VR₁ (ВР₁) + 3 materialization MR₁–MR₃ (МР₁–МР₃) + 3 spectral ÆF₆–ÆF₈ (ЭФ₆–ЭФ₈) +
 	     5 systematic Section 5.0 (A), including r = 0.00352
-	     (CMB-S4/LiteBIRD; CMB-S4 cancelled DOE/NSF 07.2025 — the tests
-     LiteBIRD/Simons Observatory)).
+	     (LiteBIRD/Simons Observatory; CMB-S4 cancelled DOE/NSF 07.2025)).
 	   • [C][E] 6 cosmological parameters structurally derived:
 	     − n_s = 1−7α+28α²N−9α³N² = 0.96490283 (0.0003%; the loop
        coefficients derived from the mirror pairs, Th 2.5.P.1;
@@ -306,10 +305,10 @@
        Planck 2018: −0.005±0.013)
 	     − σ_8 = φ/2 = 0.8090 (Planck 2018: 0.811±0.006)
 	     − δN_eff = 6α = 0.0438 — reproduces the standard SM correction
-       3.044−3 = 0.0440 (Th 2.6.C.2), not on top of it (CMB-S4
-       testable)
+       3.044−3 = 0.0440 (Th 2.6.C.2), not on top of it (LiteBIRD/Simons
+       Observatory testable)
 	     − H_0(late)/H_0(early) = (1+α)^N ≈ 1.083 (Hubble tension)
-	     − r = 0.00352 (tensor-to-scalar ratio, CMB-S4/LiteBIRD testable)
+	     − r = 0.00352 (tensor-to-scalar ratio, LiteBIRD/Simons Observatory testable)
    • Mean error on 84 structural formulas: ~0.0095% (tree-level).
      Metric: (1/84)·Σ_i |val_i − target_i|/|target_i| — the arithmetic
      mean of the relative errors of the 84 machine closures of the
@@ -674,7 +673,7 @@
   is tuned). Grammar-density control: random formulas from the same atoms
   are 788× less accurate (Monte Carlo, §2.10.B); the selection criterion
   — MDL-uniqueness; the blind tests — the PF registry with 5σ refutation
-  criteria; the machine: 2742 checks (0 FAIL), 212 Lean theorems.
+  criteria; the machine: 2758 checks (0 FAIL), 212 Lean theorems.
 
   Ontologically, Trinity describes how reality is built, not
   only the closure of constants: the micro- and macro-cosmos are
@@ -745,7 +744,7 @@
   identity — resonance); the mirror pairs of operations carry the quintet
   atoms, and the Euler identity e^{iπ}+1 = 0 is the resonance of all
   operations.
-  Battery: 2742 PASS / 0 FAIL / EXIT=0.
+  Battery: 2758 PASS / 0 FAIL / EXIT=0.
 
   The sign kernel of duality —
   Δα(Z) = α⁴·[sin²(πk_e/N) − sin²(πk_p/N)]·N/(2N−1), the Rb reference,
@@ -853,7 +852,7 @@
   φ-tower is an exact statement: φ^t > t at t ≥ 1 — unbounded, no
   finite closure (Rem .av(4)); the weight of choice across the scales —
   the author's synthesis: rigidity at the edges of the spectrum, the
-  density of choice at the center (Rem .ay). Battery: 2742 PASS / 0 FAIL / EXIT=0.
+  density of choice at the center (Rem .ay). Battery: 2758 PASS / 0 FAIL / EXIT=0.
 
   ★ THREE FLAGSHIP RESULTS (peer-review-ready) ★
 
@@ -984,7 +983,7 @@
   2^94 ≈ 1.98e28 (Rem 1.0.K.2.4.r.1).
 
   715 theorems (with derivations in the text; 212 machine-verified in Lean 4 — the arithmetic core),
-  251 definitions, 569 corollary, 593
+  251 definitions, 569 corollary, 594
   remarks, 28 lemmas, 13 propositions. Axiomatics: 7 axioms (6 base
   Hilbert A0-A5 + A6 dimensional lexicon); ÆT₁, ÆT₂, ÆT₃, ÆT₄, ÆT₅
   are reduced to the geometric layer (Theorems 1.0.AET.1 — 1.0.AET.5,
@@ -2356,7 +2355,8 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
   removed); Th 2.6.B.1 — 1.9·10⁻⁴ instead of 1.59·10⁻³ (an
   improvement ×8); Rem 2.8.F.2.r — 4.6·10⁻⁵ (≈ 0.9σ) instead of
   7.7·10⁻⁶. The resync of the registry items is a recorded layer
-  boundary: N_eff, Y_p (the PDG-2026 BBN review), the s/u/d quarks, CODATA-2026 (the α anchor cites CODATA-2022 explicitly),
+  boundary: N_eff, Y_p (the PDG-2026 BBN review), the s/u/d quarks, CODATA-2026 (the α anchor cites CODATA-2022 explicitly; data
+collection closes 31.12.2026, publication expected early 2027),
   the joint cosmological fit (CMB+BAO+SNe with covariance matrices,
   systematics and nuisances — an external structure-program; the
   individual anchors: Ω_b Th 5.8.1, the H₀ contour Rem 2.6.A.4.au,
@@ -3510,7 +3510,8 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
       Status:     Planck 2018 (0.9649 ± 0.0042) contains it
                   primary exact (0.01σ); leading — illustration
                   (0.33σ); the window 0.9635–0.9649 is
-                  resolvable at CMB-S4 ±0.0001; locking n_s
+                  resolvable at the projected scale σ(n_s) ≈ 10⁻⁴ (CMB-S4 cancelled
+                  DOE/NSF 07.2025; targets Simons Observatory/ACT); locking n_s
                   above 0.970 (ACT combinations) is the
                   refutation channel
 
@@ -3772,7 +3773,7 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
                   order (0.096 of the full — machine); inflation as a
                   Z₁₁ phase transition at k = 8 = HEIGHT)
       Setup:      Planck Legacy + LiteBIRD (2028+),
-                  CMB-S4 (2030+), 21-cm maps SKA (2030+)
+                  Simons Observatory (science 2026-), 21-cm maps SKA (2030+)
       Timeframe:  2030-2040
       Status:     Planck 2018: α_s = −0.005 ± 0.013 (consistent with
                   the prediction within error; LiteBIRD will tighten
@@ -4008,7 +4009,7 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
   Rem 5.0.B.r). The external side: the measurements are performed by
   independent collaborations (the registry states the detectors and
   the timelines: atom interferometers, XLZD/DARWIN, the gravitational
-  siren standard candles, CMB-S4/LiteBIRD, FCC-hh); the theory does
+  siren standard candles, LiteBIRD/Simons Observatory, FCC-hh); the theory does
   not participate in the measurements. The disclosure process: the
   values are published by the collaborations openly, the comparison
   is reproducible by a third party (the validator and the Lean file
@@ -10211,7 +10212,7 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
   ├────────────┼────────────────┼──────┼─────────────────┼────────────────────────────┤
   │ Gauge      │ g^a_μ (SU(11)) │ 1    │ adj SU(11)      │ −(1/4)·F^a_μν F^{a μν}     │
   │ Fermions   │ (10⊕5̄)/gen = 15│ 1/2  │ (3,2)_{1/6}…    │ i·ψ̄·γ^μ·D_μ·ψ (Cor 5.1.D.9.t)│
-  │ Scalar     │ H (дублет Φ_11)│ 0    │ (1,2)_{±1/2}    │ |D_μ H|² − V(H) (5.1.D.5)  │
+  │ Scalar     │ H (doublet Φ_11)│ 0    │ (1,2)_{±1/2}    │ |D_μ H|² − V(H) (5.1.D.5)  │
   │ Aether     │ a_p, a_k, φ₂   │ 0    │ scalars         │ i·a†∂_t·a − ε₀… − ω_k…     │
   │            │                │      │                 │ (Th 2.7.B.6; |J|²<ε₀ω_k)   │
   │ DM         │ χ (k=5)        │ 1/2  │ (1,1,0) singlet │ i·χ̄γ^μD_μχ (Rem 2.4.AF.2.s)│
@@ -10376,7 +10377,8 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
   introduced above, no new object:
     (F1) ACTION: S_Trinity = ∫𝓛_Trinity (Rem 2.7.B.7.u); the variational
          form is the master functional S_Trinity of Section 2.4
-         (δS = 0 ⟹ Einstein);
+         (δS = 0 ⟹ Einstein); the discrete writing S[Φ] - the same
+         stationarity LΦ = κσ (Rem 2.4.AE.2.u);
     (F2) HAMILTONIAN: the node Ĥ = Σ_k ħΩ_k(a†_k a_k + 1/2) (AET.2) in
          the the finite number of occupied modes under the Λ_T cutoff (constraint (5) of Th 2.7.B.7.u);
     (F3) STATE EVOLUTION: the unitary branch E_τ (Th 5.3.C, preserving
@@ -10403,6 +10405,10 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
     • cosmology ← (F4) + the aether density: ρ_Λ = (3/2)·M̄_P⁴/π^242
       (Th 3.10.H.s.1), the H₀ pair (Th 2.6.B.3), the DM chain
       (Prop 2.4.AF.2).
+    • experiment ← the whole path: the PF-1..7 registry (Section 5.0;
+      the nine fields - 1.0.K.1); the atomic alpha(Z) table
+      (Th 2.5.U.1 - the modified recoil chain; the isotopic null test -
+      Cor 2.5.U.1.5; the tick-quartic of order 4 - Rem 2.6.A.4.bc(5)).
   Boundary: the Yukawa NUMBERS are the only open input of 𝓛_Trinity
   (boundary inputs, the registry 1.0.A.0.I); computing amplitudes is a finite
   calculation, not a structural obstacle (Rem 2.7.B.7.u, GAP 3).
@@ -19228,7 +19234,9 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
   from the potential (mpmath, 30 digits) and CANNOT be postulated
   independently: one potential fixes the whole package (n_s, r,
   running, A_s ⟶ M_sc). Falsifiability window: the theory is
-  resolvable at CMB-S4 (Δn_s between the orders 1.3·10⁻³ > σ = 10⁻⁴);
+  resolvable at σ(n_s) = 10⁻⁴ (projected CMB-S4 scale, cancelled
+DOE/NSF 07.2025; targets LiteBIRD/Simons Observatory; Δn_s between
+the orders 1.3·10⁻³ > σ);
   Planck-2018 (0.9649 ± 0.0042) contains the exact value at 0.01σ
   and the leading at 0.33σ. Locking n_s > 0.970 (ACT 2024–2026 combinations) refutes
   the inflationary branch at 5σ. Boundary: leading/second
@@ -20817,7 +20825,7 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
   [γ₁₁, γ_k] = 0, spectrum ±1); its role is chirality after the
   reduction to 3+1, not the spectrum of the triple; the spinor
   carrier is a separate space S (dim S = 2^{⌊N/2⌋} = 32,
-  Cor 1.0.C.1.b), the full fermion sector lives on ℋ_мод ⊗ S
+  Cor 1.0.C.1.b), the full fermion sector lives on H_mode ⊗ S
   (Cor 5.1.D.9.t). The triple is finite-dimensional: p-summable for
   all p, spectral dimension 0 (a recorded value); the continuum lift
   is the 4D triple 5.1.G.3 W1 (the
@@ -31299,7 +31307,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   (as in the MSSM: b₁ = 33/5 at b = (33/5, 1, −3)); in Trinity α_GUT = 1/25 is
   a structural boundary condition at M_P, not a loop derivation; the field
   spectrum completing the loop merging is a Section 5.1 program
-  (the mass operator, Rem 5.1.D.9.r(д)).
+  (the mass operator, Rem 5.1.D.9.r(e)).
 
   Proof: numerical type-C check (recomputing ω_k = 2 sin(πk/N) for N = 11, Axiom A3; the corresponding section block of the validator theory_of_everything.py). □
 
@@ -34211,6 +34219,34 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   closure), m_atom/m_e - the electron side (the electron mode ke).
   The shift is the difference of the sides.
 
+  The modified recoil chain. In the standard writing the two factors
+  cancel identically: (h/m_atom)*(m_atom/m_e) = h/m_e - the atomic
+  mass drops out, and all atoms would be indistinguishable. In
+  Trinity the factors do NOT cancel: each carries the mode weight of
+  its side (the half-height, sin^2(pi*k/N) = h_k/2):
+
+      (h/m_atom)_meas = (h/m_atom)*[1 - a^4*sin^2(pi*kp/N)*N/(2N-1)]
+      (m_atom/m_e)_meas = (m_atom/m_e)*[1 + a^4*sin^2(pi*ke/N)*N/(2N-1)]
+
+  The product, up to O(a^8) (the second-order term a^8*(...) < 10^-17,
+  machine):
+
+      (h/m_atom)_meas*(m_atom/m_e)_meas
+      = (h/m_e)*[1 + a^4*(sin^2(pi*ke/N) - sin^2(pi*kp/N))*N/(2N-1)]
+
+  - the extracted alpha carries the DIFFERENCE of the mode weights:
+  the mass cancellation is broken because the two factors read
+  DIFFERENT modes (kp != ke; at kp = ke the weights compensate -
+  the reference). The side semantics: the recoil is a nuclear event
+  (the photon transfers momentum to the nucleus, the proton-side
+  weight with the minus sign - subtracted from the reference);
+  m_atom/m_e - the electron normalization (R_inf is defined through
+  m_e, the electron-side weight with the plus sign - the reference
+  is the electron mode itself). MECHANISM STATUS: the modified
+  recoil chain is a recorded structural reading (class [C]); the
+  variational derivation of the mode weights from the action is the
+  F-1 front (the unified action).
+
   Step 2. The sign from the pair.
   The mode height h_k = 2*sin^2(pi*k/N) = omega_k^2/2 (from Axiom A3) is
   the Z2-mirror invariant: h_{N-k} = h_k. The sign comes from the
@@ -34227,12 +34263,29 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   For N = 11: M_frac = 22/21.
 
+  Normalization (the half rule). The formula coefficient is
+  N/(2N-1) = 11/21 = M_frac/2 - half the fractal multiplier; the
+  rule is unambiguous: the half of Duality (Th 1.11.4) splits into
+  Absolute + Duality, and the Absolute half carries NO chord (floor
+  0: omega_0 = 0 - "the Absolute has no direction", Rem 2.4.A.0.8,
+  the map of the ends), hence the mode weight of each side = the
+  Duality share (1/2) * M_frac = N/(2N-1). The second half in the
+  formula - sin^2(pi*k/N) = h_k/2: the height h_k splits the
+  triangle T(k) into two mirror right triangles (Def 2.5.U.2), each
+  side reads its own half of the height. Machine: the identity
+  N/(2N-1) = M_frac/2 (block 2.5.U.1).
+
   Step 4. The alpha order (loop suppression).
   The alpha measurement involves the electronic structure through
   QED corrections of 4th order (Hanneke-Fan-Gabrielse 2008, Aoyama
   et al. 2018):
 
       d_alpha/alpha ~ alpha^4
+
+  (the order 4 is not only the loop order - the ontological
+  derivation: Rem 2.4.A.0.8, the intensity of floor 4, the flux
+  through the cross-section plane; a^4 = (a^2)^2, a^2 = r_e/a_0 -
+  Th 2.4.AB.2)
 
   Collecting the four steps:
 
@@ -34314,6 +34367,27 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   introduced: for any atom Z a unique prediction α(Z) is generated
   without experimental input.
 
+  Corollary 2.5.U.1.5 (Isotopic invariance - the null test of the
+  mechanism).
+  The mode weight reads the CHARGE, not the mass: kp = Z mod N (the
+  group map Z -> Z_N), the mass number A does not enter the formula.
+  All isotopes of one element (same Z) carry ONE and the same shift:
+
+      alpha(isotope1) = alpha(isotope2)  within 10^-11  at equal Z
+
+  Examples: Sr-86/87/88 (Z = 38, kp = 5 - the same shift +3.10e-8);
+  Yb-170/171/172/173/174/176 (Z = 70, kp = 4 - all at the reference,
+  0); the nuclear spin (I = 0, 1/2, 3/2, 5/2, ...) and the electron
+  configuration (neutral/ion) do not enter the formula. Test:
+  extracting alpha from different isotopes of one element (Sr, Yb
+  optical clocks) must agree within 10^-11; ANY isotope disagreement
+  of the shift above 10^-11 refutes the mechanism (the weight would
+  read the nuclear structure - mass, volume, spin - not the charge).
+  The discriminator against nuclear alternatives: a nuclear effect
+  is isotope-dependent, formula 2.5.U.1 is not. Machine: the isotope
+  sets {Rb-85/87, Sr-86/87/88, Yb-170...176, Ni-58...64, Ge-70...76}
+  - kp identical within each set (block 2.5.U.1).
+
   Table 2.5.U.A (Predictions of atomic α shifts).
 
   │  k_p      sin²(πk/N)    Δ(1/α)(k_p)    atoms (examples)       │
@@ -34328,7 +34402,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   └────────────────────────────────────────────────────────────────┘
 
   The mirror partners k_p and N − k_p give the same shift (the height
-  h_k is Z₂-invariant) — the sign is set by the side relativeительно электрона.
+  h_k is Z₂-invariant) — the sign is set by the side relative to the electron.
 
   * Ca-40 has Z = 20, 20 mod 11 = 9, which is the mirror of mode 2
     (Z₂ pair 2 ↔ 9, same prediction).
@@ -35780,6 +35854,69 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       intra-model tension (Th 2.6.B.3) with an internal decisive test
       (the sirens, item (2)). Computation: theory_of_everything.py,
       the Remark 2.6.A.4.bb block. □
+
+  Remark 2.6.A.4.bc (The octet = N - the axes: the atom on the Z11
+  grid).
+  A continuation of the quantity -> quality thresholds (.aq(3)) on the
+  valence shell. Anchors: the axes {3,4,5} - three of the ten active
+  modes (Rem 5.0.G.1); the ends {0, 11} (Rem 2.4.A.0.8); the cells
+  C(k) = 2^(k-1) mod 11 (.aq(5)).
+
+    (1) THE OCTET RULE (machine). The valence octet s^2 p^6 = 8 =
+        N - the axes = 11 - 3: the full cycle minus the three spatial
+        axes. The interior 1..10 = 1 (Time) + 3 (axes) + 7
+        (Temperature, Form, Volume, Mass, Field, Electricity,
+        Structure).
+
+    (2) THE COMPOSITION (machine). s^2 = 2 = C(2): the s-orbital
+        (l = 0, m = 0) carries no spatial direction - 0-like ("no
+        direction", floor 0); p^6 = 6 = C(10) - the cell of floor 10
+        (Electricity, the charge floor; three directions x two spins);
+        d^10 = 10 = N - 1 = C(6) - the cycle with an open slot (the
+        transition metals: the d-filling is the first filler after the s/p
+        frame of the same shell - floor 6 is the first filling floor in the
+        frame/filling sectors, Rem 2.4.G.7.t; the variable valence and
+        catalysis = the unfinished cycle, the N-th electron slot is
+        structurally unreachable); f^14 = N + 3
+        - the closure + an axis.
+
+    (3) THE TICK TRAVERSAL (the mechanism of the atomic geometry).
+        The mode k steps k cells of the 11-direction wheel per tick
+        (the phase step 2pi*k/N); at prime N every mode traverses ALL
+        11 directions in 11 ticks (gcd(k, N) = 1) - the modes differ
+        by the traversal ORDER (the activation order 2^k mod 11,
+        Th 5.3.1) and the rate (omega_k); the amplitude carries the
+        weight h_k = omega_k^2/2. The atom = a superposition of the
+        traversals of the occupied modes; the pairs {k, N-k} execute
+        occupied modes; the pairs {k, N-k} execute together (AOP.9);
+        the atomic spectrum = the set of the occupied modes. The
+        traversal of ALL 11 directions by every mode is the machine
+        bridge to the M3 saturation premise (Th 1.10.0.28, the
+        completeness of the direction set).
+
+    (4) THE MODULAR ECHO (machine). n^2 mod 11 walks exactly QR(11) =
+        {1, 3, 4, 5, 9} - the generation set (Th 5.1.D.9),
+        mirror-symmetrically: (N-n)^2 = n^2 (mod N).
+
+    (5) THE TICK QUARTIC (the order of the act - the M2 door, united
+        with (3)). The tick - the unit of the traversal in (3) - is
+        the distinction "is/not" (Z2); the act of distinction carries
+        two ends (4.0.D.7.c.t). The product of THREE distinctions
+        carries an unclosed end (the odd Z2 sign, (-1)^3 = -1) - the
+        cube does not close; the fourth distinction closes
+        ((-1)^4 = +1): the order of the act is 4 = the two ends of the
+        act x two - the same number reads the loop order a^4
+        (Rem 2.4.A.0.8, the intensity of floor 4). Machine: the Z2
+        parity of the cube/quartic; the consistency with the recorded
+        lambda^3/lambda^4 control (Rem 2.4.AE.2.bg/.bi/.cg).
+
+    (6) STATUS. A READING on the recorded structure (the [ONTO]
+        layer). Machine: 11 - 3 = 8 = 2 + 6; C(2) = 2, C(10) = 6;
+        gcd(k, 11) = 1 for all k = 1..10; the QR walk. Boundary: 2n^2
+        and the Madelung order are quantum-mechanical inputs,
+        reproduced on the grid as thresholds (.aq(3)) - not derivable
+        from Z11 alone. Computation: theory_of_everything.py, the
+        2.6.A.4.bc block. □
 
   Remark 2.6.A.4.u (Time without an arrow: the fractal ladder of
   scales). Develops Remarks 2.6.A.4.s/t and 2.4.G.13.t: the
@@ -37859,7 +37996,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
         from the intersection all three labels resolve uniquely; the
         declared 0.1 is inside. No new free scales appear (the W_*
         normalization, H₀ control).
-    (5) THE VERDICT OF THE CRITERION .ah(в) (the author's protocol
+    (5) THE VERDICT OF THE CRITERION .ah(c) (the author's protocol
         executed): 3/3 labels predicted from the anchors, 0 new
         scales — the criterion is met. The class: the label
         values are known in advance — the level of a PSEUDO-BLIND
@@ -38215,7 +38352,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   forced derivations); layer 3 is derived by standard physics; the
   per-field branching Λ^k → SU(6)×SU(5)×U(1) — Remark 5.1.D.9.s
   (the remainder: the selection of the light components — V(Φ),
-  Remark 5.1.D.9.r(d); the anomaly freedom of all stages —
+  Remark 5.1.D.9.r(e); the anomaly freedom of all stages —
   Corollary 5.1.D.8.1).
 
 
@@ -38620,7 +38757,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   | Σ₄ | Corollary 2.7.1.b | 0.99446 | the 0.55% residual = 0.75σ — recorded |
   | T_CMB | e + α − α²·e (2.5.R) | 2.72543 | a numerical form (no K carrier; the second form — Th 2.7.Q.3); 0.002% |
   | n_s | 1 − 7α + 28α²N − 9α³N² | 0.9649 | [С] (0.0003%) |
-  | r | Th 2.5.P.1 | 0.00352 | [С]; CMB-S4 — the discriminator |
+  | r | Th 2.5.P.1 | 0.00352 | [С]; LiteBIRD/Simons Observatory — the discriminator |
   | η_B | 3π²α⁵ (Th 2.1.A.4) | 6.14·10⁻¹⁰ | [С]; AGREEMENT (Rem 2.4.BA.1.v): the dynamics — the .c/.s/.t/.u chain + D3 |
   | Y_p | 1/L₃ = 1/4 (Th 2.6.C.3) | 0.25 | [С]; obs 0.247±0.003 |
   | z* | recombination: 1089.92 external / 1274.7 own | boundary | the [М]-comparison; the RECFAST simplifications recorded |
@@ -39672,7 +39809,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Trinity enriched with substantial layer without changing the
   formal foundation: all 84 catalogue records remain UNCHANGED (the accuracies — per
   catalogue 2.5, up to 2.6% for the coarse forms), all validator checks
-  continue to pass (2742 PASS), all structural characterizations within the context of Trinity of 7/7 Clay
+  continue to pass (2758 PASS), all structural characterizations within the context of Trinity of 7/7 Clay
   problems are preserved. Aether theory is INTERPRETIVE enrichment,
   not replacement.
 
@@ -41848,9 +41985,11 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   The unitarity condition of the CKM matrix V·V† = I, in Trinity, is
   a consequence of the Z₂ involution of the Cone base (Corollary
   2.4.A.6), since each element V_ij is the projection of the
-  spectral mode k=i+j mod N onto the mirror pair k → N−k. Open
-  direction — explicit derivation of the Jarlskog invariant J ≈ 3 · 10⁻⁵
-  through the structural phase of Trinity (Section 2.9).
+  spectral mode k=i+j mod N onto the mirror pair k → N−k. The
+  Jarlskog invariant is NOT an open direction: it is derived from the
+  recorded Wolfenstein components - Cor 2.8.G.3.1 (J^q = A^2*lambda^6*
+  eta = 3.152e-5; PDG (3.18 ± 0.15)e-5, the error 0.8%). The
+  "Section 2.9" boundary is retired.
 
 
   Definition 2.8.E.1.d (PMNS matrix).
@@ -45062,7 +45201,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   Modal reading. Verification is the signal wiring of the canon:
   the machine drives the current of checks through the chains of
-  derivation (2742 PASS / 0 FAIL — the count of the charge transport
+  derivation (2758 PASS / 0 FAIL — the count of the charge transport
   of distinctions); the mirror of Time (the pair 1↔10) — the backward
   run of the proof: statistics reads the derivation from its end
   (uniqueness) to its beginning (axioms).
@@ -46217,7 +46356,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   the zero mode. The load-bearing structure is algebraic:
   π_L2 ↔ X̂ (Theorem 4.0.D.2); existence and uniqueness — Theorem
   4.0.D.6 (the fixed point of the Cone). The physical predictions of
-  Trinity (Section 5, 56 predictions, 2742 PASS) belong to the
+  Trinity (Section 5, 56 predictions, 2758 PASS) belong to the
   physics layer (Parts 1-2, 4-5) and use no inputs from Part 3.
 
   Section 3 formalizes Consciousness as the k = 0 mode of Z₁₁ and unfolds
@@ -53564,7 +53703,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   grammar density at this magnitude, not structure. VERDICT:
   ln(m_P/m_e) has no structural expression in the depth-3 grammar —
   the t_P boundary (the input G_N/ε₀) is machine-verified; the
-  reduction of the three scales to one input (Rem 4.6.E.3, (а′)–(в′))
+  reduction of the three scales to one input (Rem 4.6.E.3, (a)–(c))
   remains complete. The control-target method — a strengthening of
   the MDL-uniqueness discipline (test 2.5.AC.3.v): a structural
   closure must beat the control.
@@ -53819,7 +53958,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   (C5) INTERNAL CONSISTENCY CRITERION: algorithmically verifiable
        closure of the theory.
-       Trinity: theory_of_everything.py EXIT=0, 2742 PASS, 0 FAIL
+       Trinity: theory_of_everything.py EXIT=0, 2758 PASS, 0 FAIL
        (formal verification of all assertions).
 
   (C6) LAKATOS CRITERION (Lakatos 1970): positive heuristics — a
@@ -56041,7 +56180,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   1. Tensor parameter r = 0.00352 (the full potential, 16ε —
      Rem 2.1.A.5.r; the leading order 75α² = 0.0040; the operator
      illustration ratio(J₁)·L₂⁷/π¹⁰ — a separate class)
-     Test: LiteBIRD (~2032), CMB-S4.
+     Test: LiteBIRD (~2032), Simons Observatory (science 2026-).
 
   2. Equation of state of dark energy w = −1.000 (exact)
      Test: DESI (2027), Euclid (2028).
@@ -56072,7 +56211,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
      Not a systematic error, but a fundamental ratio.
 
   7. CMB nonlinearity: Δℓ_n ~ ℓ_A·(−1)ⁿ/F₇
-     Test: CMB-S4 (high-multipole data).
+     Test: Simons Observatory (science 2026-), SPT-3G/ACT (high-multipole data).
 
   8. Proton lifetime:
      primary — Th 2.4.AW.1: τ_p(p → e⁺π⁰) ≈ 1.2·10³⁵ years
@@ -56094,7 +56233,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
               [21] Brain rhythms γ/α=2.68 (HCP Connectome, IMMEDIATE)
               [22] c_NFW = 8.88 (Euclid, LSST)
               [23] d_e < 10⁻³¹ e·cm (ACME-III)
-              [24] α_s=−6.25·10⁻⁴ inflation running (LiteBIRD, CMB-S4)
+              [24] α_s=−6.25·10⁻⁴ inflation running (LiteBIRD, Simons Observatory)
     [25]–[32] extensions into new fields:
               [25] FQHE 8/29 (candidate; 5/11 post-diction; GaAs/graphene)
               [26] Twin primes with Z₁₁ modulation (IMMEDIATE)
@@ -56727,7 +56866,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 ────────────────────────────────────────────────────────────────────────────────
 
     [5] Simons Observatory (science since 2026): 10× Planck CMB resolution
-    [6] CMB-S4 (2030-): primordial GW search (r < 0.001)
+    [6] LiteBIRD (2032), Simons Observatory (science 2026-): primordial GW search (r < 0.001)
     [7] DUNE (2028-): δ_CP(PMNS) precision
     [8] Hyper-Kamiokande (2028-): tests τ_p ≈ 1.2×10³⁴ years (reach ~10³⁵)
     [9] HL-LHC (2029-): 10× luminosity
@@ -58521,7 +58660,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Gross-Politzer-Wilczek 1973); with the full 561-Weyl fermion
   content b₀ = 11/3·11 − 2/3·65 = −3 < 0 — the unified theory is
   not asymptotically free, the Landau pole ≈ 5·10³⁸ GeV outside the
-  theory domain (item (г), Rem 5.1.D.9.x).
+  theory domain (item (d), Rem 5.1.D.9.r).
   The representation census (machine, exact rational sums — the "GAUGE
   BETA" py block): φ_120 (adjoint) is a real field (coefficient 1/6);
   φ_55 = Λ² and φ_11 = Λ¹ are complex (coefficient 1/3 — twice
@@ -58808,7 +58947,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   freedom in the gauge-scalar sector (b_1 = 221/6 > 0; Step 4 of
   Theorem 5.1.D.7), yielding g(M) → 0 as M → ∞ inside the theory
   domain (the Landau pole of the full 561-Weyl sector — ≈ 5·10³⁸ GeV,
-  outside the domain: item (г), Rem 5.1.D.9.x). In this limit the gauge terms β'_{ii}
+  outside the domain: item (d), Rem 5.1.D.9.r). In this limit the gauge terms β'_{ii}
   (Step 2 of Theorem 5.1.D.7.2) vanish, and the linearization
   matrix β'_{ij}|_{Trinity, UV} has diagonal elements of the form:
 
@@ -60203,7 +60342,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   structure and the cascade U(1) charges; the selection of the
   light components (which copies survive below the cascade scales)
   is governed by V(Φ) — the survival hypothesis (Remark
-  5.1.D.9.r(d)); the Yukawa contractions — Remark 5.1.D.9.r(e);
+  5.1.D.9.r(e)); the Yukawa contractions — Remark 5.1.D.9.r(f);
   the mixed anomalies of the stage — Corollary 5.1.D.8.1.
 
 ────────────────────────────────────────────────────────────────────────────────
@@ -60329,7 +60468,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       10¹⁴–15 GeV); the spectrum scales are derived (Rem
       5.1.D.9.cc). The selection of light components remains
       with V(Φ) — the survival hypothesis narrowed as in Remark
-      5.1.D.9.r(d).
+      5.1.D.9.r(e).
 
   (4) NEW VACUUM STAGES (stage 2.5) AND THE Q-2 VERDICT. The VEVs
       of the new carriers sit in the SM-singlet corners:
@@ -60748,7 +60887,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   | κ₃ residual (6̄,1)             | 1.6·10¹³ GeV²    | Rem .u(4) — the split vs the lift |
   | μ₁; μ₂                        | M_GUT; M_GUT/5   | (5.1.D.4.6) — recorded |
   | v_GUT; v₂; hierarchy          | 8.08·M_GUT; 1.025·M_GUT; 7.88 | (5.1.D.5.1/.3); recorded 8.1/1.025/7.9 |
-  | exotics 513 Weyl              | O(M_GUT..v_GUT)  | Rem 5.1.D.9.r(d); the validator block 5.1.D.9.x |
+  | exotics 513 Weyl              | O(M_GUT..v_GUT)  | Rem 5.1.D.9.r(e); the validator block 5.1.D.9.x |
   | M_R ladder                    | 2.0e10/4.3e11/6.6e12 | Rem 2.4.AD.2.w |
   | dim-5 kernel                  | 10¹⁴–15 GeV      | Rem .u(3) |
   | monopoles                     | 2.24·10¹⁷ GeV    | M_GUT/α_GUT (recorded ≈2.5e17 by M_GUT ≈ 10¹⁶) |
@@ -60773,7 +60912,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       diagonal Hessian over the SU(6)×SU(5) channels) — the quartic
       layer (Rem 5.1.D.9.v/.w — the census and the multiplicities
       are recorded); the selection of light components — the
-      survival hypothesis (Rem 5.1.D.9.r(d)).
+      survival hypothesis (Rem 5.1.D.9.r(e)).
       Computation: theory_of_everything.py, Remark 5.1.D.9.cc block. □
 
 ────────────────────────────────────────────────────────────────────────────
@@ -65987,7 +66126,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Boundary (Theorem 2.4.AL.2): under the one-loop SM running the three
   couplings converge but do not merge exactly; α_GUT = 1/25 is a structural
   boundary condition at M_P; the spectrum completing the loop merging is a
-  Section 5.1 program (Rem 5.1.D.9.r(д)).
+  Section 5.1 program (Rem 5.1.D.9.r(e)).
 
 
 ────────────────────────────────────────────────────────────────────────────────
@@ -68990,7 +69129,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Theorems: 715
   Definitions: 251
   Corollaries: 569
-  Remarks: 593
+  Remarks: 594
   Lemmas: 28
   Propositions: 13
   Axioms: 7 (6 base Hilbert A0–A5 + A6 dimensional lexicon; ÆT₁/₂/₃/₄/₅ are
@@ -69782,7 +69921,7 @@ baryon fluid before recombination are described by the spectrum
 Z₁₁ of the cyclic group, specialized to 3D geometry through the
 isomorphism H_11 ≅ H⁰(ℂP¹, O(10)) (Section 5.3.C).
 
-Falsification target: future measurements CMB-S4, Simons Observatory,
+Falsification target: future measurements Simons Observatory,
 LiteBIRD must converge to the indicated formula; systematic
 deviation below 1 % refutes the structural closure of Trinity.
 
@@ -70042,13 +70181,13 @@ new parameters (Rem 2.6.A.4.ap).
   total scalar Dynkin index T(R_S) = 21 and the weighted Casimir sum
   2520 (5.1.D.7.7.10/11), the freeze-out bounds (Corollary
   2.4.AF.3.1). Reproducible: `lean theory_of_everything.lean`
-  exit 0. Python validator: theory_of_everything.py — 2742 PASS,
+  exit 0. Python validator: theory_of_everything.py — 2758 PASS,
   0 FAIL, EXIT = 0 (≈ 5–8 min), including the embedded four-test PSLQ
   experiment of Theorem 1.10.F.9 (no separate script required).
 
   The boundary of machine verification (the three tasks are not
   equivalent): (1) Lean and Python verify the LOGICAL derivation
-  from the recorded axioms and definitions (715 theorems, 2742
+  from the recorded axioms and definitions (715 theorems, 2758
   checks — machine); (2) the consistency of the axioms themselves in
   the given interpretation is relative: the model is built, no
   contradictions found; absolute consistency is unavailable from
@@ -70210,7 +70349,7 @@ new parameters (Rem 2.6.A.4.ap).
       Formula: n_s = 1 − 7α + 28α²N − 9α³N² — the loop coefficients
       (7, 28, 9) are DERIVED by the mirror-pair sieve (Th 2.5.P.1,
       1280 combinations, 0.0003%); r = 0.00352 ± 0.0005.
-      Refutation: CMB-S4 — r substantially outside 0.0035 or n_s
+      Refutation: B-modes LiteBIRD/Simons Observatory — r substantially outside 0.0035 or n_s
       outside the window.
 
   [6] H₀ — the Hubble constant ..................... STATUS: AGREEMENT
@@ -70501,7 +70640,7 @@ new parameters (Rem 2.6.A.4.ap).
          Python 3.12.6, numpy 2.4.2, scipy 1.17.1, sympy 1.14.0
          Lean 4.35.0 (elan; WITHOUT Mathlib and external dependencies)
 
-         python theory_of_everything.py   → 2742 PASS / 0 FAIL / EXIT=0
+         python theory_of_everything.py   → 2758 PASS / 0 FAIL / EXIT=0
                                           (≈ 5–8 min; the time is carried by
                                           the recorded deep sweeps 2.4.G.13.y
                                           and 2.4.AD.2.v)

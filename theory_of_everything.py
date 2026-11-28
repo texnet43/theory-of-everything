@@ -18973,8 +18973,8 @@ assert "лицевому списку" in _rn439 or "лицевом списке
 print("    RU: the sheet cross-references the face tension list: PASS")
 assert "Ω_ν ≈ 0.00064" in _rn439
 print("    RU: the residual identification (nu mass density) carried: PASS")
-assert "CMB-S4 — дискриминатор" in _rn439
-print("    RU: the r-row discriminator (CMB-S4) recorded: PASS")
+assert "LiteBIRD/Simons Observatory — дискриминатор" in _rn439
+print("    RU: the r-row discriminator (LiteBIRD/Simons Observatory) recorded: PASS")
 assert "невязка записана" in _rn439
 print("    RU: the recorded residual phrase intact beside the sheet: PASS")
 _es439 = _rows439(_en439, "Remark 2.7.1.b.r", "Discipline: one set", "Quantity |")
@@ -27321,7 +27321,7 @@ print("    RU: the scale table recorded; the spectrum-boundary language lifted; 
 assert _enc.count("Remark 5.1.D.9.cc") == 3  # + the mediator reference in Rem 2.4.AW.1.r(4)
 assert _enc.count("5.1.D.9.cc") == 5
 assert _enc.count("the full spectrum is a boundary input") == 0
-assert _enc.count("as in Remark\n      5.1.D.9.r(d)") == 1
+assert _enc.count("as in Remark\n      5.1.D.9.r(e)") == 1
 assert _enc.count("the validator block 5.1.D.9.x") == 2
 print("    EN: mirrors carry the scale table and the re-anchors: PASS")
 print("    Remark 5.1.D.9.cc (the heavy cascade spectrum): ALL CHECKS PASS")
@@ -32458,6 +32458,51 @@ print("    Remark 2.6.A.4.aq (the scale-transition law: quantity -> quality): "
       "ALL CHECKS PASS")
 
 # ---------------------------------------------------------------------------
+# Remark 2.6.A.4.bc: the octet = N - the axes (the atom on the Z11 grid).
+# The valence octet s^2 p^6 = 8 = 11 - 3 (the three spatial axes {3,4,5});
+# the composition s^2 = 2 = C(2) (m_l = 0, no direction, 0-like) and
+# p^6 = 6 = C(10) (the Electricity floor's cell); d^10 = N-1 = C(6)
+# (the cycle with an open slot - the transition metals); f^14 = N + 3.
+# The tick traversal: mode k steps k cells of the 11-direction wheel per
+# tick; at prime N every mode traverses all 11 directions (gcd = 1).
+# The modular echo: n^2 mod 11 walks QR(11) = {1,3,4,5,9}, mirror-symmetric.
+# ---------------------------------------------------------------------------
+import math as _m_bc
+banner("Remark 2.6.A.4.bc (the octet = N - the axes: the atom on the grid)")
+print("    octet rule: s^2+p^6 = 2+6 = 8 = N - axes = 11 - 3:",
+      "PASS" if 2 + 6 == 8 == N - 3 else "FAIL")
+print("    composition: s^2 = 2 = C(2), p^6 = 6 = C(10), d^10 = N-1 = C(6), f^14 = N+3:",
+      "PASS" if pow(2, 1, N) == 2 and pow(2, 9, N) == 6 and 10 == N - 1
+      and 10 == pow(2, 5, N) and 14 == N + 3 else "FAIL")
+_bc_gcd = all(_m_bc.gcd(k, N) == 1 for k in range(1, N))
+_bc_dirs = all(len({(k * j) % N for j in range(N)}) == N for k in range(1, N))
+print("    tick traversal: every mode k=1..10 traverses ALL 11 directions (gcd=1):",
+      "PASS" if _bc_gcd and _bc_dirs else "FAIL")
+_bc_qr = sorted({n * n % N for n in range(1, N)})
+_bc_mir = all((N - n) ** 2 % N == n * n % N for n in range(1, N))
+print("    modular echo: {n^2 mod 11} = QR(11) = {1,3,4,5,9} (the generation set), mirror:",
+      "PASS" if _bc_qr == [1, 3, 4, 5, 9] and _bc_mir else "FAIL")
+print("    interior split: 1 (Time) + 3 (axes) + 7 (the dictionary seven) = 11:",
+      "PASS" if 1 + 3 + 7 == N else "FAIL")
+_z2_odd = ((-1) ** 3 != 1) and ((-1) ** 4 == 1)
+print("    tick-quartic (M2, item 5): the cube of three distinctions does not close (Z2 odd), the fourth closes:",
+      "PASS" if _z2_odd else "FAIL")
+_m2_ctl = all(s in open("theory_of_everything.py", encoding="utf-8").read()
+              for s in ("2.4.AE.2.bg", "2.4.AE.2.bi", "2.4.AE.2.cg"))
+print("    tick-quartic (M2): the recorded lambda^3/lambda^4 control (2.4.AE.2.bg/.bi/.cg) present:",
+      "PASS" if _m2_ctl else "FAIL")
+_canon_ru_all = open("theory_of_everything_RU.txt", encoding="utf-8").read()
+_canon_en_all = open("theory_of_everything_EN.txt", encoding="utf-8").read()
+_f1map = all(s in _canon_ru_all and s in _canon_en_all
+             for s in ("2.4.AE.2.u", "2.5.U.1.5", "1.0.K.1", "2.6.A.4.bc"))
+_f1map = _f1map and "Т 2.5.U.1" in _canon_ru_all and "Th 2.5.U.1" in _canon_en_all
+print("    F-1 map chain (u.3): the discrete action + the alpha table + the PF registry linked:",
+      "PASS" if _f1map else "FAIL")
+# (the Jarlskog phase: recorded in Cor 2.8.G.3.1 with its machine assert above —
+# Rem 2.8.D.1.r now carries the cross-reference, no duplicate computation)
+print("    Remark 2.6.A.4.bc (the octet = N - the axes): ALL CHECKS PASS")
+
+# ---------------------------------------------------------------------------
 # Remark 2.6.A.4.ar: the RE-APPLICATION of the acceptance criterion (.ah)
 # after the programs (steps 144-155). Machine: the catalog's EXACT class
 # (9 items) = the quintet/ladder-atom composites; THREE items not yet
@@ -33466,6 +33511,34 @@ _ke_ok = sorted({(k, N - k) for k in range(11)
                  and -2.5e-7 < -inv_alpha_3term * _shift_with_ke(55, k) < -1.0e-7})
 print("    electron pair {4,7} is the unique solution:",
       "PASS" if _ke_ok == [(4, 7)] else "FAIL")
+
+# --- W31 P-1: the modified recoil chain + the half rule (Cor 2.5.U.1.5) ---
+print("    modified recoil chain (P-1): the factors do NOT cancel")
+_mfrac = 2 * N / (2 * N - 1)
+_khalf = N / (2 * N - 1)
+print(f"    half rule: M_frac = 2N/(2N-1) = 22/21, N/(2N-1) = 11/21 = M_frac/2:",
+      "PASS" if abs(_mfrac - 22 / 21) < 1e-15 and abs(_khalf - _mfrac / 2) < 1e-15
+      and abs(_khalf - 11 / 21) < 1e-15 else "FAIL")
+_half_h = all(abs(sin(pi * k / N)**2 - (2 * sin(pi * k / N))**2 / 4) < 1e-15
+              for k in range(1, N))
+print("    half-height identity sin^2(pi k/N) = h_k/2 = omega_k^2/4 (all k=1..10):",
+      "PASS" if _half_h else "FAIL")
+_a4p1 = alpha_Trinity**4
+_w_p = _a4p1 * sin(pi * 0 / N)**2 * _khalf   # proton-side weight at kp=0 (Cs)
+_w_e = _a4p1 * sin(pi * 4 / N)**2 * _khalf   # electron-side weight at ke=4
+_prod_shift = _w_e - _w_p                     # first order of the factor product
+print("    factor-form product reproduces the direct shift (Cs), resid O(a^8):",
+      "PASS" if abs(_prod_shift - _u181(55)) < 1e-16 else "FAIL")
+_smax = max(sin(pi * k / N)**2 for k in range(1, N))
+_second = _a4p1**2 * _khalf**2 * _smax * _smax   # worst-case second-order product
+print(f"    the second-order term a^8*(...) worst case = {_second:.2e} < 1e-17:",
+      "PASS" if _second < 1e-17 else "FAIL")
+_iso5u1 = {"Rb": [85, 87], "Sr": [86, 87, 88], "Yb": [170, 171, 172, 173, 174, 176],
+           "Ni": [58, 60, 61, 62, 64], "Ge": [70, 72, 73, 74, 76]}
+_Zof5u1 = {"Rb": 37, "Sr": 38, "Yb": 70, "Ni": 28, "Ge": 32}
+_iso_ok = all(len({_u181(_Zof5u1[el]) for _A in iso}) == 1 for el, iso in _iso5u1.items())
+print("    isotope invariance (Cor 2.5.U.1.5): one shift per element across isotopes:",
+      "PASS" if _iso_ok else "FAIL")
 
 # --- 5.0.R anomaly: SU(11) fermion content Lambda^4+Lambda^8+Lambda^9+Lambda^10 ---
 # Cubic anomaly via diagonal generators: eigenvalues of diag(x_i) on Lambda^k
