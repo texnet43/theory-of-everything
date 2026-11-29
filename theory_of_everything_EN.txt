@@ -65,12 +65,15 @@
    4·V_cone·α*⁵ ≈ 1.1·10⁻⁶ ≪ 1, |T′(α₂)| = 4·V_cone·α₂⁵ ≈ 170 > 1):
        1/α = 137.035999160358812
    Agreement with the CODATA-2022 recommendation 137.035999177(21):
-   0.8σ. LKB-Rb 2020 (Morel et al., atom-interferometric determination
+   0.8σ. CODATA is a weighted combination of inputs that disagree
+   (the uncertainty expanded by the factor 2.5), not a single
+   experiment. LKB-Rb 2020 (Morel et al., atom-interferometric determination
    by recoil of rubidium-87 atoms): 137.035999206(11) — a recorded
-   4.2σ TENSION (0.33 ppb); Berkeley-Cs 2018 (Parker et al.,
+   4.15σ TENSION (0.333 ppb); Berkeley-Cs 2018 (Parker et al.,
    cesium-133): after the structural shift of Th 2.5.U.1 — a 0.39 ppb
-   residual. The discriminator of the recorded tension is ppt-level
-   atom clocks / interferometry (PF-1, mantissa 35881). This is a
+   residual. The discriminator of the recorded tension is atomic
+   clocks / interferometry at ≤ 67 ppt (PF-1: the 5σ discrimination
+   from Morel; the mantissa 35881 — a separate ppq-class goal). This is a
    closed-form value
    of 1/α with zero continuous parameters.
    ═══════════════════════════════════════════════════════════════════════
@@ -122,7 +125,7 @@
 
    Theory statistics:
    • 715 theorems (with derivations in the text; 212 machine-verified in Lean 4 — the arithmetic core). 251 definitions. 569 corollary.
-   • 594 remarks. 28 lemmas. 13 propositions. 7 axioms (6 base A0–A5 Hilbert + A6 dimensional; ÆT₁/₂/₃/₄/₅ are consequences of the geometric layer, Theorems 1.0.AET.1/2/3/4/5, conditional on T1–T4 + Choice). 4 appendices (I — Glossary; II — Mathematical summary without
+   • 595 remarks. 28 lemmas. 13 propositions. 7 axioms (6 base A0–A5 Hilbert + A6 dimensional; ÆT₁/₂/₃/₄/₅ are consequences of the geometric layer, Theorems 1.0.AET.1/2/3/4/5, conditional on T1–T4 + Choice). 4 appendices (I — Glossary; II — Mathematical summary without
   ontological language; III — Structural core: the flagship status
      table — 18 main results, each with formula, prerequisites, data,
      status and refutation rule — plus the reproducibility block; IV — the map of fundamental questions).
@@ -318,7 +321,7 @@
      scales (Λ_QCD = 207 MeV, 4.8%) are not part of it — in the
      validator that sector carries Λ_QCD/m_Z (0.011%).
      The fine-structure constant α is reproduced to 9 significant
-     digits (Theorem 2.4.A; 0.8σ vs CODATA-2022; LKB-Rb — the recorded 4.2σ tension) —
+     digits (Theorem 2.4.A; 0.8σ vs CODATA-2022; LKB-Rb — the recorded 4.15σ tension) —
      the flagship single result; the remaining constants are at
      the tree-structural precision stated above.
      Continuous free parameters: zero (zero adjustment is not zero
@@ -523,7 +526,10 @@
    • "Why N = 11?" — a global uniqueness theorem (Th 1.10.0.28,
      Step 2): the complete Heegner classification C2 (nine values,
      Baker–Stark) ∩ the K(R) table of C1 selects {11} among all
-     naturals; the K(3) → modes bridge — Lemma 1.10.0.28.m (a mode is
+     naturals (the canonical selector — N = 1+2·|Quintet|; d = |Q| = 5
+     is an algebraic invariant, Rem 1.10.0.r; C2, C1-C3, N²−1 = 5! =
+     120 and the 9/9 sieve are over-determined confirmations);
+     the K(3) → modes bridge — Lemma 1.10.0.28.m (a mode is
      a contact direction, (C1) follows from the definition of a mode
      and the completeness of the carrier); the measurable face of N —
      ω_k = 2sin(πk/N) and the N-dependent closures of the catalogue of
@@ -673,7 +679,7 @@
   is tuned). Grammar-density control: random formulas from the same atoms
   are 788× less accurate (Monte Carlo, §2.10.B); the selection criterion
   — MDL-uniqueness; the blind tests — the PF registry with 5σ refutation
-  criteria; the machine: 2758 checks (0 FAIL), 212 Lean theorems.
+  criteria; the machine: 2778 checks (0 FAIL), 212 Lean theorems.
 
   Ontologically, Trinity describes how reality is built, not
   only the closure of constants: the micro- and macro-cosmos are
@@ -744,7 +750,7 @@
   identity — resonance); the mirror pairs of operations carry the quintet
   atoms, and the Euler identity e^{iπ}+1 = 0 is the resonance of all
   operations.
-  Battery: 2758 PASS / 0 FAIL / EXIT=0.
+  Battery: 2778 PASS / 0 FAIL / EXIT=0.
 
   The sign kernel of duality —
   Δα(Z) = α⁴·[sin²(πk_e/N) − sin²(πk_p/N)]·N/(2N−1), the Rb reference,
@@ -852,7 +858,7 @@
   φ-tower is an exact statement: φ^t > t at t ≥ 1 — unbounded, no
   finite closure (Rem .av(4)); the weight of choice across the scales —
   the author's synthesis: rigidity at the edges of the spectrum, the
-  density of choice at the center (Rem .ay). Battery: 2758 PASS / 0 FAIL / EXIT=0.
+  density of choice at the center (Rem .ay). Battery: 2778 PASS / 0 FAIL / EXIT=0.
 
   ★ THREE FLAGSHIP RESULTS (peer-review-ready) ★
 
@@ -868,7 +874,7 @@
 
      gives 1/α at the 0.8σ level of CODATA-2022 (137.035999177(21)) —
      a closed form with zero tuning parameters; LKB-Rb 2020
-     (137.035999206(11)) is the recorded 4.2σ tension, the PF-1
+     (137.035999206(11)) is the recorded 4.15σ tension, the PF-1
      discriminator (mantissa 35881).
      The formula contains a one-sided 1-loop form
      1/α₁ = N·φ¹⁰/π² − e⁴·φ²/(π⁵·N) at 0.27 ppm (Remark 2.4.A.0.4).
@@ -983,7 +989,7 @@
   2^94 ≈ 1.98e28 (Rem 1.0.K.2.4.r.1).
 
   715 theorems (with derivations in the text; 212 machine-verified in Lean 4 — the arithmetic core),
-  251 definitions, 569 corollary, 594
+  251 definitions, 569 corollary, 595
   remarks, 28 lemmas, 13 propositions. Axiomatics: 7 axioms (6 base
   Hilbert A0-A5 + A6 dimensional lexicon); ÆT₁, ÆT₂, ÆT₃, ÆT₄, ÆT₅
   are reduced to the geometric layer (Theorems 1.0.AET.1 — 1.0.AET.5,
@@ -2005,7 +2011,10 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
        | T1–T4 (1.10.B) | the thermodynamic layer of geometry | DERIVED (not premises) | only O1–O4 + Choice (Th 1.10.D.2) | no own test — refuted through O1–O4 and Choice | through O1–O4 and Choice (no own test) |
 
        THE DEPENDENCE OF THE RESULTS ON THE LAYERS (six answers) — a single sheet, crossed with the
-       independence graph (Rem 1.10.2.9.g):
+       independence graph (Rem 1.10.2.9.g). The strict independence in the
+       sense of «a model without Ai» is not claimed; A0-A2 structurally
+       reproduce one another through the shared degree-2 invariant, they are
+       not logical consequences of one another (Th 0.1):
        (1) FROM A0–A2 ONLY (pure mathematics of the carrier): the
            spectral identities Σω_k^{2m} (Th 1.9.A.2), the root census
            of the balance polynomial (Lemmas 2.4.A.A/B/C — at a given
@@ -2304,7 +2313,7 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
   RG-dependence | verification method. The detailed statuses — the
   registry 1.0.A.0.I (the classes В/С/М/У/П) and R7 (Rem 1.0.A.0.R).
     α: dimensionless | Th 2.4.A (A4, the attracting root) — В/С |
-    1/α = 137.035999160358812 | 0.8σ vs CODATA-2022 (Morel 4.2σ
+    1/α = 137.035999160358812 | 0.8σ vs CODATA-2022 (Morel 4.15σ
     recorded) | the ladder α(k) = α(0)·μ^k (Rem 2.6.A.4.aj) | Δα(Z)
     Sr-clocks, the g-factor.
     sin²θ_W: dimensionless | sin(π/11)·3/(32√11)·φ⁷ (the Z₂-class
@@ -3891,8 +3900,9 @@ collection closes 31.12.2026, publication expected early 2027),
                    by precision thermometry
 
   The refutation criterion (see the Final statistics) is UNIFIED: ≥ 1
-  central prediction at > 5σ OR ≥ 14 of 56 checks at FDR-BH > 5σ
-  (the 25% control: 0.25·56 = 14, machine). «Central» = a layer-L1
+  central prediction at > 5σ OR ≥ 14 of 56 checks at > 5σ (the
+  preregistered quarter-of-the-registry rule: 0.25·56 = 14, machine;
+  a decision boundary, NOT a BH procedure). «Central» = a layer-L1
   prediction (the blind and decisive tests of the registry:
   PF-1..PF-5, PF-7; the central channels of Cor 5.0.A.5.1 (a)-(f);
   the top-5 of 5.0.P). Classification:
@@ -4001,6 +4011,18 @@ collection closes 31.12.2026, publication expected early 2027),
     <1%). The category of each of the 56 is stated in its registry
     row; the categories are NOT mixed when counting confirmations.
 
+  Three axes of the statuses (the vocabulary; the external classes
+  M/C/A/P/S ↔ the canon). Axis 1 — the rigor layer: L1 (blind) /
+  L2 (post-dictions) / L3 (structural and ontological readings).
+  Axis 2 — the origin of the number: the categories (A)-(D) above.
+  Axis 3 — the form of the record: EXACT / DERIVED / STRUCTURAL
+  FORM / ansatz / [ONTO]. The axes are orthogonal: a layer does not
+  transfer onto the origin or onto the form. The correspondence:
+  M — machine EXACT forms and Lean formalizations; C — conditional
+  consequences of the model (category (B)); A — a posteriori
+  reconstructions ((C)/(D), the whole catalogue 84 = L2); P — the
+  preregistered PFs; S — speculative correspondences (L3/[ONTO]).
+
   THE BLIND PROTOCOL (the organizational layer). The fixation before
   the measurement is carried by the canon itself: the formulas, the
   criteria, the tolerances and the (A)-(D) categories are recorded
@@ -4020,8 +4042,10 @@ collection closes 31.12.2026, publication expected early 2027),
 
   STATISTICAL FRAGILITY. The theory is considered refuted if ≥ 1 central
   prediction (layer L1) yields > 5σ deviation OR ≥ 14 of 56
-  experimental tests yield > 5σ deviation (FDR-control 25%, stricter
-  than the standard 1-of-8 Popper criterion). This reflects the joint
+  experimental tests yield > 5σ deviation — the preregistered
+  quarter-of-the-registry rule (the 0.25 quota: 56·0.25 = 14; a
+  decision boundary, not a BH threshold), stricter than the standard
+  1-of-8 Popper criterion. This reflects the joint
   statistical correlation of all predictions through the unified
   Z₁₁ core.
 
@@ -4045,7 +4069,7 @@ collection closes 31.12.2026, publication expected early 2027),
   decisive tests of the blind subgroup: the nearest horizons
   (PF-2 — 2025–2027, PF-1 — 2026–2030), each carries the 5σ
   discrimination of Trinity against the alternative (PF-1 — the
-  mantissa digits 35881 at ppt accuracy; PF-2 — the sign and
+  center 137.035999160359 against Morel 137.035999206 at ≤ 67 ppt; PF-2 — the sign and
   magnitude of Δα(Sr−Cs)), and both are fixed before the
   measurements: the values, the windows, the thresholds and the
   falsification conditions — in this record; the public fixation —
@@ -4064,16 +4088,31 @@ collection closes 31.12.2026, publication expected early 2027),
          Detector:         next-generation atomic interferometry
                            Berkeley/LKB (ppt-level)
          Timeline:         2026-2030
-         5σ-discrimination: digits 13-17 of the mantissa (35881).
-                           Recorded tension: LKB-Rb 2020 measured ...206(11)
-                           — 4.2σ from the prediction
-                           (the value is fixed before
+         5σ-discrimination: two hypotheses before the data —
+                           H_T = 137.035999160359 and
+                           H_M = 137.035999206(11) (Morel); the gap
+                           0.333 ppb; the 5σ discrimination ↔ a total
+                           relative uncertainty ≤ 67 ppt (the
+                           engineering target ~20 ppt — the margin for
+                           the systematics budget). Recorded tension:
+                           LKB-Rb 2020 measured ...206(11) — 4.15σ from
+                           the prediction (the value is fixed before
                            the experiment)
-         Confirmation:     next mantissa digits = 35881 at ppt precision
-         Falsification:    a ppt-level measurement of the Rb-87
-                           reference gives a mantissa other than 35881
-                           (including ...206 — then Theorem 2.4.A in the
-                           self-consistent reading is refuted)
+         Confirmation:     a ≤ 67 ppt-level measurement converges to
+                           the center 137.035999160359, not to Morel (the
+                           mantissa ...35881 — a separate ppq-class
+                           goal, 10⁻¹⁵–10⁻¹⁷ relative precision,
+                           outside the 5σ discriminator)
+         Falsification:    a ≤ 67 ppt-level measurement gives a center
+                           away from 137.035999160359 (including ...206 —
+                           then Theorem 2.4.A in the self-consistent
+                           reading is refuted)
+         Metrology:        the primary observable is h/m(Rb-87);
+                           the conversion to 1/α: α² = 2R∞·(h/m_Rb)·
+                           (m_Rb/m_e)/c with the inputs Ar(Rb), Ar(e),
+                           R∞ and the full covariance matrix; the
+                           rounding rule and the significant digits —
+                           before the data
          Atomic shifts — PF-2 (Th 2.5.U.1): the structural DIFFERENCE
                            Rb↔Cs −1.684·10⁻⁷ (measured −1.60·10⁻⁷ — the
                            Berkeley-Cs/LKB-Rb tension is explained by the
@@ -4083,22 +4122,42 @@ collection closes 31.12.2026, publication expected early 2027),
                            (the residual is recorded); the PF-1 falsification
                            target is the Rb-87 reference only.
 
-  PF-2. Atom dependence of the fine structure, Sr-87 ↔ Cs-133
+  PF-2. Atom dependence of the fine structure: Sr-87 against Rb-87
+         (PRIMARY); the composite Sr-Cs (SECONDARY)
          Prediction:       Δα(Sr)/α = α⁴·[sin²(4π/N) − sin²(5π/N)]·N/(2N−1)
                            (Theorem 2.5.U.1; k_e = 4, k_p(Sr) = 5);
-                           1/α(Sr)−1/α(Rb) = +3.10·10⁻⁸; 1/α(Cs)−1/α(Rb) = −1.684·10⁻⁷; recoil observable:
-                           1/α(Sr) − 1/α(Cs) = +1.99·10⁻⁷
+                           PRIMARY: 1/α(Sr)−1/α(Rb) = +3.10·10⁻⁸
+                           (the recoil observable h/m(Sr); the Rb shift = 0);
+                           SECONDARY (composite): 1/α(Sr) − 1/α(Cs) =
+                           +1.99·10⁻⁷ = +3.10·10⁻⁸ (the new Sr−Rb part)
+                           + 1.684·10⁻⁷ (the known Rb−Cs part — the
+                           Berkeley-Cs/LKB-Rb tension; the decomposition
+                           machine)
          Detector:         atom-interferometric photon recoil in
                            Sr-87 (NIST/JILA); Sr-Cs clock comparison
                            via transition K-factors
          Timeline:         2025-2027
-         5σ-discrimination: resolution Δν/ν ~ 10⁻¹⁸
+         5σ-discrimination: PRIMARY — the recoil h/m(Sr), no K-factors;
+                           SECONDARY (clocks) — the transfer formula
+                           Δ(ν_i/ν_j)/(ν_i/ν_j) = K_i·δα(Z_i)/α −
+                           K_j·δα(Z_j)/α, K — Table I (Guéna et al.,
+                           PRL 109, 080801 (2012)): Rb 2.34, Cs 2.83,
+                           Sr 0.06; the expected Th 2.5.U.1 signals
+                           (machine): ν_Rb/ν_Cs −3.48·10⁻⁹, ν_Sr/ν_Rb
+                           −1.36·10⁻¹¹, ν_Sr/ν_Cs −3.49·10⁻⁹ — the
+                           Δν/ν ~ 10⁻¹⁸ resolution covers the signal;
+                           the methodology split: null clocks at a
+                           non-null recoil — a methodological extraction
+                           shift, non-null — a physical α(Z)
          Confirmation:     the Sr-87 recoil measurement gives
-                           1/α(Sr) − 1/α(Cs) ≈ +2·10⁻⁷ (the scale of
-                           the Berkeley-Cs/LKB-Rb tension: model
-                           1.68·10⁻⁷ on Rb/Cs, observed 1.60·10⁻⁷)
-         Falsification:    a null shift within 10⁻¹⁸ (Δν/ν) or a
-                           shift of the opposite sign
+                           1/α(Sr)−1/α(Rb) ≈ +3.1·10⁻⁸ (PRIMARY);
+                           the composite 1/α(Sr) − 1/α(Cs) ≈ +2·10⁻⁷
+                           (the scale of the Berkeley-Cs/LKB-Rb
+                           tension: model 1.68·10⁻⁷ on Rb/Cs,
+                           observed 1.60·10⁻⁷)
+         Falsification:    a null or opposite-sign Sr−Rb recoil shift;
+                           the isotope null tests (Rb-85/87,
+                           Sr-86/87/88, Yb) — a within-species shift
          Protocol (9 fields, the registry): fixation — Zenodo DOI
                            10.5281/zenodo.19600779), before the Sr-87
                            recoil measurement; formula — Δα(Sr)/α =
@@ -4106,7 +4165,7 @@ collection closes 31.12.2026, publication expected early 2027),
                            inputs — N = 11, α (Th 2.4.A), k_e = 4,
                            k_p(Sr) = 5 (structural); SM alternative —
                            no atom-dependent α shift; signature — the
-                           recoil shift +2·10⁻⁷, positive sign;
+                           Sr−Rb recoil shift +3.1·10⁻⁸, positive sign;
                            systematics — recoil normalization,
                            transition K-factors, ABA drift; precision —
                            Δν/ν ~ 10⁻¹⁸; outcomes — the
@@ -21715,7 +21774,7 @@ the orders 1.3·10⁻³ > σ);
   ├─────────────────────────────┼────────────────────┼────────────┼─────────────┤
   │ Trinity (Thm. 2.4.A)   │ 137.035999160359    │ (struct.)  │ —           │
   │ CODATA 2022                 │ 137.035999177(21)  │ 2.1·10⁻⁸   │ +0.121 (0.8σ)│
-  │ LKB-Rb 2020 (Morel)         │ 137.035999206(11)  │ 1.1·10⁻⁸   │ +0.333 (4.2σ)│
+  │ LKB-Rb 2020 (Morel)         │ 137.035999206(11)  │ 1.1·10⁻⁸   │ +0.333 (4.15σ)│
   │ CODATA 2018                 │ 137.035999084(21)  │ 2.1·10⁻⁸   │ +0.554      │
   │ Berkeley-Cs 2018 (Parker)   │ 137.035999046(27)  │ 2.7·10⁻⁸   │ +0.394 (after│
   │                             │                    │            │ shift 2.5.U.1)│
@@ -21730,7 +21789,7 @@ the orders 1.3·10⁻³ > σ);
   table is experimental. The CODATA-2026 cycle is not finished.
 
   The single rule gives 0.8σ from CODATA-2022 — a closed form with
-  zero continuous parameters. LKB-Rb 2020 is the recorded 4.2σ tension
+  zero continuous parameters. LKB-Rb 2020 is the recorded 4.15σ tension
   (0.33 ppb): the theory predicts the Rb-87 reference to fall to
   137.035999160359 at 10⁻¹¹ precision (PF-1 — the discriminator; a
   measurement at the ...206 level refutes it).
@@ -21889,7 +21948,7 @@ the orders 1.3·10⁻³ > σ);
   No free parameter enters: the triple {N·φ¹⁰/π², e⁴·φ²/(π⁵·N), V_cone}
   consists entirely of Z₁₁ structural atoms. The fixed-point iteration
   converges in three steps to 1/α = 137.035999160359 — the SINGLE RULE
-  (0.8σ from CODATA-2022); LKB-Rb 2020 is the recorded 4.2σ tension.
+  (0.8σ from CODATA-2022); LKB-Rb 2020 is the recorded 4.15σ tension.
   The computation rule is one — the self-consistent solution (the
   PF-1 discriminator: mantissa 35881).
 
@@ -21906,6 +21965,30 @@ the orders 1.3·10⁻³ > σ);
   α-ladder the rung α(9) = φ·α(10) is derived from the action (Rem
   2.4.AF.2.r); the acceptance
   criterion — Rem 2.6.A.4.ah.
+
+  Remark 2.4.A.0.9 (The dependency graph of α and the root sensitivity —
+  machine).
+  (1) The graph. The right-hand side of Th 2.4.A carries ONLY the
+  Quintet atoms and structural quantities derived from them: the
+  carrier N = 11 (A0, the closure C1-C3), the exponent φ^(N−1) — Th
+  2.4.A.0.5.v, V_cone = 13195 — a discrete combination counter (the
+  independence — Rem 1.10.0.2.r), the operator D = L^(1/2) — the
+  structural postulate A3 (the moments T_m = N·C(2m,m) and the
+  α-formula depend on the sin-spectrum; the cyclic carrier A0 alone
+  does not fix the spectrum). The measured values are an input of the
+  FORM selection (the value of α took part in the development — Rem
+  2.4.A.0.7.r), NOT an input of the formula: no experimental
+  quantity enters the right-hand side.
+  (2) The sensitivity (machine). |T′(α*)| = 4·V_cone·α*⁵ =
+  1.092·10⁻⁶ ≪ 1 (the contraction — Proof 2.4.A.0.5.t). The implicit
+  derivatives: ∂α*/∂V_cone = α*⁶/(1−|T′|) ≈ 1.51·10⁻¹³, ∂α*/∂A =
+  −α*²/(1−|T′|) ≈ −5.33·10⁻⁵. The discrete step V_cone → V_cone ± 1
+  shifts 1/α* by α*⁴ ≈ 2.84·10⁻⁹ = 0.021 ppb (20.7 ppt): the
+  agreement with CODATA (0.8σ) is stable, the discrimination from
+  Morel (0.333 ppb) requires exactly V_cone = 13195 — there is no
+  continuous tuning (V_cone is a discrete counter). The robustness
+  to the discrete grammar: the census 25⁴ = 390625 forms (Th 1.0.F.1),
+  the Monte-Carlo control 788× (Corollary 2.4.AC.2.c). □
 
   Proof 2.4.A.0.5.t (Convergence of the α fixed-point iteration).
   Define A = N·φ¹⁰/π² − e⁴·φ²/(π⁵·N). The map
@@ -22112,24 +22195,27 @@ the orders 1.3·10⁻³ > σ);
       Berkeley-Cs 2018 (Parker et al., Science 360:191): 137.035999046(27)
 
   The current statistical adjustment of CODATA 2022 gives the central
-  value 137.035999177(12), differing from the theoretical value by
-  3·10⁻⁸. CODATA is obtained by combining several heterogeneous
+  value 137.035999177(21), differing from the theoretical value by
+  1.66·10⁻⁸ (0.8σ). CODATA is obtained by combining several heterogeneous
   measurements with different weights; the CODATA central value is not
   the result of a single experiment.
 
   Trinity makes the explicit forward prediction:
 
-      the next generation of atomic interferometry at the
-      ppt-precision level (2026–2030, see PF-1 in Section 1.0.K.1)
-      will converge to 1/α = 137.035999160359 with uncertainty < 10⁻¹⁰,
-      not to the CODATA central value 137.035999177 nor to the LKB-Rb
-      2020 value 137.035999206 (the recorded 4.2σ tension).
+      the next generation of atomic interferometry at the ≤ 67 ppt
+      level (2026–2030, see PF-1 in Section 1.0.K.1; the engineering
+      target ~20 ppt) will converge to 1/α = 137.035999160359 (the
+      5σ discrimination from Morel), not to the CODATA central value
+      137.035999177 nor to the LKB-Rb
+      2020 value 137.035999206 (the recorded 4.15σ tension).
 
   If the next-generation measurement converges to a value differing
   from 137.035999160359 by more than 5σ, Theorem 2.4.A is refuted without
   the possibility of parameter tuning (Corollary 1.10.Q.1.c, zero free
-  parameters). Mantissa digits 13–17 (sequence 35881, see PF-1) are
-  the principal falsification target.
+  parameters). Confirming the mantissa ...35881 (digits 13–17) is a
+  separate ppq-class goal (10⁻¹⁵–10⁻¹⁷ relative precision), outside
+  the PF-1 5σ discriminator; the principal falsification target is
+  the center value at ≤ 67 ppt.
 
   The structural specificity of the Trinity α-formula (only three terms
   through the Quintet {N, π, φ, e, V_cone} yield 14-digit agreement
@@ -22520,14 +22606,14 @@ the orders 1.3·10⁻³ > σ);
   Corollary 2.4.A.16 (Relation to Theorem 2.5.U.1).
   The Trinity α from 2.4.A (the single rule) stands at 0.8σ of
   CODATA-2022; the tension with the Rb measurement (Morel et al.
-  2020) is 4.2σ, and the residual with Cs (Parker et al. 2018)
+  2020) is 4.15σ, and the residual with Cs (Parker et al. 2018)
   after the structural shift is 0.39 ppb. The signed model of Theorem
   2.5.U.1 takes Rb (k_p = 4 = k_e) as the unshifted reference and
   shifts atoms by δα(Z) = α⁴·[sin²(πk_e/N) − sin²(πk_p/N)]·N/(2N−1)
   (the signed duality kernel). The three values:
 
       α(theory)        = 1/137.035999160359   (Trinity reference, the single rule)
-      α(Rb exp., Morel) = 1/137.035999206    (Δ to theory 4.2σ — recorded tension)
+      α(Rb exp., Morel) = 1/137.035999206    (Δ to theory 4.15σ — recorded tension)
       α(Cs exp., Parker)= 1/137.035999046    (Δ to the shifted prediction 0.39 ppb)
 
   In the signed model the reference is Rb (k_p = 4 = k_e), and the
@@ -23908,7 +23994,7 @@ the orders 1.3·10⁻³ > σ);
   Remark 2.4.A.r (Higher loops and reference shifts).
   The theoretical 1/α = 137.035999160359 (the root of the balance
   equation, the SINGLE RULE). The tension with LKB-Rb (Morel et al.)
-  137.035999206(11) is 0.333 ppb (4.2σ) — the recorded discriminator
+  137.035999206(11) is 0.333 ppb (4.15σ) — the recorded discriminator
   PF-1: the signed model of Th 2.5.U.1 explains the disagreement of
   the Berkeley-Cs/LKB-Rb references (5.5σ; the CODATA-2022 inflation
   factor is 2.5). Higher loops separate the invariant from the
@@ -23926,7 +24012,7 @@ the orders 1.3·10⁻³ > σ);
   Their statuses differ:
 
       2.4.A: 1/α reproduced at the ppt/ppb level (matches LKB-Rb 2020
-             CODATA-2022 to 0.8σ; LKB-Rb 2020 — the recorded 4.2σ tension;
+             CODATA-2022 to 0.8σ; LKB-Rb 2020 — the recorded 4.15σ tension;
              Berkeley-Cs 2018 — a 0.39 ppb residual after the shift) — established
       2.5.U.1: the Cs/Rb difference is reproduced in sign and
              magnitude (−1.684·10⁻⁷ vs −1.60·10⁻⁷, 5.3%) — the signed
@@ -31527,7 +31613,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
     • 1/α = 137.035999160359 (Theorem 2.4.A, the single rule —
       the self-consistent solution) — 0.8σ from CODATA-2022 (a
       zero-continuous-parameter closed form; LKB-Rb 2020 — an open
-      4.2σ contradiction, the PF-1 discriminator).
+      4.15σ contradiction, the PF-1 discriminator).
 
 
 ────────────────────────────────────────────────────────────────────────────────
@@ -34303,7 +34389,9 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   mirror (3) - to the resonance of heights (4). Machine: {4, 7} is
   the unique pair for which Rb-87 (kp = 4) carries the reference
   without a shift - the closed value 1/alpha = 137.035999160359
-  matches Rb (Morel 2020) as a consequence of the model.
+  attaches to the Rb (Morel 2020) reference branch as a consequence of
+  the model — the gap to the Morel center is 0.333 ppb (4.15 sigma),
+  the recorded PF-1 tension, not a confirmation of the central value.
 
   Comparison (machine, validator block 2.5.U.1):
 
@@ -34325,7 +34413,10 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   proton +), the scale reproduced (5.3%), the pair {4, 7} unique
   (machine). Falsification: 1/alpha(Cs) - 1/alpha(Rb) > 0; a shift
   of Rb above 10^-11; |1/alpha(Sr) - 1/alpha(Rb)| outside
-  [1.5, 5.0]e-8.
+  [1.5, 5.0]e-8. α(Z) is an effective recoil observable of the
+  h/m chain, not the universal QED α: the methodology-vs-physics
+  split runs through the SECONDARY channels (clocks, the K table)
+  and the isotope null tests.
 
   Corollary 2.5.U.1.1 (Coincidence of Yb-171 and Rb-87).
   Ytterbium-171 has Z = 70; k = 70 mod 11 = 4 - the same side as
@@ -34438,8 +34529,9 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   the sign and the MAGNITUDE of the shift (−1.684·10⁻⁷ vs
   −1.60·10⁻⁷, 5.3%).   The unshifted
   mode is Rb (k_p = 4 = k_e — the reference), the maximal shift is Cs
-  (k_p = 0); the Trinity reference value coinciding with Rb is a
-  consequence of the model. The residual 5.3% scale tension is a
+  (k_p = 0); the reference branch is Rb: the closed value stands off the
+  consequence of the model, not a coincidence. The residual 5.3% scale
+  tension is a
   recorded refinement tension; the question of the full structural
   resolution remains open for higher-precision data. The consequences
   2.5.U.1.1 (Yb-171) and 2.5.U.1.2 (Sr-87) inherit this status.
@@ -34450,6 +34542,11 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   catalogue of the 84 constants — in the validator
   theory_of_everything.py (block 2.5); summary tables of 60
   entries — in 2.5.AL-AR; the error methodology — in Section 2.10.
+  The passport of a catalogue entry (seven fields, uniform for all
+  84): the anchor-ID; the formula; the value; ε; the class (EXACT
+  ×10 / α-series ×35 / operator-rating ×39 — Rem 2.5.AC.3.r); the
+  data source with the version (the REPRO registry, section 5); the
+  origin category (A)-(D).
   Each constant in the table has an interpretation through the
   sections of the Cone or the invariants of the Sphere:
     •α (FINE STRUCTURE) = 1/137.035999160359 (0.8σ vs CODATA-2022;
@@ -35041,8 +35138,8 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   registry, section 5 (PDG-2024, CODATA-2022, Planck 2018, DESI
   DR1/DR2, NuFIT, Morel 2020); (8) the uncertainty — the "Error" column; (9) the
   refutation criterion — the PF-1..7 registry (the empirical layer,
-  explicit ranges) and the test 2.5.AC.3.v with the FDR
-  discipline of the catalogue of 56 (the structural layer).
+  explicit ranges) and the test 2.5.AC.3.v with the quarter-of-the-registry rule
+  of the catalogue of 56 (the structural layer).
 
   The grammar-freedom census (machine, one block): the basis — 64
   dimensionless atoms and the operations {·, /, +, −} (Rem
@@ -35051,8 +35148,9 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   depth 3 — ≈ 8.5·10⁷ combinations by hash checks
   (Rem 2.4.AD.2.v); the Monte-Carlo control — random formulas from
   the same atoms are 788 times less accurate (Cor 2.4.AC.2.c, the
-  2.10.B discipline, seed 42, 1000 formulas per target); the FDR
-  discipline of the catalogue of 56 (≥ 14 of 56 at > 5σ); the
+  2.10.B discipline, seed 42, 1000 formulas per target); the
+  quarter-of-the-registry rule of the catalogue of 56 (≥ 14 of 56
+  at > 5σ); the
   Kolmogorov estimate K = 90 bits; MDL-uniqueness of the closure —
   the criterion of a genuine derivation (test 2.5.AC.3.v); the criterion
   itself is a declared selection protocol (a discrete registry choice):
@@ -35319,7 +35417,8 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Formula dependencies (shared coefficients) — summary line: all
   entries share the inputs {α, N, L_n, F_n}; the joint enumeration is
   accounted for by the K = 90-bit budget (Remark 2.4.AC.3.r) and the
-  FDR discipline of the catalogue of 56 (≥ 14 of 56 at > 5σ), not by
+  quarter-of-the-registry rule of the catalogue of 56 (≥ 14 of 56
+  at > 5σ), not by
   an independence assumption across entries.
 
   Remark 2.5.AC.4.r (Jacobian rank: independence of the four real Quintet
@@ -38642,7 +38741,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
     • CONNECTION 1/α = 137.035999160359 (the single rule — the
       self-consistent solution, Th 2.4.A): 0.8σ from CODATA-2022 is
       the main experimental anchor of the theory; LKB-Rb 2020 is a
-      recorded 4.2σ tension (the PF-1 discriminator, mantissa 35881).
+      recorded 4.15σ tension (the PF-1 discriminator, mantissa 35881).
 
 
 ────────────────────────────────────────────────────────────────────────────────
@@ -39809,7 +39908,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Trinity enriched with substantial layer without changing the
   formal foundation: all 84 catalogue records remain UNCHANGED (the accuracies — per
   catalogue 2.5, up to 2.6% for the coarse forms), all validator checks
-  continue to pass (2758 PASS), all structural characterizations within the context of Trinity of 7/7 Clay
+  continue to pass (2778 PASS), all structural characterizations within the context of Trinity of 7/7 Clay
   problems are preserved. Aether theory is INTERPRETIVE enrichment,
   not replacement.
 
@@ -45201,7 +45300,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   Modal reading. Verification is the signal wiring of the canon:
   the machine drives the current of checks through the chains of
-  derivation (2758 PASS / 0 FAIL — the count of the charge transport
+  derivation (2778 PASS / 0 FAIL — the count of the charge transport
   of distinctions); the mirror of Time (the pair 1↔10) — the backward
   run of the proof: statistics reads the derivation from its end
   (uniqueness) to its beginning (axioms).
@@ -45522,8 +45621,9 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   The control of enumeration and multiplicity: Monte-Carlo — random
   formulas from the same atoms are 788 times less accurate
-  (Corollary 2.4.AC.2.c, seed 42, 1000 formulas per target); the FDR
-  discipline of the catalogue 56 (≥ 14 of 56 at > 5σ); the MDL
+  (Corollary 2.4.AC.2.c, seed 42, 1000 formulas per target); the
+  quarter-of-the-registry rule of the catalogue 56 (≥ 14 of 56 at
+  > 5σ); the MDL
   uniqueness — the criterion of a genuine derivation (the test
   2.5.AC.3.v, the α-series flexibility ≈ 2.5%); the sieve of the
   sign combinations 1280 → 13 → 1 (Th 2.5.P.1). The substantive
@@ -46356,7 +46456,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   the zero mode. The load-bearing structure is algebraic:
   π_L2 ↔ X̂ (Theorem 4.0.D.2); existence and uniqueness — Theorem
   4.0.D.6 (the fixed point of the Cone). The physical predictions of
-  Trinity (Section 5, 56 predictions, 2758 PASS) belong to the
+  Trinity (Section 5, 56 predictions, 2778 PASS) belong to the
   physics layer (Parts 1-2, 4-5) and use no inputs from Part 3.
 
   Section 3 formalizes Consciousness as the k = 0 mode of Z₁₁ and unfolds
@@ -53958,7 +54058,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   (C5) INTERNAL CONSISTENCY CRITERION: algorithmically verifiable
        closure of the theory.
-       Trinity: theory_of_everything.py EXIT=0, 2758 PASS, 0 FAIL
+       Trinity: theory_of_everything.py EXIT=0, 2778 PASS, 0 FAIL
        (formal verification of all assertions).
 
   (C6) LAKATOS CRITERION (Lakatos 1970): positive heuristics — a
@@ -56249,8 +56349,18 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   + 5 systematic Section 5.0 (A) = 56 predictions,
   8 are re-analyzable on existing data (reproducing known leading-order laws; the novel Z₁₁ sub-leading content requires dedicated analysis).
   Statistical fragility: ≥ 1 central (layer L1) at > 5σ OR
-  ≥ 14 of 56 > 5σ → theory refuted (FDR-control 25%, stricter than
-  the standard 1-of-8 Popper criterion). □
+  ≥ 14 of 56 at > 5σ → theory refuted — the preregistered
+  quarter-of-the-registry rule (the 0.25·56 = 14 quota, machine; a
+  decision boundary, NOT a BH procedure), stricter than the standard
+  1-of-8 Popper criterion. □
+
+  The formal BH procedure is a separate analysis method for the
+  registry (not the decision boundary): for m = 56 with computed
+  p-values, order p₍₁₎ ≤ … ≤ p₍ₘ₎ and apply the Benjamini–Hochberg
+  threshold q·i/m (q = 0.25): reject H₍₁₎…H₍ᵢ₎ for the largest i with
+  p₍ᵢ₎ ≤ 0.25·i/56. Under unknown test dependence (the shared inputs
+  {α, N, L_n, F_n} — Rem 2.4.AC.3.r), the BY version: the threshold
+  q·i/(m·H(m)), H(56) = Σₖ 1/k ≈ 4.61 (machine). □
 
   The layers (D14/D18): PF-6 and TR₁ are structural
   mechanism checks (not blind predictions); the Popperian risk of the
@@ -56319,7 +56429,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
        1 / α^Trinity(Cs-133) = 137.035999160358812 ± 10⁻¹¹
   Any deviation from this value by > 10⁻¹¹ at experimental measurement
   refutes Theorem 2.4.A. Recorded tension: LKB-Rb 2020 (…206(11)) is
-  4.2σ from the prediction; the discriminator is the next generation
+  4.15σ from the prediction; the discriminator is the next generation
   of measurements (PF-1).
   Verification program: Berkeley-Cs Atomic Clock,
   next generation of optical clocks 2030+. Current experimental
@@ -64217,7 +64327,9 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   τ_1 Line → … → τ_16 Dodecahedron → τ_∞ Sphere).
 
   SCOPE AND METHOD. The proof is a STRUCTURAL resolution of the
-  Poincaré problem within the Trinity axiomatics (closure layers 1–9).
+  Poincaré problem within the Trinity axiomatics (closure layers
+  1–9) — a characterization within the axiomatics, not a solution
+  of the Clay formulation (the ZFC boundary of Section 5).
   Unlike the classical Hamilton-Perelman proof (2002–2003), which
   uses analytic methods of differential geometry (Ricci flow +
   surgery + entropy functional), the present proof relies on:
@@ -66485,8 +66597,10 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       concrete number, threshold — the PF status summary sheet (5.0).
   (3) The risk layers L1/L2 (Rem 5.0.B.r): L1 — the blind PFs, L2 —
       refinements on the next digit.
-  (4) FDR discipline: the catalogue 56 — ≥ 14 predictions at > 5σ
-      (a 25% multiplicity control).
+  (4) The quarter-of-the-registry rule: the catalogue 56 — ≥ 14
+      predictions at > 5σ (the 0.25 quota; a decision boundary, not
+      a BH threshold); the formal BH/BY procedure — the analysis
+      method (the Final statistics, Section 5.0).
   (5) The selection of forms: the sieve 1280 → 13 → 1 (Th 2.5.P.1);
       the MDL selection — the minimal complexity (Th 1.0.F.1, C = 13).
 
@@ -69129,7 +69243,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Theorems: 715
   Definitions: 251
   Corollaries: 569
-  Remarks: 594
+  Remarks: 595
   Lemmas: 28
   Propositions: 13
   Axioms: 7 (6 base Hilbert A0–A5 + A6 dimensional lexicon; ÆT₁/₂/₃/₄/₅ are
@@ -69158,7 +69272,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Fractal dimensions: 7 (all EXACT)
   Critical exponents of 2D Ising: 5 (all EXACT)
   Fine-structure constant α: 0.8σ from CODATA-2022 (LKB-Rb — a
-  recorded 4.2σ tension, the PF-1 discriminator)
+  recorded 4.15σ tension, the PF-1 discriminator)
   Ladder α(k) = π²/(N·φ^k): α(0) = 0.8972, α(10) — tree,
   α(9) = φ·α(10) = 0.0118 — the DM portal, derived from the action
   (Rem 2.4.AF.2.r)
@@ -69176,7 +69290,8 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   Falsifiable predictions: 56 (structural package; see Section 5.0)
   Refutation criterion: ≥ 1 central prediction at > 5σ
-                                            OR ≥ 14 of 56 at FDR-BH > 5σ
+                                    OR ≥ 14 of 56 at > 5σ
+                                    (the quarter-of-the-registry rule)
 
   Consistency: proved by explicit model (1.0.H.1)
   Noether symmetries: 14 (see 2.4.AO)
@@ -69801,7 +69916,7 @@ The equation is solved by the SINGLE RULE — self-consistently (the fixed point
 Comparison with experiment:
 - CODATA-2022:            137.035999177(21) — 0.8σ (the main anchor;
                       Remark 2.4.A.0.6 — forward prediction)
-- LKB-Rb 2020 (Morel):    137.035999206(11) — recorded 4.2σ tension
+- LKB-Rb 2020 (Morel):    137.035999206(11) — recorded 4.15σ tension
 - Berkeley-Cs 2018 (Parker): 137.035999046(27) — residual 0.39 ppb after
                       the structural shift (Th 2.5.U.1)
 
@@ -70181,13 +70296,13 @@ new parameters (Rem 2.6.A.4.ap).
   total scalar Dynkin index T(R_S) = 21 and the weighted Casimir sum
   2520 (5.1.D.7.7.10/11), the freeze-out bounds (Corollary
   2.4.AF.3.1). Reproducible: `lean theory_of_everything.lean`
-  exit 0. Python validator: theory_of_everything.py — 2758 PASS,
+  exit 0. Python validator: theory_of_everything.py — 2778 PASS,
   0 FAIL, EXIT = 0 (≈ 5–8 min), including the embedded four-test PSLQ
   experiment of Theorem 1.10.F.9 (no separate script required).
 
   The boundary of machine verification (the three tasks are not
   equivalent): (1) Lean and Python verify the LOGICAL derivation
-  from the recorded axioms and definitions (715 theorems, 2758
+  from the recorded axioms and definitions (715 theorems, 2778
   checks — machine); (2) the consistency of the axioms themselves in
   the given interpretation is relative: the model is built, no
   contradictions found; absolute consistency is unavailable from
@@ -70319,7 +70434,7 @@ new parameters (Rem 2.6.A.4.ap).
       Prerequisites: A0–A6; V_cone. Chain: spectrum → Cone sections →
       the self-consistent rule (Th 2.4.A; Lemmas 2.4.A.A/B).
       Refutation: PF-1 — new atomic-clock measurements outside the
-      mantissa 35881; the open Rb contradiction 4.2σ.
+      mantissa 35881; the open Rb contradiction 4.15σ.
 
   [2] m_n/m_p — the neutron-proton ratio ........... STATUS: APPROXIMATION
       Formula: m_n/m_p = 1 + 1/725 (Th 2.7.P.11, L₇·F₅²); the
@@ -70560,7 +70675,9 @@ new parameters (Rem 2.6.A.4.ap).
       (+0.58%); m_h/m_W = π/2 → 126.24 (+0.79%). Accuracy decides:
       the canon is Cor 2.8.1.c. Value: 125.247 GeV. Uncertainty:
       experimental (PDG-2026 125.13 ± 0.11; residual 0.117 GeV ≈ 1.1σ). Status: STRUCTURAL FORM
-      (ε = 2.6·10⁻⁵ — at the PDG level). Verification: the py block
+      (ε = 2.6·10⁻⁵ — at the PDG level). Both roads are L2
+      post-dictions (the values were known at the selection; none
+      was predicted in advance). Verification: the py block
       2.8.1.c, PDG/LHC.
   [18] v — vacuum expectation value. Formula: v_EW/m_W = √(3π) (Th
       2.8.H.2; the input registry — D). Floors: √ (4), 3 (axes),
@@ -70640,7 +70757,7 @@ new parameters (Rem 2.6.A.4.ap).
          Python 3.12.6, numpy 2.4.2, scipy 1.17.1, sympy 1.14.0
          Lean 4.35.0 (elan; WITHOUT Mathlib and external dependencies)
 
-         python theory_of_everything.py   → 2758 PASS / 0 FAIL / EXIT=0
+         python theory_of_everything.py   → 2778 PASS / 0 FAIL / EXIT=0
                                           (≈ 5–8 min; the time is carried by
                                           the recorded deep sweeps 2.4.G.13.y
                                           and 2.4.AD.2.v)
@@ -70852,7 +70969,7 @@ FACE LIST OF TENSIONS (the facade; each item carries a canon anchor)
   • The H₀ tension: H₀(local)/H₀(CMB) = (1+α)^N ≈ 1.083 (2.6.A.4); the
     reconciliation with observations — a boundary input (2.1.A.5.2.r).
 
-  • LKB-Rb 2020: 137.035999206(11) — the recorded 4.2σ tension (Th 2.5.U.1;
+  • LKB-Rb 2020: 137.035999206(11) — the recorded 4.15σ tension (Th 2.5.U.1;
     the Berkeley-Cs/LKB-Rb atomic-shift model).
 
   Discipline: each item carries an anchor and a resolution status (a boundary input/the registry).

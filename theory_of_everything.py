@@ -5470,13 +5470,14 @@ _ruW9 = open("theory_of_everything_RU.txt", encoding="utf-8").read()
 _enW9 = open("theory_of_everything_EN.txt", encoding="utf-8").read()
 _runW9 = " ".join(_ruW9.split())
 _eunW9 = " ".join(_enW9.split())
-assert _runW9.count("Критерий опровержения (см. Итоговую статистику) — ЕДИНЫЙ: ≥ 1 центральное предсказание при > 5σ ИЛИ ≥ 14 из 56 проверок при FDR-BH > 5σ (контроль 25%: 0.25·56 = 14 — машина)") == 1, "w9(1): the unified criterion RU"
-assert _eunW9.count("The refutation criterion (see the Final statistics) is UNIFIED: ≥ 1 central prediction at > 5σ OR ≥ 14 of 56 checks at FDR-BH > 5σ") == 1, "w9(1): the unified criterion EN"
+assert _runW9.count("Критерий опровержения (см. Итоговую статистику) — ЕДИНЫЙ: ≥ 1 центральное предсказание при > 5σ ИЛИ ≥ 14 из 56 проверок при > 5σ (пререгистрированное правило четверти реестра: 0.25·56 = 14 — машина; решающая граница, НЕ процедура BH)") == 1, "w9(1): the unified criterion RU"
+assert _eunW9.count("The refutation criterion (see the Final statistics) is UNIFIED: ≥ 1 central prediction at > 5σ OR ≥ 14 of 56 checks at > 5σ (the preregistered quarter-of-the-registry rule: 0.25·56 = 14, machine; a decision boundary, NOT a BH procedure)") == 1, "w9(1): the unified criterion EN"
 assert _runW9.count("«Центральное» = предсказание слоя L1") == 1 and _eunW9.count("«Central» = a layer-L1 prediction") == 1, "w9(1): the central definition"
 assert _ruW9.count("Статистическая хрупкость: ≥ 14 из 56 > 5σ") == 0 and _enW9.count("Statistical fragility: ≥ 14 of 56 > 5σ → theory refuted\n") == 0, "w9(1): the half-only summary dead"
 assert _ruW9.count("≥ 14 из 56") >= 3 and _enW9.count("≥ 14 of 56") >= 3, "w9(1): the full form on all sites"
 print(f"    (1) the UNIFIED criterion: >=1 central at >5sigma OR >=14/56 at "
-      f"FDR-BH (0.25*56 = 14, machine); central = layer L1 (PF-1..PF-5, "
+      f">5sigma (the quarter-of-the-registry rule, 0.25*56 = 14, machine; "
+      f"a decision boundary, not a BH procedure); central = layer L1 (PF-1..PF-5, "
       "PF-7; Cor 5.0.A.5.1 (a)-(f); top-5); the EN 'any of 56' divergence "
       "and the two half-only summary forms dead: PASS")
 # (2) the FCC-hh misattribution dead x3; the machine Delta_beta
@@ -18134,9 +18135,9 @@ assert "B₁₀ = 401·q^400 = 400.999998" in _en429n
 assert "— «decisive» on the" not in _en429 and "a qualitative reading" not in _en429n
 print("    RU/EN: the B10 passport carries the frequency bound, the Kass-Raftery label demoted to a reading: PASS")
 assert "ЛИЦЕВОЙ СПИСОК НАПРЯЖЕНИЙ" in _ru429 and "0.2974 ± 0.0050" in _ru429
-assert "— записанное напряжение 4.2σ (Т 2.5.U.1;" in _rn429
+assert "— записанное напряжение 4.15σ (Т 2.5.U.1;" in _rn429
 assert "FACE LIST OF TENSIONS" in _en429 and "0.2974 ± 0.0050" in _en429
-assert "the recorded 4.2σ tension (Th 2.5.U.1;" in _en429n
+assert "the recorded 4.15σ tension (Th 2.5.U.1;" in _en429n
 print("    RU/EN: the face tension list (Omega_m 4.2-sigma, H0, Rb 4.2-sigma) appended with canon anchors: PASS")
 _H429 = {2, 3, 7, 11, 19, 43, 67, 163}
 _n5429 = set(range(39, 43))
@@ -21830,7 +21831,7 @@ def experiment_2_alpha_pslq():
     решение — неподвижная точка, Леммы 2.4.A.A/B) даёт
     1/α = 137.035999160359; отклонение от CODATA-2018 = 7.6·10⁻⁸
     (0.55 ppb; от CODATA-2022 = 1.7·10⁻⁸ = 0.8σ; LKB-Rb 2020 —
-    записанное напряжение 4.2σ, дискриминатор ПФ-1). Здесь член A3
+    записанное напряжение 4.15σ, дискриминатор ПФ-1). Здесь член A3
     вычислен при измеренном α (стандартная петлевая практика) —
     численно совпадает с неподвижной точкой. Поэтому PSLQ
     с tol < 10⁻⁸ НЕ должен находить точного соотношения — это
@@ -33573,6 +33574,162 @@ print(f"    pair {{3,8}} (cube = 3rd power): A(Lambda^3)+A(Lambda^8) = {_ladderA
 _width_abs = -(_ladderA[8] + _ladderA[9] + _ladderA[10])
 print(f"    Width absorbs: A(Lambda^4) = |A(8)+A(9)+A(10)| = {20 + 7 + 1}: "
       f"{'PASS' if _ladderA[4] == _width_abs else 'FAIL'}")
+
+# === WAVE R1: reviewer memorandum errata (the Rb-Morel wording; CODATA 2022 (21) + the x2.5 inflation) ===
+_r1_ru = open("theory_of_everything_RU.txt", encoding="utf-8").read()
+_r1_en = open("theory_of_everything_EN.txt", encoding="utf-8").read()
+_r1_gap = 137.035999206 - 137.035999160359
+print("    R1 the theory-vs-Morel gap: 0.333 ppb = 4.15 sigma:",
+      "PASS" if abs(_r1_gap - 4.5641e-8) < 1e-12
+      and abs(_r1_gap / 137.035999160359 * 1e9 - 0.333) < 5e-4
+      and abs(_r1_gap / 1.1e-8 - 4.149) < 5e-3 else "FAIL")
+print("    R1 RU: matches-Rb retired, the quantitative tension recorded (0.333 ppb, 4.15 sigma):",
+      "PASS" if _r1_ru.count("совпадает с Rb") == 0
+      and _r1_ru.count("0.333 ppb (4.15σ)") >= 3
+      and _r1_ru.count("137.035999177(12)") == 0
+      and _r1_ru.count("137.035999177(21)") >= 8
+      and _r1_ru.count("расширена ×2.5") == 1
+      and _r1_ru.count("коэффициентом расширения неопределённостей 2.5") == 1
+      and "3·10⁻⁸. CODATA" not in _r1_ru else "FAIL")
+print("    R1 RU: the alpha chain unified on 4.15 sigma (DESI / a_mu / theta23 / 1-over-pi keep their own 4.2):",
+      "PASS" if _r1_ru.count("записанное напряжение 4.15σ") == 12
+      and _r1_ru.count("записанное напряжение 4.2σ") == 1
+      and _r1_ru.count("4.2σ vs DESI-2026") == 1
+      and _r1_ru.count("(4.25σ = записанные 4.2σ)") == 1
+      and "составляет 4.2σ. Значение 1/π" in _r1_ru
+      and "(4.2σ deviation)" in _r1_ru
+      and "0.021 = 4.2σ" in _r1_ru else "FAIL")
+print("    R1 EN: the mirrors (matches/coinciding retired, (21), the x2.5 note, the 4.15 chain):",
+      "PASS" if _r1_en.count("matches Rb") == 0
+      and _r1_en.count("coinciding with Rb") == 0
+      and _r1_en.count("137.035999177(12)") == 0
+      and _r1_en.count("expanded by the") == 1
+      and _r1_en.count("factor 2.5") == 2
+      and _r1_en.count("uncertainty-inflation factor 2.5") == 1
+      and _r1_en.count("0.333 ppb (4.15") >= 2
+      and _r1_en.count("recorded 4.15σ tension") == 10
+      and _r1_en.count("recorded 4.2σ tension") == 1 else "FAIL")
+
+# === WAVE R2: PF-1 metrology (the discrimination 67 ppt vs the mantissa ppq-class split) ===
+_r2_ru = open("theory_of_everything_RU.txt", encoding="utf-8").read()
+_r2_en = open("theory_of_everything_EN.txt", encoding="utf-8").read()
+_r2_gap_rel = (137.035999206 - 137.035999160359) / 137.035999160359
+print("    R2 the 5-sigma threshold: the 333 ppt gap / 5 = 67 ppt; the 20 ppt engineering margin = 16.7 sigma:",
+      "PASS" if abs(_r2_gap_rel / 5e-12 - 66.58) < 0.5
+      and abs(_r2_gap_rel / 20e-12 - 16.65) < 0.5 else "FAIL")
+print("    R2 the mantissa ...35881 (digits 13-17) sits in the ppq class, outside the 5-sigma discriminator:",
+      "PASS" if 1e-17 < 5e-14 / 137.035999160359 < 1e-14 else "FAIL")
+print("    R2 RU: the registry split into (a) the <=67 ppt discrimination and (b) the ppq-class mantissa; h/m(Rb) primary:",
+      "PASS" if _r2_ru.count("цифры 13-17 мантиссы (35881)") == 0
+      and _r2_ru.count("цифры мантиссы 13–17") == 0
+      and _r2_ru.count("≤ 67 ppt") >= 6
+      and _r2_ru.count("H_T = 137.035999160359") == 1
+      and _r2_ru.count("H_M = 137.035999206(11)") == 1
+      and _r2_ru.count("h/m(⁸⁷Rb)") == 1
+      and _r2_ru.count("ppq-класса") >= 3
+      and _r2_ru.count("10⁻¹⁵–10⁻¹⁷") == 2
+      and _r2_ru.count("с погрешностью < 10⁻¹⁰") == 0
+      and _r2_ru.count("α² = 2R∞·(h/m_Rb)·") == 1 else "FAIL")
+print("    R2 EN: the mirrors:",
+      "PASS" if _r2_en.count("digits 13-17 of the mantissa (35881)") == 0
+      and _r2_en.count("Mantissa digits 13–17") == 0
+      and _r2_en.count("≤ 67 ppt") >= 6
+      and _r2_en.count("H_T = 137.035999160359") == 1
+      and _r2_en.count("h/m(Rb-87)") == 1
+      and _r2_en.count("ppq-class") >= 3
+      and _r2_en.count("10⁻¹⁵–10⁻¹⁷") == 2
+      and _r2_en.count("uncertainty < 10⁻¹⁰") == 0 else "FAIL")
+
+# === WAVE R3: PF-2 primary Sr-Rb + the K-factor transfer table (Guena 2012, PRL 109, 080801, Table I) ===
+_r3_ru = open("theory_of_everything_RU.txt", encoding="utf-8").read()
+_r3_en = open("theory_of_everything_EN.txt", encoding="utf-8").read()
+_r3_a = 1/mpf("137.035999160359")
+_r3_dCs = _r3_a**4 * sin(4*pi/11)**2 * 11/21
+_r3_dSr = _r3_a**4 * (sin(4*pi/11)**2 - sin(5*pi/11)**2) * 11/21
+print("    R3 the decomposition: +3.10e-8 (Sr-Rb new) + 1.684e-7 (Rb-Cs known) = +1.994e-7; the recoil chain -(1/alpha)*dSr = +3.10e-8:",
+      "PASS" if abs(mpf("3.10e-8") + mpf("1.684e-7") - mpf("1.994e-7")) < mpf("1e-21")
+      and abs(abs(_r3_dSr) / _r3_a - mpf("3.10e-8")) < mpf("1e-11") else "FAIL")
+print("    R3 the clock signals (K: Rb 2.34, Cs 2.83, Sr 0.06): Rb-Cs -3.48e-9, Sr-Rb -1.36e-11, Sr-Cs -3.49e-9:",
+      "PASS" if abs(mpf("2.83") * _r3_dCs - mpf("3.4781843673390527e-9")) < mpf("1e-14")
+      and abs(mpf("0.06") * abs(_r3_dSr) - mpf("1.3574749553965444e-11")) < mpf("1e-16")
+      and abs(mpf("0.06") * abs(_r3_dSr) + mpf("2.83") * _r3_dCs - mpf("3.4917591168930182e-9")) < mpf("1e-15") else "FAIL")
+print("    R3 RU: the primary/secondary hierarchy, the Guena K table, the decomposition, the methodology split:",
+      "PASS" if _r3_ru.count("Sr-87 против Rb-87") >= 2
+      and _r3_ru.count("PRIMARY") >= 3
+      and _r3_ru.count("Guéna") == 1
+      and _r3_ru.count("K_i·δα(Z_i)/α −") == 1
+      and _r3_ru.count("−3.48·10⁻⁹") == 1
+      and _r3_ru.count("−1.36·10⁻¹¹") == 1
+      and _r3_ru.count("−3.49·10⁻⁹") == 1
+      and _r3_ru.count("отдача-наблюдаемая h/m-цепи, не универсальная α КЭД") == 1
+      and _r3_ru.count("рекойл-наблюдаемая:") == 0 else "FAIL")
+print("    R3 EN: the mirrors:",
+      "PASS" if _r3_en.count("Sr-87 against Rb-87") >= 1
+      and _r3_en.count("Guéna") == 1
+      and _r3_en.count("−3.48·10⁻⁹") == 1
+      and _r3_en.count("−1.36·10⁻¹¹") == 1
+      and _r3_en.count("−3.49·10⁻⁹") == 1
+      and _r3_en.count("recoil observable of the") == 1
+      and _r3_en.count("recoil observable:") == 0 else "FAIL")
+
+# === WAVE R4: the quarter-of-the-registry rule (the decision boundary) + the formal BH/BY procedure ===
+_r4_ru = open("theory_of_everything_RU.txt", encoding="utf-8").read()
+_r4_en = open("theory_of_everything_EN.txt", encoding="utf-8").read()
+_r4_H56 = sum(1/mpf(k) for k in range(1, 57))
+print("    R4 the quota 0.25*56 = 14 exactly; the BY harmonic factor H(56) = 4.61:",
+      "PASS" if mpf(56) * mpf("0.25") == 14
+      and abs(_r4_H56 - mpf("4.61")) < mpf("0.01") else "FAIL")
+print("    R4 RU: FDR-BH retired from the criterion; the quarter-of-the-registry rule + the formal BH/BY procedure recorded:",
+      "PASS" if _r4_ru.count("FDR-BH") == 0
+      and _r4_ru.count("правило четверти реестра") >= 5
+      and _r4_ru.count("решающая граница, НЕ процедура BH") == 1
+      and _r4_ru.count("q·i/(m·H(m))") == 1
+      and _r4_ru.count("p₍ᵢ₎ ≤ 0.25·i/56") == 1
+      and _r4_ru.count("≈ 4.61") == 1 else "FAIL")
+print("    R4 EN: the mirrors:",
+      "PASS" if _r4_en.count("FDR-BH") == 0
+      and _r4_en.count("quarter-of-the-registry") >= 5
+      and _r4_en.count("q·i/(m·H(m))") == 1
+      and _r4_en.count("p₍ᵢ₎ ≤ 0.25·i/56") == 1 else "FAIL")
+
+# === WAVE R5: the dependency graph of alpha + the machine root sensitivity; the three status axes ===
+_r5_ru = open("theory_of_everything_RU.txt", encoding="utf-8").read()
+_r5_en = open("theory_of_everything_EN.txt", encoding="utf-8").read()
+_r5_a = 1/mpf("137.035999160359")
+_r5_V = mpf(13195)
+_r5_T = 4 * _r5_V * _r5_a**5
+print("    R5 the sensitivity numbers: |T'| = 1.092e-6; d alpha/dV = 1.51e-13; d alpha/dA = -5.33e-5; the V->V+-1 step shifts 1/alpha by 2.84e-9 = 0.021 ppb = 20.7 ppt:",
+      "PASS" if abs(_r5_T - mpf("1.092e-6")) / mpf("1.092e-6") < mpf("5e-4")
+      and abs(_r5_a**6 / (1 - _r5_T) - mpf("1.51e-13")) / mpf("1.51e-13") < mpf("5e-3")
+      and abs(_r5_a * _r5_a / (1 - _r5_T) - mpf("5.33e-5")) / mpf("5.33e-5") < mpf("5e-3")
+      and abs(_r5_a**4 - mpf("2.84e-9")) / mpf("2.84e-9") < mpf("5e-3")
+      and abs(_r5_a**5 * 1e9 - mpf("0.021")) < mpf("0.001") else "FAIL")
+print("    R5 RU: the graph (inputs of the formula vs inputs of the selection) + the three status axes + the independence boundary:",
+      "PASS" if _r5_ru.count("Замечание 2.4.A.0.9") == 1
+      and _r5_ru.count("вход ОТБОРА формы") == 1
+      and _r5_ru.count("∂α*/∂V_cone") == 1
+      and _r5_ru.count("Три оси статусов") == 1
+      and _r5_ru.count("S — спекулятивные соответствия (L3/[ОНТО])") == 1
+      and _r5_ru.count("модель без Ai") == 1 else "FAIL")
+print("    R5 EN: the mirrors:",
+      "PASS" if _r5_en.count("Remark 2.4.A.0.9") == 1
+      and _r5_en.count("an input of the\n  FORM selection") == 1
+      and _r5_en.count("Three axes of the statuses") == 1
+      and _r5_en.count("a model without Ai") == 1 else "FAIL")
+
+# === WAVE R6: the catalogue-entry passport (7 fields); the Higgs two-roads L2 status; the N=11 selector note ===
+_r6_ru = open("theory_of_everything_RU.txt", encoding="utf-8").read()
+_r6_en = open("theory_of_everything_EN.txt", encoding="utf-8").read()
+print("    R6 RU: the 7-field catalogue passport; the Higgs two-roads L2; the N=11 selector with the auxiliary statuses:",
+      "PASS" if _r6_ru.count("Паспорт записи каталога") == 1
+      and _r6_ru.count("EXACT ×10 / α-ряд ×35 / оператор-рейтинг ×39") == 1
+      and _r6_ru.count("Обе дороги — постдикции") == 1
+      and _r6_ru.count("канонический селектор — N = 1+2·|Quintet|") == 1
+      and _r6_ru.count("и решето 9/9 — переопределённые подтверждения") == 1 else "FAIL")
+print("    R6 EN: the mirrors:",
+      "PASS" if _r6_en.count("The passport of a catalogue entry") == 1
+      and _r6_en.count("Both roads are L2") == 1
+      and _r6_en.count("the canonical selector — N = 1+2·|Quintet|") == 1 else "FAIL")
 
 banner("FINAL SUMMARY -- TRINITY")
 
