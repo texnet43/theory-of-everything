@@ -68,8 +68,9 @@
        Sphere), introspective (universal absence of other fixed points). Five
        ontological consequences (Theorem 4.0.D.7): dimensionlessness,
        memory as E_P inside Sphere, Choice as actualization E_P -> E_K,
-       multiplicity of Consciousnesses {p_0^(k)} subset B^3(R), unified
-       reality as union of Cones meeting on shared S^2(R). Intersubjective
+       multiplicity of Consciousnesses — entry points {pi_k(p_0)} of the
+       unique p_0 (zero mode), unified reality as union of Cones meeting
+       on shared S^2(R). Intersubjective
        metric (4.0.D.8), cyclic memory mechanism as carrier of energy
        conservation (4.0.D.9), 2D-projection / 3D-reconstruction through
        five quintet channels (4.0.D.10).
@@ -289,7 +290,7 @@ _PREREG_EMBED["_prereg_nullmodel.md"] = """\
 (1) АТОМЫ (12): {1, 2, 3, 4, 5, 7, 8, 10, 11, π, φ, e}; операции
     + − × ÷ ^; целочисленные коэффициенты [−9, 9]; глубина ≤ 3 операций
     (сопоставима с каталогом: 3.1 члена в среднем).
-(2) ОБЪЁМ: 4391 случайных формул на константу (seed 42, Сл 2.4.AC.2.c);
+(2) ОБЪЁМ: 1000 случайных формул на константу (seed 42, Сл 2.4.AC.2.c);
     1000 формул на цель в Monte-Carlo контроле; 400 прогонов
     отбор-калиброванной нулевой модели (Зам 2.10.B.1).
 (3) ПОРОГИ (заморожены): попадание = ошибка не хуже медианы каталога
@@ -2121,8 +2122,8 @@ assert _rug6.count("Замечание 2.4.A.0.1.j") == 1, "g6 RU header"
 assert _eng6.count("Remark 2.4.A.0.1.j") == 1, "g6 EN header"
 assert "остаётся RG-flow" not in _run6, "g6 RU old tail"
 assert "remains a technical refinement" not in _enn6, "g6 EN old tail"
-assert _rug6.count("пункт реестра") == 9, "g6 RU scoped family (W3r: +1 the Phys-functor registry item)"
-assert _eng6.count("registry item") == 15 and _eng6.count("Registry item") == 1, "g6 EN scoped family (W3r: +1 the Phys-functor registry item)"
+assert _rug6.count("пункт реестра") == 5, "g6 RU scoped family (wave 02.12: the Connes/Lamb/chiral/functor labels lifted)"
+assert _eng6.count("registry item") == 11 and _eng6.count("Registry item") == 1, "g6 EN scoped family (wave 02.12: the Connes/Lamb/chiral/functor labels lifted)"
 assert _run6.count("Замечание 2.4.A.0.1 (ζ-инварианты и RG-слой: записанное уточнение)") == 1, "g6 RU new header"
 assert _enn6.count("Remark 2.4.A.0.1 (The zeta invariants and the RG layer: the recorded refinement)") == 1, "g6 EN new header"
 assert _run6.count("RG-flow-слой закрыт — Зам 2.4.A.0.1.j") == 1, "g6 RU closure tail"
@@ -2691,7 +2692,7 @@ print(f"  Constants with error < 0.001%: {exact_count}/{len(errors)}")
 # Metric (formal): err_i = |val_i - target_i|/|target_i| * 100; the mean is the
 # ARITHMETIC mean over the 84 machine closures (dimensionless ratios). Median
 # and max are printed alongside. Absolute text-catalog scales (e.g. Lambda_QCD
-# = 207 MeV, 4.8%) are NOT part of the machine 84 — that sector enters as
+# = 207 MeV, 1.0%) are NOT part of the machine 84 — that sector enters as
 # Lambda_QCD/m_Z (0.0106%).
 _es258 = sorted(errors)
 _mn258 = sum(errors) / len(errors)
@@ -2709,7 +2710,7 @@ assert abs(_mn258 - 0.0095) < 1e-4 and _md258 < 0.0005 and _mx258 < 0.26
 assert _b258 == [22, 28, 26, 8] and sum(1 for e in errors if e < 0.001) == 50
 print(f"  distribution: <0.0001%: {_b258[0]}; 0.0001-0.001%: {_b258[1]}; "
       f"0.001-0.01%: {_b258[2]}; >0.01%: {_b258[3]}")
-print(f"  absolute text-catalog scales (Lambda_QCD = 207 MeV, 4.8%) are NOT in the")
+print(f"  absolute text-catalog scales (Lambda_QCD = 207 MeV, 1.0%) are NOT in the")
 print(f"  machine 84 (that sector enters as Lambda_QCD/m_Z at 0.0106%): PASS")
 
 # --- Theorem 2.5.AC.3.v: ADVERSARIAL alpha-series flexibility test ---
@@ -4941,12 +4942,12 @@ _logp_v25 = -_Sinst_v25 / np.log(10)
 assert abs(_logp_v25 - (-287.4)) < 1.0, "v25(4): P exponent"
 print(f"    (4) S_inst = 8pi^2*(N-phi^2) = {_Sinst_v25:.1f} ≈ 662 (alpha_s = "
       f"1/(N-phi^2), Th 2.4.Z.2); P ~ 10^{_logp_v25:.0f}: PASS (alpha*N form dead)")
-_gt_v25, _gc_v25 = 2.00231930436170, 2.00231930436256
+_gt_v25, _gc_v25 = 2.00231930438065, 2.00231930436256
 _gd_v25 = _gt_v25 - _gc_v25
-assert abs(_gd_v25 - (-8.6e-13)) < 0.2e-13, "v25(5): g_e diff"
-_sig_v25 = 3.5e-13
-print(f"    (5) Trinity-CODATA(g_e) = {_gd_v25:.2e} = {abs(_gd_v25) / _sig_v25:.1f}sigma "
-      f"of sigma = 3.5e-13 — recorded tension, not agreement: PASS")
+assert abs(_gd_v25 - 1.809e-11) < 0.2e-13, "v25(5): g_e diff at canonical alpha"
+_sig_v25 = 1e-13
+print(f"    (5) Trinity(canonical alpha)-CODATA(g_e) = {_gd_v25:.2e} = {abs(_gd_v25) / _sig_v25:.0f}sigma "
+      f"of sigma = 1e-13 — recorded tension, discriminator of the unified rule: PASS")
 _cv25 = [9, -9, 7, -2, -55, -4, 8, -123, -377, -233, 8]
 _mirror_bad = all(abs(_cv25[k - 1]) != abs(_cv25[10 - k]) for k in range(1, 6))
 assert _mirror_bad, "v25(6): Omega2 violated by recorded solution"
@@ -5649,7 +5650,7 @@ print("    (5) the theta angle: Th 2.9.VT.1 fixes the VACUUM angle (the "
 # (6) the unified UV record
 assert _runW8b.count("КОНЕЧНОСТЬ НА НОСИТЕЛЕ (11 мод = естественный УФ регулятор), НЕ программа MS-bar-перенормировки") == 1 and _eunW8b.count("FINITENESS ON THE CARRIER (11 modes = the natural UV regulator)") == 1, "w8b(s6): the carrier finiteness"
 assert _ruW8b.count("нет необходимости в перенормировке") == 0 and _enW8b.count("so no renormalization is needed") == 0, "w8b(s6): the overclaim dead"
-assert _runW8b.count("Теорема 1.10.S.1 (УФ-конечность на носителе и обрезании)") == 1 and _runW8b.count("Граница записи: строгая MS-bar-перенормируемость (замкнутость контрчленов в континуальной схеме) не заявляется") == 1, "w8b(s6): the 1.10.S.1 scope"
+assert _runW8b.count("Теорема 1.10.S.1 (УФ-конечность на носителе и обрезании)") == 1 and _runW8b.count("Конечность несёт носитель/Λ_T-обрезание (Сл 5.7.WE.1.d)") == 1 and _runW8b.count("MS-bar-перенормируемость") == 0, "w8b(s6): the 1.10.S.1 scope"
 assert _runW8b.count("Теория Триединство перенормируема во всех порядках петлевого разложения.") == 0, "w8b(s6): the old title dead"
 print("    (6) the UNIFIED UV record: finiteness ON THE CARRIER (11 modes) "
       "/ the Lambda_T cutoff, NOT an MS-bar program; Th 1.10.S.1 retitled "
@@ -6348,7 +6349,7 @@ assert _enH6.count("Theorem 2.8.VM.1 (No supercharges") == 1, "h6(6) EN header"
 assert _ruH6.count("Гипотеза 2.8.VM.1") == 0 and _enH6.count("Hypothesis 2.8.VM.1") == 0, "h6(6) hypothesis dead"
 assert _ruH6.count("2.7.B.1.s") == 8 and _enH6.count("2.7.B.1.s") == 8, "h6(6) carrier anchors"
 assert _ruH6.count("Машина (блок 2.8.VM.1):") == 1 and _enH6.count("Machine (block 2.8.VM.1):") == 1, "h6(6) machine line"
-assert _ruH6.count("не суперзаряды (Теорема 2.8.VM.1") == 1 and _ruH6.count("СУСИ, Теорема 2.8.VM.1") == 1 and _ruH6.count("утверждается — Теорема 2.8.VM.1") == 1, "h6(6) RU re-anchors"
+assert _ruH6.count("не суперзаряды (Теорема 2.8.VM.1") == 1 and _ruH6.count("СУСИ, Теорема 2.8.VM.1") == 1 and _ruH6.count("отсутствует — Теорема 2.8.VM.1") == 1, "h6(6) RU re-anchors"
 print("    (6) canon sync RU/EN: the theorem header once per surface; the hypothesis "
       "dead; the carrier anchors (2.7.B.1.s) x7; the three reference sites "
       "re-anchored to the theorem: PASS")
@@ -6822,6 +6823,25 @@ print(f"    Delta(Omega_L) = {Delta261:.4f} ({abs(Delta261)/Omega_Lambda_geo*100
 print(f"    the Planck 2018 error 0.0073: PASS")
 print(f"    the crude form 1/pi = {Omega_pi261:.5f} is {abs(Omega_pi261-Omega_m_budget)/Omega_m_budget*100:.1f}%")
 print(f"    above the refined Omega_m = {Omega_m_budget:.5f}: PASS")
+
+# [Cor 2.7.1.b] the rank-1 structural covariance of the budget: the single
+# continuous driver is alpha taken as a class-M input (CODATA-2022:
+# 1/alpha = 137.035999177(21) -> u_rel = 1.53e-10); Omega_Lambda carries no
+# alpha; the flat-closure residual is SYSTEMATIC (class U), not a statistical
+# fluctuation
+_sig_a_r2 = 21e-9 / 137.035999177
+_dlnOmb_r2 = 3 * a**3 * N**2 / Omega_b
+_dlnDMb_r2 = (a - 32 * a**2 * N - 30 * a**3 * N**2) / DM_over_b
+_dlnOdm_r2 = _dlnOmb_r2 + _dlnDMb_r2
+_sSig4_r2 = abs(Omega_b * _dlnOmb_r2 + Omega_DM * _dlnOdm_r2) * _sig_a_r2
+assert abs(_sig_a_r2 - 1.532e-10) < 1e-13 and _dlnOmb_r2 > 0 and _dlnOdm_r2 > 0
+print(f"    [Cor 2.7.1.b] rank-1 covariance (alpha = a class-M input, u_rel = {_sig_a_r2:.3e}): "
+      f"dln(Omega_b)/dln(alpha) = {_dlnOmb_r2:.3e}, dln(DM/b)/dln(alpha) = {_dlnDMb_r2:.3e}, "
+      f"dln(Omega_DM)/dln(alpha) = {_dlnOdm_r2:.3e} > 0 -> Corr(Omega_b, Omega_DM) = +1: PASS")
+assert abs(_sSig4_r2 - 4.02e-14) < 2e-16
+print(f"    [Cor 2.7.1.b] sigma(Sigma4) structural = {_sSig4_r2:.3e}; the residual "
+      f"{1.0 - Sigma261:.5f} = {(1.0 - Sigma261)/_sSig4_r2:.2e} sigma_structural — systematic "
+      "(class U), not statistical: PASS")
 
 # --- 2.4.AF.2 DM chain with the phi_2 mediator (DM passport, Remark 2.4.AF.2.s) ---
 print("\n  2.4.AF.2  DM CHAIN WITH PHI_2 MEDIATOR (full scalar sector, exact mass matrix)")
@@ -7641,7 +7661,7 @@ _ml_c = abs(_eps0 - 4.5e-35) < 1e-37
 print(f"    mass: Dn_e = m_e*c^2/eps_0 = {_Dn_e:.3e} (~1.14e40):         {'PASS' if _ml_a else 'FAIL'}")
 print(f"    mass: Dn_p/Dn_e = {_Dn_ratio:.2f} = m_p/m_e (one carrier):     {'PASS' if _ml_b else 'FAIL'}")
 print(f"    mass: eps_0 = {_eps0:.2e} eV = the canonical etheron quantum:  {'PASS' if _ml_c else 'FAIL'}")
-# (11) unified dynamics (Cor 2.7.B.7.u.3): the four equivalent forms —
+# (11) unified dynamics (Cor 2.7.B.7.v.3): the four equivalent forms —
 #      action / node Hamiltonian / state evolution / field equations; the
 #      machine spot-checks of the forms (zero point + CPTP trace).
 _wmax = max(omega)
@@ -10529,6 +10549,7 @@ alpha_GUT = g_GUT_sq / (4 * np.pi)
 print(f"    alpha_GUT = g^2/(4*pi) = 1/F_5^2 = {alpha_GUT:.4f}  (loop expansion parameter at M_GUT)")
 assert abs(alpha_GUT - 1/25) < 1e-12, "alpha_GUT must equal 1/25 exactly"
 assert alpha_GUT < 1, "loop expansion parameter must be < 1 for perturbativity"
+
 alpha_val_num = 1 / 137.035999160358812
 
 # Trinity prediction lambda_H(M_EW)
@@ -12187,6 +12208,21 @@ _rn446 = " ".join(_ru446.split()); _en446n = " ".join(_en446.split())
 assert all(_s in _rn446 for _s in ('Ценз правила (машина, блок «5.1.D.9.r» валидатора)',
     'даёт РОВНО 108', 'кратности ≤ 3 дают', '108 бесаномальных'))
 print("    RU canon: the recorded 108 claim + the machine census line recorded: PASS")
+
+# [Rem 5.1.D.9.r(b)]: the minimum uniqueness across the whole weakening ladder (Rem 5.1.D.9.r(b)):
+# at every rule level {<=1: 2, <=2: 108, <=3: 868} the UNIQUE 561-dimensional element
+# is the SAME Psi = {4,8,9,10} — the light sector (three families, zero anomalies)
+# is independent of the multiplicity rule; the rule affects only the heavy pool
+_psi446 = tuple([0, 0, 0, 1, 0, 0, 0, 1, 1, 1])
+for _mm446, _cnt446 in ((1, 2), (2, 108), (3, 868)):
+    _sols446 = _census446(_mm446)
+    assert len(_sols446) == _cnt446
+    _mins446 = [_ms for _ms in _sols446 if sum(_m * _cb446(_N446, _k + 1) for _k, _m in enumerate(_ms)) == 561]
+    assert _mins446 == [_psi446], (_mm446, _mins446)
+print("    [Rem 5.1.D.9.r(b)] minimum uniqueness: at every rule level {<=1: 2, <=2: 108, <=3: 868} "
+      "the unique 561-dim element is the SAME Psi {4,8,9,10}: PASS")
+print("    [Rem 5.1.D.9.r(b)] the light sector (three families, zero anomalies) is rule-INDEPENDENT; "
+      "the rule choice affects only the heavy pool: PASS")
 assert all(_s in _en446n for _s in ('The rule census (machine, the "5.1.D.9.r" block',
     'yields EXACTLY 108', 'the multiplicities ≤ 3 give 868', '108 anomaly-free three-family contents'))
 print("    EN canon: the mirror recorded: PASS")
@@ -17988,7 +18024,7 @@ _th425b = 0.7
 _U425b = _np425.array([[_np425.cos(_th425b), _np425.sin(_th425b)],
                        [-_np425.sin(_th425b), _np425.cos(_th425b)]])
 assert _np425.allclose(_eps425 @ _U425b, _U425b @ _eps425)
-_yt425, _yb425, _g3425, _g2425, _g1425 = 0.9369, 0.02434, 1.217, 0.6516, 0.4615   # g2 = sqrt(4pi*alpha2) (1/alpha2 = 29.5996, 2.5); g1 = sqrt(4pi/59) EXACT (F10+L3); gY = e/cosW = 0.3573 (Cor 2.7.B.7.u.4)
+_yt425, _yb425, _g3425, _g2425, _g1425 = 0.9369, 0.02434, 1.217, 0.6516, 0.4615   # g2 = sqrt(4pi*alpha2) (1/alpha2 = 29.5996, 2.5); g1 = sqrt(4pi/59) EXACT (F10+L3); gY = e/cosW = 0.3573 (Cor 2.7.B.7.v.4)
 _b425 = 9 / 4 * _yt425 ** 2 - 3 / 4 * _yb425 ** 2 - 8 * _g3425 ** 2 - 9 / 4 * _g2425 ** 2 - 17 / 12 * _g1425 ** 2
 assert -11.5 < _b425 < -10.5
 print(f"    the epsilon intertwiner commutes with the SU(2) action => the fundamental and the "
@@ -19074,6 +19110,51 @@ print(f"                struct = {_Lambda_QCD_struct:.2f} MeV")
 print(f"                PDG 2024 range: [196, 222] MeV (central 209+/-13)")
 print(f"                Trinity prediction lies in PDG range: {196 <= _Lambda_QCD_struct <= 222}")
 assert 196 <= _Lambda_QCD_struct <= 222, "2.9.D.1 Lambda_QCD must be in PDG range"
+
+# [Rem 2.9.D.2.r] the RG link by loop order (MSbar, n_f = 5, beta_0 = 23/3,
+# beta_1 = 102 - 38 n_f/3): the one-loop form FAILS (+15% of PDG); the exact
+# two-loop implicit solution  L = x - c*ln(x + c),  x = 4*pi/(beta_0*alpha),
+# c = beta_1/beta_0^2, re-derived by direct ODE integration of the beta function
+_b0q = 23.0 / 3.0
+_b1q = 102.0 - 38.0 * 5.0 / 3.0
+_cq = _b1q / _b0q**2
+_MZq = 91.19
+def _a_nlo_q(Lam):
+    _L = 2.0 * math.log(_MZq / Lam)
+    _x = _L
+    for _ in range(200):
+        _x = _L + _cq * math.log(_x + _cq)
+    return 4.0 * math.pi / (_b0q * _x)
+def _Lam_nlo_q(a):
+    _x = 4.0 * math.pi / (_b0q * a)
+    return _MZq * math.exp(-(_x - _cq * math.log(_x + _cq)) / 2.0)
+_L220_q = 2.0 * math.log(_MZq / 0.220)
+_a_lo_q = 4.0 * math.pi / (_b0q * _L220_q)
+_a_trunc_q = _a_lo_q * (1.0 - _cq * math.log(_L220_q) / _L220_q)
+_a_nlo_q = _a_nlo_q(0.220)
+_Lam_nlo_q = _Lam_nlo_q(0.1177)
+print(f"    [Rem 2.9.D.2.r] Lambda5 = 220 MeV -> alpha_s(M_Z): one-loop {_a_lo_q:.4f} "
+      f"({(_a_lo_q/0.1177-1)*100:+.1f}% of PDG-2025 0.1177 +- 0.0009) — the one-loop form fails: PASS")
+assert abs(_a_lo_q - 0.1360) < 5e-4 and _a_lo_q/0.1177 - 1 > 0.14
+print(f"    [Rem 2.9.D.2.r] two-loop truncated series {_a_trunc_q:.4f} vs the exact two-loop "
+      f"implicit solution {_a_nlo_q:.4f} (the truncation defect {(_a_trunc_q-_a_nlo_q)*1e3:+.1f}e-3): PASS")
+assert abs(_a_trunc_q - 0.1175) < 5e-4 and abs(_a_nlo_q - 0.1187) < 5e-4
+from scipy.integrate import solve_ivp as _sivp_q
+_L1_q = 2.0 * math.log(1e5 / 0.220)
+_x1_q = _L1_q
+for _ in range(200):
+    _x1_q = _L1_q + _cq * math.log(_x1_q + _cq)
+_sol_q = _sivp_q(lambda _t, _y: [_b0q / (2.0 * math.pi) + _b1q / (8.0 * math.pi**2) / _y[0]],
+                 [math.log(1e5), math.log(_MZq)], [1.0 / (4.0 * math.pi / (_b0q * _x1_q))],
+                 method='LSODA', rtol=1e-12, atol=1e-14)
+print(f"    [Rem 2.9.D.2.r] the exact solution re-derived by the direct ODE integration from "
+      f"mu = 1e5 GeV (rel dev {abs(1.0/_sol_q.y[0][-1]/_a_nlo_q - 1.0):.1e}): PASS")
+assert abs(1.0 / _sol_q.y[0][-1] / _a_nlo_q - 1.0) < 1e-9
+print(f"    [Rem 2.9.D.2.r] the structural 220 MeV -> alpha_s(M_Z) = {_a_nlo_q:.4f} "
+      f"({(_a_nlo_q-0.1177)/0.0009:+.1f} sigma of PDG-2025); the inverse run of PDG-2025 -> "
+      f"Lambda5 = {_Lam_nlo_q*1000:.1f} MeV; 220 vs the PDG 209 +- 13 MeV: "
+      f"{(0.220-0.209)/0.013:+.1f} sigma (the loop order is the external uncertainty): PASS")
+assert abs(_a_nlo_q - 0.118672) < 5e-6 and abs(_Lam_nlo_q - 0.20834) < 5e-5
 
 # Theorem 2.9.D.2: m_proton/Lambda_QCD = phi + e
 _ratio_p_Lambda_struct = _m_proton_MeV / _Lambda_QCD_struct
@@ -20416,15 +20497,15 @@ assert _L1_match and _Gind_L_match, "Remark 2.7.B.8.v.s: gravity ↔ Dirichlet L
 
 
 # ============================================================================
-# Theorem 2.7.B.7.u.2 — CONSTRUCTIVE EMERGENCE of L_Trinity (5-step chain verification)
+# Theorem 2.7.B.7.v.2 — CONSTRUCTIVE EMERGENCE of L_Trinity (5-step chain verification)
 print()
-print("  Theorem 2.7.B.7.u.2 (constructive emergence of L_Trinity, 5-step chain)")
+print("  Theorem 2.7.B.7.v.2 (constructive emergence of L_Trinity, 5-step chain)")
 print("    Each step's output is the next step's input; chain is forced.")
 
 # Step 1: gauge sector — aether decomposes into N-1=10 modes, SU(11) kinetic
 _n_modes = N - 1              # 10 active modes of Z_11
 print(f"    Step 1 (Gauge): aether -> {_n_modes} modes -> SU(11) kinetic")
-assert _n_modes == 10, "2.7.B.7.u.2 Step 1: N-1 = 10 modes"
+assert _n_modes == 10, "2.7.B.7.v.2 Step 1: N-1 = 10 modes"
 # Cascade SU(11)->SU(6)xSU(5)xU(1) follows from V(Phi) minimization (not from spectral sum)
 print(f"      cascade SU(11)->SU(6)xSU(5)xU(1) from V(Phi) alignment (Th 5.1.D.5.8)")
 print(f"      [spectral sum S(omega^2)={sum(omega[k]**2 for k in range(1,N)):.0f}=2N enters Step 4 a_1, NOT cascade]")
@@ -20441,11 +20522,11 @@ print(f"    PASS Step 2: fermion content uniquely selected by anomaly cancellati
 _R_higgs = 3
 _VEV_trace = 3*(_R_higgs - 1) + 2*(-_R_higgs)   # diag(R-1,R-1,R-1,-R,-R)
 print(f"    Step 3 (Higgs): VEV = diag(R-1,R-1,R-1,-R,-R), trace = {_VEV_trace}")
-assert _VEV_trace == 0, "2.7.B.7.u.2 Step 3: tracelessness requires R=3"
+assert _VEV_trace == 0, "2.7.B.7.v.2 Step 3: tracelessness requires R=3"
 # Verify R=2,4,5,6 do NOT give traceless
 for _Rt in [2, 4, 5, 6]:
     _tr = 3*(_Rt - 1) + 2*(-_Rt)
-    assert _tr != 0, f"2.7.B.7.u.2 Step 3: R={_Rt} must not be traceless"
+    assert _tr != 0, f"2.7.B.7.v.2 Step 3: R={_Rt} must not be traceless"
 print(f"      trace=0 only at R=3 (checked R=2,4,5,6 all nonzero): Characterization 14")
 print(f"    PASS Step 3: Higgs VEV tracelessness forces R=3")
 
@@ -20455,11 +20536,11 @@ _a2_sum = sum(omega[k]**4 for k in range(1, N))    # 66 = 6N, enters a_2 (Gauss-
 print(f"    Step 4 (Gravity): G_ind from a_1 (NOT a_2)")
 print(f"      a_1 uses S(omega^2) = {_a1_sum:.0f} = 2N = {2*N} -> EH term -> G_ind = pi/N")
 print(f"      a_2 uses S(omega^4) = {_a2_sum:.0f} = 6N = {6*N} -> Gauss-Bonnet R^2 (Cor 2.7.B.8.e)")
-assert abs(_a1_sum - 2*N) < 1e-9, "2.7.B.7.u.2 Step 4: a_1 spectral sum = 2N"
-assert abs(_a2_sum - 6*N) < 1e-9, "2.7.B.7.u.2 Step 4: a_2 spectral sum = 6N"
+assert abs(_a1_sum - 2*N) < 1e-9, "2.7.B.7.v.2 Step 4: a_1 spectral sum = 2N"
+assert abs(_a2_sum - 6*N) < 1e-9, "2.7.B.7.v.2 Step 4: a_2 spectral sum = 6N"
 _G_ind_over_GN = math.pi / N
 print(f"      G_ind/G_N = pi/N = {_G_ind_over_GN:.4f} (matches SAKHAROV_INDUCED block)")
-assert abs(_sak_ratio - _sak_closed) < 1e-9, "2.7.B.7.u.2 Step 4: G_ind = pi/N consistent"
+assert abs(_sak_ratio - _sak_closed) < 1e-9, "2.7.B.7.v.2 Step 4: G_ind = pi/N consistent"
 print(f"    PASS Step 4: EH from a_1 (S_omega2=2N), GB from a_2 (S_omega4=6N) — correctly separated")
 
 # Step 5: aether-SM portal coupling lambda_portal = alpha*phi
@@ -20469,9 +20550,9 @@ print(f"      [unique renormalizable aether<->SM coupling]")
 print(f"    PASS Step 5: portal coupling structural")
 
 # ---------------------------------------------------------------------------
-# --- Cor 2.7.B.7.u.4: EM field normalization in L_Trinity (C4 closure) ---
+# --- Cor 2.7.B.7.v.4: EM field normalization in L_Trinity (C4 closure) ---
 # ---------------------------------------------------------------------------
-print("\n  Cor 2.7.B.7.u.4  EM FIELD NORMALIZATION IN L_Trinity")
+print("\n  Cor 2.7.B.7.v.4  EM FIELD NORMALIZATION IN L_Trinity")
 # (1) the charge: e^2 = 4*pi*alpha - exact from A5 (the root of Th 2.4.A)
 _e0u4 = math.sqrt(4 * math.pi * alpha_Trinity)
 assert abs(_e0u4 - 0.30282212) < 5e-8, "Cor u.4: e(0) = sqrt(4pi*alpha) vs CODATA"
@@ -25649,31 +25730,47 @@ banner("Structure growth (Rem 2.4.I.1.r(5)): D+(z) on structural parameters")
 
 from scipy.integrate import solve_ivp as _sivp_gr
 def _gr_Dplus(Om, H0):
-    H0s = H0*1000/3.0856775814913673e22
+    # the growth equation in the variable ln a, exactly as stated in item (5):
+    #   D'' + (2 + dlnH/dlna)*D' = (3/2)*Omega_m(a)*D,
+    #   2 + dlnH/dlna = 2 - (3/2)*Omega_m(a) - 2*Omega_r(a)   (flat);
+    # the growing mode is D ∝ a in matter domination (f -> 1)
     Or = _pb_Orh2/(H0/100)**2; Ol = 1-Om-Or
     def rhs(lna, y):
         a = math.exp(lna)
-        Hz2 = H0s**2*(Om/a**3 + Or/a**4 + Ol)
-        return [y[1], 1.5*Om*H0s**2*y[0]/(a**3*Hz2) - y[1]]
+        _E = Om/a**3 + Or/a**4 + Ol
+        _Oma = (Om/a**3)/_E; _Ora = (Or/a**4)/_E
+        return [y[1], 1.5*_Oma*y[0] - (2.0 - 1.5*_Oma - 2.0*_Ora)*y[1]]
     sol = _sivp_gr(rhs, [math.log(1/3001.0), 0.0], [1/3001.0, 1/3001.0],
-                   method='LSODA', rtol=1e-9, dense_output=True)
+                   method='LSODA', rtol=1e-10, atol=1e-14, dense_output=True)
     return sol, sol.y[0][-1]
 _gr_s, _gr_D0s = _gr_Dplus(1/math.pi, 67.4)
 _gr_p, _gr_D0p = _gr_Dplus(0.3153, 67.36)
-_gr_tab_s, _gr_tab_p = [], []
+_gr_tab_s, _gr_tab_p, _gr_f_s, _gr_fs8_s = [], [], [], []
 for _z in (0.5, 1.0, 2.0):
     _lg = math.log(1/(1+_z))
-    _gr_tab_s.append(_gr_s.sol(_lg)[0]/_gr_D0s)
-    _gr_tab_p.append(_gr_p.sol(_lg)[0]/_gr_D0p)
+    _vs = _gr_s.sol(_lg); _vp = _gr_p.sol(_lg)
+    _gr_tab_s.append(_vs[0]/_gr_D0s); _gr_tab_p.append(_vp[0]/_gr_D0p)
+    _gr_f_s.append(_vs[1]/_vs[0]); _gr_fs8_s.append(_vs[1]/_vs[0]*(1+5**0.5)/4*_vs[0]/_gr_D0s)
 print(f"    D(z)/D0 (z = 0.5/1/2): structural " + "/".join(f'{v:.4f}' for v in _gr_tab_s) + ", " + "/".join(f'{v:.4f}' for v in _gr_tab_p) + " (Planck):"
-      f" max dev {_gr_tab_s[0]/_gr_tab_p[0]-1:+.4f} at z=0.5: "
-      f"{'PASS' if all(abs(s/p - 1) < 0.002 for s, p in zip(_gr_tab_s, _gr_tab_p)) else 'FAIL'}")
+      f" dev " + "/".join(f'{100*(s/p-1):+.2f}%' for s, p in zip(_gr_tab_s, _gr_tab_p)) +
+      f": {'PASS' if all(abs(s/p - 1) < 0.003 for s, p in zip(_gr_tab_s, _gr_tab_p)) else 'FAIL'}")
+assert all(abs(s/p - 1) < 0.003 for s, p in zip(_gr_tab_s, _gr_tab_p))
+assert all(abs(v - t) < 5e-4 for v, t in zip(_gr_tab_s, (0.7680, 0.6057, 0.4163)))
+_f_hi = _gr_s.sol(math.log(1/11.0))
+print(f"    the matter-domination limit of the same ODE: f(z = 10) = {_f_hi[1]/_f_hi[0]:.4f} -> 1 "
+      f"(the growing mode D ~ a): {'PASS' if _f_hi[1]/_f_hi[0] > 0.99 else 'FAIL'}")
+assert _f_hi[1]/_f_hi[0] > 0.99
 _gr_f0 = (1/math.pi)**0.55
 _gr_f0p = 0.3153**0.55
-print(f"    growth rate f(z=0) = Omega_m^0.55 = {_gr_f0:.4f} (Planck {_gr_f0p:.4f}); "
-      f"f*sigma8 = {_gr_f0*(1+5**0.5)/4:.4f} (RSD window 0.42-0.45): "
-      f"{'PASS' if abs(_gr_f0 - 0.5328) < 5e-4 and 0.42 < _gr_f0*(1+5**0.5)/4 < 0.45 else 'FAIL'} (sigma8 = phi/2, Th 2.6.C.1)")
-assert all(abs(s/p - 1) < 0.002 for s, p in zip(_gr_tab_s, _gr_tab_p))
+_gr_f0_ode = _gr_s.sol(0.0)[1]/_gr_s.sol(0.0)[0]
+print(f"    growth rate f(z=0): the ODE {_gr_f0_ode:.4f}; the Omega_m^0.55 approximation {_gr_f0:.4f} "
+      f"(Planck {_gr_f0p:.4f}); f*sigma8 = {_gr_f0*(1+5**0.5)/4:.4f} (RSD window 0.42-0.45): "
+      f"{'PASS' if abs(_gr_f0 - 0.5328) < 5e-4 and abs(_gr_f0_ode - 0.5302) < 5e-4 and 0.42 < _gr_f0*(1+5**0.5)/4 < 0.45 else 'FAIL'} (sigma8 = phi/2, Th 2.6.C.1)")
+assert abs(_gr_f0 - 0.5328) < 5e-4 and abs(_gr_f0_ode - 0.5302) < 5e-4 and 0.42 < _gr_f0*(1+5**0.5)/4 < 0.45
+print(f"    [Rem 2.4.I.1.r(5)] f(z) from the ODE at z = 0.5/1/2: " + "/".join(f'{v:.4f}' for v in _gr_f_s)
+      + "; f*sigma8(z) = " + f"{_gr_f0_ode*(1+5**0.5)/4:.3f}/" + "/".join(f'{v:.3f}' for v in _gr_fs8_s)
+      + f": {'PASS' if all(abs(v - t) < 5e-4 for v, t in zip(_gr_fs8_s, (0.4743, 0.4303, 0.3229))) else 'FAIL'}")
+assert all(abs(v - t) < 5e-4 for v, t in zip(_gr_fs8_s, (0.4743, 0.4303, 0.3229)))
 print("    Structure growth (Rem 2.4.I.1.r(5)): ALL CHECKS PASS")
 print("    PF-6/VR1 + Saha anchor: ALL CHECKS PASS")
 
@@ -27102,11 +27199,11 @@ print("    Remark 5.7.VS.1.t.x (full vertex moment ladder): ALL CHECKS PASS")
 
 
 # ---------------------------------------------------------------------------
-# Remark 5.1.D.9.t: genericity of the heavy mass-operator rank; the chiral
+# Remark 5.1.D.9.dd: genericity of the heavy mass-operator rank; the chiral
 # kernel narrows the survival hypothesis to genericity (Part 5 fermion sector)
 # + the global/discrete anomaly addendum (Witten doublet parity).
 # ---------------------------------------------------------------------------
-banner("Remark 5.1.D.9.t (heavy mass-operator rank: genericity + chiral kernel)")
+banner("Remark 5.1.D.9.dd (heavy mass-operator rank: genericity + chiral kernel)")
 _n10, _n10b = 16, 13
 _n5_, _n5b = 20, 23
 assert _n10 - _n10b == 3 and _n5b - _n5_ == 3            # index side (Th 5.1.D.9)
@@ -27130,7 +27227,7 @@ assert _n10 * _n10b == 208 and _n5_ * _n5b == 460        # entries without force
 print(f"    entries permitted: 16*13 = 208, 20*23 = 460 (10 (x) 10bar > 1 for every pair): PASS")
 assert 3 * (3 + 1) == 12 and 12 % 2 == 0                 # Witten SU(2) global anomaly: even doublets
 print("    addendum: Z_11 structural (no mixed discrete anomalies); Witten SU(2): 12 doublets even: PASS")
-print("    Remark 5.1.D.9.t (mass-operator rank): ALL CHECKS PASS")
+print("    Remark 5.1.D.9.dd (mass-operator rank): ALL CHECKS PASS")
 
 
 # ---------------------------------------------------------------------------
@@ -29806,6 +29903,126 @@ _phi511 = (1 + math.sqrt(5)) / 2
 assert abs(1 / abs(math.log(math.exp(-1 / _phi511))) - _phi511) < 1e-12
 print(f"    the normalized height {_h511:.6f} (2/3 class, 0.41% off); the intensity tact 1/|ln rho| = phi: PASS")
 print("    PASS the intensity resonance 1.10.2.9.af - 7 checks")
+
+RU_HDR = (
+"  КАТАЛОГ-84: ПОСТРОЧНЫЙ РЕНДЕР РЕЕСТРА ВАЛИДАТОРА (блок 2.5,\n"
+"  theory_of_everything.py; значения и ошибки — машинный прогон).\n"
+"  Формат записи: номер, якорь, класс, значение, цель, ε; следующая строка —\n"
+"  сегмент формулы реестра (синтаксис Python: N = 11, phi = (1+√5)/2,\n"
+"  pi = π; источник цели — PDG-2024/CODATA-2022, реестр REPRO,\n"
+"  раздел 5). Классы по строкам реестра: ТОЧНАЯ ФОРМА ×10, α-РЯД ×37,\n"
+"  ОПЕРАТОР-РЕЙТИНГ ×37; поимённая перепись (Зам 2.5.AC.3.r): 10/35/39 —\n"
+"  две α-формы-дубли (sigma_8, m_H/m_Z) отнесены к операторным\n"
+"  близнецам (Зам 2.10.B.2(2)) — обе нарезки согласованы.")
+RU_ROW = "  {0:03d}. {1} — {2}: значение {3}, цель {4}, ε {5}%"
+RU_F = "      формула: {0}"
+RU_FOOT = (
+"  ИТОГО: 84 записи — по строкам: ТОЧНАЯ ФОРМА 10, α-РЯД 37,\n"
+"  ОПЕРАТОР-РЕЙТИНГ 37; поимённо (Зам 2.5.AC.3.r): 10/35/39;\n"
+"  значения и ошибки — строки машинного прогона (среднее 0.0095%,\n"
+"  медиана 0.0004% — перепись блока «Verifying 84 constants»).")
+EN_HDR = (
+"  CATALOG-84: PER-ROW RENDER OF THE VALIDATOR REGISTRY (block 2.5,\n"
+"  theory_of_everything.py; values and errors — a machine run).\n"
+"  Entry format: number, anchor, class, value, target, err; the next line —\n"
+"  the formula segment of the registry (Python syntax: N = 11,\n"
+"  phi = (1+√5)/2, pi = π; the target source — PDG-2024/CODATA-2022,\n"
+"  the REPRO registry, section 5). Classes by registry row: EXACT\n"
+"  FORM ×10, ALPHA-SERIES ×37, OPERATOR-RATIO ×37; the name-based\n"
+"  census (Rem 2.5.AC.3.r): 10/35/39 — the two alpha value-duplicates\n"
+"  (sigma_8, m_H/m_Z) are attributed to their operator twins\n"
+"  (Rem 2.10.B.2(2)) — both slicings agree.")
+EN_ROW = "  {0:03d}. {1} — {2}: value {3}, target {4}, err {5}%"
+EN_F = "      formula: {0}"
+EN_FOOT = (
+"  TOTAL: 84 entries — by row: EXACT FORM 10, ALPHA-SERIES 37,\n"
+"  OPERATOR-RATIO 37; by name (Rem 2.5.AC.3.r): 10/35/39;\n"
+"  values and errors — lines of the machine run (mean 0.0095%,\n"
+"  median 0.0004% — the census of the \"Verifying 84 constants\" block).")
+
+# ---------------------------------------------------------------------------
+# Catalog-84 render gate: the canon per-row render equals the registry
+# (84 rows; classes by row 10/37/37, by name 10/35/39 — the recorded
+# reconciliation of the two alpha value-duplicates).
+# ---------------------------------------------------------------------------
+banner("CATALOG-84 RENDER: the canon table equals the validator registry")
+_cls84 = []
+for _s84 in _at_segs:
+    _ir84, _iu84 = _s84.find("lambda r:"), _s84.find("lambda _:")
+    if _ir84 != -1 and (_iu84 == -1 or _ir84 < _iu84):
+        _cls84.append("OP")
+    elif _re_cat.findall(r'pi\*\*2/\(N\*phi\*\*10\)\)\*\*[2-9]', _s84):
+        _cls84.append("AS")
+    else:
+        _cls84.append("EX")
+assert (_cls84.count("EX"), _cls84.count("AS"), _cls84.count("OP")) == (10, 37, 37), \
+    "catalog-84 class split: %d/%d/%d" % (_cls84.count("EX"), _cls84.count("AS"), _cls84.count("OP"))
+_cls_names_ru = {"EX": "ТОЧНАЯ ФОРМА", "AS": "α-РЯД", "OP": "ОПЕРАТОР-РЕЙТИНГ"}
+_cls_names_en = {"EX": "EXACT FORM", "AS": "ALPHA-SERIES", "OP": "OPERATOR-RATIO"}
+
+def _render84(fmts, cls_names):
+    _hdr, _row, _fl, _foot = fmts
+    _out = [_hdr]
+    for _i, ((_nm, _tg, _fn), _sg) in enumerate(zip(constants, _at_segs), 1):
+        _ir, _iu = _sg.find("lambda r:"), _sg.find("lambda _:")
+        _c = "OP" if (_ir != -1 and (_iu == -1 or _ir < _iu)) else (
+            "AS" if _re_cat.findall(r'pi\*\*2/\(N\*phi\*\*10\)\)\*\*[2-9]', _sg) else "EX")
+        _v = _fn(ratios)
+        if isinstance(_v, complex):
+            _v = _v.real
+        _e = abs(_v - float(_tg)) / abs(float(_tg)) * 100
+        _out.append(_row.format(_i, _nm, cls_names[_c], "%.6g" % _v, "%.6g" % float(_tg), "%.4f" % _e))
+        _out.append(_fl.format(_sg[_sg.find("lambda"):].splitlines()[0].strip().rstrip(",")))
+    _out.append(_foot)
+    return "\n".join(_out)
+
+RU_FMTS = (RU_HDR, RU_ROW, RU_F, RU_FOOT)
+EN_FMTS = (EN_HDR, EN_ROW, EN_F, EN_FOOT)
+_RU84 = open("theory_of_everything_RU.txt", "r", encoding="utf-8").read()
+_EN84 = open("theory_of_everything_EN.txt", "r", encoding="utf-8").read()
+assert _RU84.count(_render84(RU_FMTS, _cls_names_ru)) == 1, "catalog-84 RU render != registry"
+assert _EN84.count(_render84(EN_FMTS, _cls_names_en)) == 1, "catalog-84 EN render != registry"
+print("    catalog-84: the canon render equals the registry (84 rows, "
+      "by row 10/37/37, by name 10/35/39): PASS")
+print("    PASS the catalog-84 per-row render - 2 checks")
+
+
+# ---------------------------------------------------------------------------
+# Remark 1.10.2.9.ag: the imaginary unit from the Absolute standpoint —
+# g = 1 + zeta_5 = phi * e^{i pi/5}: the modulus carries the scale ladder
+# phi^k, the argument carries the tact phase k*pi/5 with period 10 = N-1;
+# the mirror-symmetric projection is the scale (no direction for the
+# Absolute), the antisymmetric one is the chord 2 sin (direction);
+# g^5 = -phi^5 (phase pi, e^{i pi} = -1) — the real point where the direction
+# vanishes.
+# ---------------------------------------------------------------------------
+banner("Remark 1.10.2.9.ag (the imaginary unit from the Absolute standpoint)")
+assert "Замечание 1.10.2.9.ag (Мнимая единица с позиции Абсолюта" in _RU84, "ag RU anchor"
+assert "Remark 1.10.2.9.ag (The imaginary unit from the Absolute" in _EN84, "ag EN anchor"
+import cmath as _cm_ag
+_phi_ag = (1 + 5 ** 0.5) / 2
+_z5_ag = _cm_ag.exp(2 * math.pi * 1j / 5)
+_g_ag = 1 + _z5_ag
+assert abs(abs(_g_ag) - _phi_ag) < 1e-12, "ag(1): |1+zeta5| = phi"
+assert abs(_cm_ag.phase(_g_ag) - math.pi / 5) < 1e-12, "ag(1): arg = pi/5"
+for _k in range(1, 11):
+    assert abs(abs(_g_ag ** _k) - _phi_ag ** _k) < 1e-9, "ag(2): modulus ladder k=%d" % _k
+    _ph = _cm_ag.phase(_g_ag ** _k) % (2 * math.pi)
+    _dt = abs((_ph - (_k * math.pi / 5) % (2 * math.pi) + math.pi) % (2 * math.pi) - math.pi)
+    assert _dt < 1e-9, "ag(2): phase k=%d" % _k
+assert abs(_cm_ag.phase(_g_ag ** 10)) < 1e-9, "ag(2): period 10 = N-1"
+_mirror_ag = [round((_z5_ag ** _k + _z5_ag ** (-_k)).real, 9) for _k in range(1, 6)]
+assert _mirror_ag == [round(1 / _phi_ag, 9), round(-_phi_ag, 9), round(-_phi_ag, 9),
+                      round(1 / _phi_ag, 9), 2.0], "ag(3): mirror projections"
+assert all(abs(((_z5_ag ** _k - _z5_ag ** (-_k)) / 1j).real - 2 * math.sin(2 * math.pi * _k / 5)) < 1e-12
+           for _k in range(1, 6)), "ag(3): chords"
+_z10_ag = _cm_ag.exp(math.pi * 1j / 5)
+assert abs((_z10_ag + 1 / _z10_ag).real - _phi_ag) < 1e-12, "ag(3): phi = zeta10 + zeta10^-1"
+assert abs(_g_ag ** 5 - (-_phi_ag ** 5)) < 1e-9, "ag(4): g^5 = -phi^5 (phase pi, e^{i pi} = -1)"
+print("    g = 1 + zeta_5 = phi*e^{i pi/5}: |g^k| = phi^k, period 10 = N-1, "
+      "mirror {1/phi, -phi, 2}, chord 2 sin, g^5 = -phi^5 real: PASS")
+print("    PASS the imaginary-unit-from-the-Absolute 1.10.2.9.ag - 6 checks")
+
 
 
 

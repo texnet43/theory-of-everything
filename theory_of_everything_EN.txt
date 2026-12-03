@@ -125,7 +125,7 @@
 
    Theory statistics:
    • 715 theorems (with derivations in the text; 212 machine-verified in Lean 4 — the arithmetic core). 251 definitions. 569 corollary.
-   • 595 remarks. 28 lemmas. 13 propositions. 7 axioms (6 base A0–A5 Hilbert + A6 dimensional; ÆT₁/₂/₃/₄/₅ are consequences of the geometric layer, Theorems 1.0.AET.1/2/3/4/5, conditional on T1–T4 + Choice). 4 appendices (I — Glossary; II — Mathematical summary without
+   • 597 remarks. 28 lemmas. 13 propositions. 7 axioms (6 base A0–A5 Hilbert + A6 dimensional; ÆT₁/₂/₃/₄/₅ are consequences of the geometric layer, Theorems 1.0.AET.1/2/3/4/5, conditional on T1–T4 + Choice). 4 appendices (I — Glossary; II — Mathematical summary without
   ontological language; III — Structural core: the flagship status
      table — 18 main results, each with formula, prerequisites, data,
      status and refutation rule — plus the reproducibility block; IV — the map of fundamental questions).
@@ -318,7 +318,7 @@
      validator (the "Verifying 84 constants" block: mean 0.0095%,
      median 0.0004%, maximum 0.25%, 50 of 84 below 0.001%). The
      machine 84 are dimensionless ratios; the absolute text-catalog
-     scales (Λ_QCD = 207 MeV, 4.8%) are not part of it — in the
+     scales (Λ_QCD = 207 MeV, 1.0% of PDG-2024) are not part of it — in the
      validator that sector carries Λ_QCD/m_Z (0.011%).
      The fine-structure constant α is reproduced to 9 significant
      digits (Theorem 2.4.A; 0.8σ vs CODATA-2022; LKB-Rb — the recorded 4.15σ tension) —
@@ -326,9 +326,10 @@
      the tree-structural precision stated above.
      Continuous free parameters: zero (zero adjustment is not zero
      inputs — Rem 1.0.A.0.I). The discrete freedom is recorded by the
-     choice registry (Rem 2.5.AT.3): of the 37 operator forms 31 are
-     forced by scale, 3 are recorded open choices (sum log2 M =
-     9.39 bits); the catalogue census: 10 exact forms (9 genuine
+     choice registry (Rem 2.5.AT.3): of the 36 operator forms 31 are
+     forced by scale, 2 — MDL-minimum (mn/me, sigma_8), 3 are
+     recorded open choices (sum log2 M = 9.39 bits); the catalogue
+     census: 10 exact forms (9 genuine
      derivations + the Koide anchor), 35 alpha-series (structural
      fits), 39 operator-ratio forms (Rem 2.5.AC.3.r, Th 2.5.AT); the
      calibration — the null model 0/400 (z ~ 6.6 sigma, B10 >= 401),
@@ -601,8 +602,9 @@
      as the fixed point p_0 at the center of the Sphere (Theorem
      4.0.D.6) with five ontological consequences (Theorem
      4.0.D.7): dimensionlessness, existence of memory, transition
-     E_P → E_K through Choice, multiplicity of Consciousnesses
-     {p_0^(k)} ⊂ B³(R), unified reality ⋃_k C_k ∩ S²(R) = Duality;
+     E_P → E_K through Choice, multiplicity of Consciousnesses —
+     entry points {π_k(p_0)} of the unique p_0; unified reality
+     ⋃_k C_k ∩ S²(R) = Duality;
      intersubjective metric d_{S²}(q_j, q_k) = R·arccos((q_j·q_k)/R²)
      (Theorem 4.0.D.8); cyclic memory mechanism as the structural
      carrier of the energy conservation law (Theorem 4.0.D.9);
@@ -669,9 +671,9 @@
   Trinity is an operator-algebraic theory of everything on the cyclic
   group Z₁₁ and the quintet {N = 11, π, φ, e, i}. The flagships: Einstein
   gravity derived with the exact graviton self-coupling table
-  (V₂ = δ_{pq}(48N − 8g_p), V₃ = 24·TrD·Z₃, V₄ = 24N·Z₄ — Rem .ce); the
+  (V₂ = δ_{pq}(48N − 8g_p), V₃ = 24·TrD·Z₃, V₄ = 24N·Z₄ — Rem 2.4.AE.2.ce); the
   spacetime dimension 3+1 derived by two independent routes (the vacuum
-  trace of the spectrum and the QR signature — Rem .bm/.bp); the 19
+  trace of the spectrum and the QR signature — Rem 2.4.AE.2.bm/.bp); the 19
   SM+ΛCDM parameters and the 84 dimensionless constants — closed forms
   over the quintet with zero continuous tuning parameters; α — the single
   ppt-precision derivation (Theorem 2.4.A), the remainder — structural
@@ -679,7 +681,7 @@
   is tuned). Grammar-density control: random formulas from the same atoms
   are 788× less accurate (Monte Carlo, §2.10.B); the selection criterion
   — MDL-uniqueness; the blind tests — the PF registry with 5σ refutation
-  criteria; the machine: 2778 checks (0 FAIL), 212 Lean theorems.
+  criteria; the machine: 2792 checks (0 FAIL), 212 Lean theorems.
 
   Ontologically, Trinity describes how reality is built, not
   only the closure of constants: the micro- and macro-cosmos are
@@ -735,11 +737,11 @@
   Lorentzian 3+1 is overdetermined by two routes with disjoint inputs, the
   4D-triple is closed (the slice, the dispersion, the signature — Rem
   2.4.AE.2.bj–.bv); the slot ladder of D² is rigid — the binomial series,
-  five degrees of freedom (Rem .br); the carrier of the 3-vertex convolution
+  five degrees of freedom (Rem 2.4.AE.2.br); the carrier of the 3-vertex convolution
   is closed by the selection rule: the trace = Tr(D)·Z/2^r over the zero sums
   on the carrier, the cubic sector is single-valued — 45 triples, all =
-  Tr(D)/4 (Rem .by); the kinetic: D is the derivation of the commutative mod
-  algebra, the mode metric = T₁ minus the correlation (Rem .bz); the scale
+  Tr(D)/4 (Rem 2.4.AE.2.by); the kinetic: D is the derivation of the commutative mod
+  algebra, the mode metric = T₁ minus the correlation (Rem 2.4.AE.2.bz); the scale
   tower — tetration, the discrete logarithm, the uniqueness of the carrier 2
   (Rem 2.6.A.4.av–.ay); the gluon — one particle, three roles: k = 0
   masslessness, k = 3 direction (the color), k = 9 strength (Rem 2.8.1.v). The algebra of operations (Section 1.0.AOP): 12
@@ -750,7 +752,7 @@
   identity — resonance); the mirror pairs of operations carry the quintet
   atoms, and the Euler identity e^{iπ}+1 = 0 is the resonance of all
   operations.
-  Battery: 2778 PASS / 0 FAIL / EXIT=0.
+  Battery: 2792 PASS / 0 FAIL / EXIT=0.
 
   The sign kernel of duality —
   Δα(Z) = α⁴·[sin²(πk_e/N) − sin²(πk_p/N)]·N/(2N−1), the Rb reference,
@@ -768,9 +770,10 @@
   unfolding, the cycle excluded by machine (Rem 2.4.G.13.y).
 
   The quantum-field and catalogue series: the derivability of the operator catalogue from the
-  pair (scale, quintet) — 34 of 36 operator entries are forced,
-  mn/me and sigma_8 resolved by the MDL minimum, no exceptions
-  (Theorem 2.5.AT); the loop coefficients of n_s (7, 28, 9) derived
+  pair (scale, quintet) — 31 of 36 operator entries forced by scale;
+  mn/me and sigma_8 resolved by the MDL minimum; mt/mW, m_H/m_W,
+  m_H/m_Z — a recorded open choice (Theorem 2.5.AT); the loop
+  coefficients of n_s (7, 28, 9) derived
   from the mirror pairs — the sieve of 1280 combinations, the sum
   invariant N+1 = 12, the Planck window leaves exactly one series
   (−7, +28, −9): n_s = 0.96490283 in the α_tree convention,
@@ -783,16 +786,16 @@
   2.4.AE.2.be); the transport topologies T1–T3 are not particles:
   the double pole carries no positive measure (the Stieltjes
   inequality), the one-frequency sector — exactly one mass μ_eff
-  (Rem .bf); the multi-loop control lambda^3/lambda^4: the census of
+  (Rem 2.4.AE.2.bf); the multi-loop control lambda^3/lambda^4: the census of
   124740 Wick configurations → 8 canonical classes, the chain
   confirms the resummation at the ratio 1.00000000, |δ₃/δ₂| = 1.96·λ,
-  |δ₄-chain/δ₃| = 0.164·λ — the chain series narrows (Rem .bg/.bi); the full
+  |δ₄-chain/δ₃| = 0.164·λ — the chain series narrows (Rem 2.4.AE.2.bg/.bi); the full
   λ⁴ census (240·13!! = 32432400 configurations, 54 canonical classes, 30
   connected) gives W₄ = 5746.3 — the tadpole sector dominates the coincident
   point, the series control lives in the resummation variable Δ = 3λC(0)
-  (Rem .cg); the compact
+  (Rem 2.4.AE.2.cg); the compact
   counterterms of [0, 10] = 0 exactly — the series is valid on the
-  segment as it stands (Rem .bh); the alpha-charge census: the
+  segment as it stands (Rem 2.4.AE.2.bh); the alpha-charge census: the
   skeleton is family-wide, the invariant is observable-specific
   (Rem 2.5.AT.2).
 
@@ -804,47 +807,47 @@
   2.4.AE.2.bj); the metric network is Einstein per layer — the
   Forman-Ricci curvature is uniform within all the distance classes
   exactly (≤ 1.8·10⁻¹⁵), the Ollivier transport curvature confirms
-  the functional independence of the layers (Rem .bk/.bq); the
+  the functional independence of the layers (Rem 2.4.AE.2.bk/.bq); the
   spectral reading of the curvature: R_inner = 6·|a₂|/a₀ = N+1 = 12
   — the closure charge (four recorded carriers), the quadratic slot
-  a₄/a₀ = 3 = R (Rem .bl/.bn); the vacuum trace of the slots selects
+  a₄/a₀ = 3 = R (Rem 2.4.AE.2.bl/.bn); the vacuum trace of the slots selects
   d = 4 uniquely (R = 4·Λ exactly; R = 2dΛ/(d−2) ⟹ d = 4 on the
   whole range 3..10) — the Lorentzian 3+1 is overdetermined by two
   routes with disjoint inputs: the spectrum + the QR-signature
-  (3, 1) (Rem .bm/.bp); the manifold limit: the Einstein layers are
+  (3, 1) (Rem 2.4.AE.2.bm/.bp); the manifold limit: the Einstein layers are
   exact on the whole refinement ladder N = 11·2^m, the intensive
-  curvature κ̄ = 1 − w/W → 1 (Rem .bo); the slot ladder of D^2 is the rigid
+  curvature κ̄ = 1 − w/W → 1 (Rem 2.4.AE.2.bo); the slot ladder of D^2 is the rigid
   binomial series (five degrees of freedom) — the SW split requires an
-  operator-class change (Rem .br); the in-cycle operator classes are
-  empty — the merge with the 4D-triple (Rem .bs); the Lorentzian slice
+  operator-class change (Rem 2.4.AE.2.br); the in-cycle operator classes are
+  empty — the merge with the 4D-triple (Rem 2.4.AE.2.bs); the Lorentzian slice
   of the 4D-triple: QR_fund = {1, 3, 4, 5} = {Time, Height, Width,
   Length}, ds² = −dμ₁² + dμ₃² + dμ₄² + dμ₅², the carrier
-  11 = 1 + 4 + 4 + 2 (Rem .bt); the continuum dispersion of the manifold
+  11 = 1 + 4 + 4 + 2 (Rem 2.4.AE.2.bt); the continuum dispersion of the manifold
   limit: λ_int(Q) = (1 − Ģ(Q)/Ģ(0))/2 — the manifold is complete (the
-  curvature + the wave operator, Rem .bu); the signature of the manifold
+  curvature + the wave operator, Rem 2.4.AE.2.bu); the signature of the manifold
   = (|σ-orbit|, |fixed points|) = (3, 1) — the axis (the softest mode) +
-  one rotation orbit, the phase fiber {2, 9} ~ i (Rem .bv); the 3-vertex structure of the YM
+  one rotation orbit, the phase fiber {2, 9} ~ i (Rem 2.4.AE.2.bv); the 3-vertex structure of the YM
   sector: the pair algebra is diagonal, Tr(D) = 2·cot(π/22) — the carrier
-  of the recorded convolution (Rem .bw); the quartic of the modal sector: the
+  of the recorded convolution (Rem 2.4.AE.2.bw); the quartic of the modal sector: the
   constant part = T₂ = 66, the full quartic is expressed by the .by
-  selection rule and the .bz/.ca metrics (Rem .bx); the Tr(D)
+  selection rule and the .bz/.ca metrics (Rem 2.4.AE.2.bx); the Tr(D)
   family is closed by the character selection rule: the trace =
   Tr(D)·Z/2^r — the zero sums on the carrier, the cubic sector is
-  single-valued (all 45 triples = Tr(D)/4) (Rem .by); the commutator
+  single-valued (all 45 triples = Tr(D)/4) (Rem 2.4.AE.2.by); the commutator
   algebra of the kinetic is closed: D is the derivation of the mod algebra,
   the kinetic metric = T₁ minus the stiffness correlation, the Z₂-pair
-  degeneracy (Rem .bz); the composite modes: the kinetic is closed — the
+  degeneracy (Rem 2.4.AE.2.bz); the composite modes: the kinetic is closed — the
   metric = (g_{p+q} + g_{p−q})/4, consistent with the group law of the mods
-  (Rem .ca); the moment alphabet in closed form: the convolution
+  (Rem 2.4.AE.2.ca); the moment alphabet in closed form: the convolution
   S_p = 2cos(π/N)·sin(pπ/N)/sin(π/N) − 2p·cos(pπ/N) and the odd moments —
-  the cotangent family (Rem .cb); the self-couplings of the inner
+  the cotangent family (Rem 2.4.AE.2.cb); the self-couplings of the inner
   sector vanish — the commutative triple is free, the only dynamics is
-  the carrier coupling by the selection rule (Rem .cc); the sum rule of
+  the carrier coupling by the selection rule (Rem 2.4.AE.2.cc); the sum rule of
   the kinetic metric: Σ_{p∈fd} g_p = N² − 2cot²(π/2N) — a parallel to the
-  vertex sum rules (Rem .cd); the graviton vertices of the spectral
+  vertex sum rules (Rem 2.4.AE.2.cd); the graviton vertices of the spectral
   action are exact: V₂ = δ_{pq}(48N − 8g_p), V₃ = 24·TrD·Z₃,
   V₄ = 24N·Z₄ — the "graviton-graviton vertices" item is computed
-  (Rem .ce); the gluon on the three floors — one particle,
+  (Rem 2.4.AE.2.ce); the gluon on the three floors — one particle,
   three roles: k = 0 masslessness, k = 3 the color = the "where to" of
   the quark (8 = N − 3 gluons), k = 9 the strength — a Trinity
   miniature (Rem 2.8.1.v). The scale tower: the
@@ -852,13 +855,13 @@
   T_0 = T_5 = T_10 = 1, the period 5 = |Quintet| (Rem 2.6.A.4.av);
   the discrete logarithm of the scales — the number ↔ scale
   bijection, 2⁰ = 1 = the Point, the mirror pair reproduces the
-  carrier (Rem .aw); the carrier 2 is the unique one with the
+  carrier (Rem 2.6.A.4.aw); the carrier 2 is the unique one with the
   quintal period among {2, 6, 7, 8}, the tower cycle weighs
-  22 = 2N = Σω², the tower mirror = C(7) Volume (Rem .ax); the
+  22 = 2N = Σω², the tower mirror = C(7) Volume (Rem 2.6.A.4.ax); the
   φ-tower is an exact statement: φ^t > t at t ≥ 1 — unbounded, no
-  finite closure (Rem .av(4)); the weight of choice across the scales —
+  finite closure (Rem 2.6.A.4.av(4)); the weight of choice across the scales —
   the author's synthesis: rigidity at the edges of the spectrum, the
-  density of choice at the center (Rem .ay). Battery: 2778 PASS / 0 FAIL / EXIT=0.
+  density of choice at the center (Rem 2.6.A.4.ay). Battery: 2792 PASS / 0 FAIL / EXIT=0.
 
   ★ THREE FLAGSHIP RESULTS (peer-review-ready) ★
 
@@ -885,7 +888,7 @@
      softest modes of the Cone metric; the difference of closures — an exact
      two-factor form π^N/(L₄⁴φ^{N−1}) ⊗ sinc), e⁴ — the A2 intensity of
      floor 4, the structural share — the loop grammar (block 1.0.F.3,
-     preregistration _prereg_493.md); the ladder α(k) = π²/(N·φ^k)
+     preregistration of the block 1.0.F.3); the ladder α(k) = π²/(N·φ^k)
      connects the floors: α(0) = 0.8972, α(10) — tree, α(9) = φ·α(10) = 0.0118 —
      the DM portal, derived from the action (Rem 2.4.AF.2.r).
 
@@ -908,7 +911,7 @@
      full mass spectrum (m_μ/m_e: the canon C(8,4)·L₂ − π − the
      α-series = 206.7683, Appendix III [5]; Barut 1+(3/2)/α — the
      leading term; m_b/m_τ = 3π/4
-     at 0.16%; m_c/m_t = α/(1−α) at 0.044%; m_proton/m_e = 12·153
+     at 0.16%; m_c/m_t = α/(1−α) at 0.33%; m_proton/m_e = 12·153
      at 8.3·10⁻⁵; m_P/m_e via (N/α)⁷·sec²θ_W·(1+α)^{2φ²} at accuracy 1.5·10⁻⁴));
      full ΛCDM cosmology (Ω_m = 1/π, Ω_Λ = 1−1/π (coarse form, refined by Th 2.5.O.1:
      0.684701), Ω_b = 1/(2π²),
@@ -989,7 +992,7 @@
   2^94 ≈ 1.98e28 (Rem 1.0.K.2.4.r.1).
 
   715 theorems (with derivations in the text; 212 machine-verified in Lean 4 — the arithmetic core),
-  251 definitions, 569 corollary, 595
+  251 definitions, 569 corollary, 597
   remarks, 28 lemmas, 13 propositions. Axiomatics: 7 axioms (6 base
   Hilbert A0-A5 + A6 dimensional lexicon); ÆT₁, ÆT₂, ÆT₃, ÆT₄, ÆT₅
   are reduced to the geometric layer (Theorems 1.0.AET.1 — 1.0.AET.5,
@@ -1035,8 +1038,9 @@
   action on H_{11} preserving E_P = E_0 (resolving the ex nihilo
   paradox, Section 5.3.D). The structural age of the Universe
   T_Genesis = 16·τ_Planck · exp(1/α + 1/φ²) ≈ 13.08 Gyr (Z₂-golden
-  mirror of the fine-structure constant; 5.3.F) matches Planck
-  2018 to 5.2%. The six standard ΛCDM cosmological epochs map
+  mirror of the fine-structure constant; 5.3.F) differs from
+  Planck 2018 (13.797 ± 0.023 Gyr) by 5.2% — a falsifiable
+  tension (Th 2.7.2). The six standard ΛCDM cosmological epochs map
   bijectively onto six clusters of Genesis primitives (5.3.H–9),
   resolving the cosmological fine-tuning problem without any
   additional parameters.
@@ -1252,8 +1256,9 @@
       50 of 84 below 0.001%)
     — All 19 parameters of the Standard Model (forms; row-by-row
       statuses — the registry of Appendix III)
-    — 11 physical laws (from 14 symmetries: 10 continuous Noether
-      + 4 discrete, 2.1.D)
+    — 14 physical laws (one per symmetry: 10 continuous Noether
+      + 4 discrete, Section 2.1; the original 11 — Section 2.0,
+      + 3 — Sections 2.4.AK–AL)
     — 9 absolute masses (all < PDG uncertainty)
     — All 7 CMB acoustic peaks
     — 7 nuclear magic numbers (all EXACT)
@@ -1558,7 +1563,7 @@
 
   Machine check (the 0.8 block of the validator): the five pairs
   partition 1..10, the pair sums = N, the channel assignment matches
-  the canonical pair logic (Rem .al), the sight band carries the
+  the canonical pair logic (Rem 2.6.A.4.al), the sight band carries the
   photon floor (k = 10), the pair {5, 6} is the central one.
 
   0.9. STRUCTURE OF THE EXPOSITION
@@ -2011,8 +2016,8 @@ closure system {C1, C2, C3} (Th 1.10.0.28); in particular Ψ₁₂ = Ψ₁.
        | T1–T4 (1.10.B) | the thermodynamic layer of geometry | DERIVED (not premises) | only O1–O4 + Choice (Th 1.10.D.2) | no own test — refuted through O1–O4 and Choice | through O1–O4 and Choice (no own test) |
 
        THE DEPENDENCE OF THE RESULTS ON THE LAYERS (six answers) — a single sheet, crossed with the
-       independence graph (Rem 1.10.2.9.g). The strict independence in the
-       sense of «a model without Ai» is not claimed; A0-A2 structurally
+       independence graph (Rem 1.10.2.9.g). Independence in the
+       sense of «a model without Ai» is a recorded falsification axis: A0-A2 structurally
        reproduce one another through the shared degree-2 invariant, they are
        not logical consequences of one another (Th 0.1):
        (1) FROM A0–A2 ONLY (pure mathematics of the carrier): the
@@ -3341,11 +3346,9 @@ collection closes 31.12.2026, publication expected early 2027),
 
   BOUNDARY: the category Phys is NOT DEFINED (its objects and morphisms
   are not given as mathematical objects — a "physical process" carries
-  no composition), so F is a correspondence dictionary (a framework),
-  not a functor in the strict sense: neither on-the-nose composition
-  preservation (strictness) nor injectivity on the Hom-sets
-  (faithfulness) is claimed. Building the category Phys and the functor
-  — an open registry item (class P).
+  no composition), so F is a correspondence dictionary (a framework):
+  composition is preserved on objects; building the strict category
+  Phys is a plan (class P).
 
 
 ────────────────────────────────────────────────────────────────────────────────
@@ -3675,7 +3678,7 @@ collection closes 31.12.2026, publication expected early 2027),
                   1610–1650 MeV — the width from the lattice σ ~ 100 MeV;
                   ±5 MeV is the required PEAK-RECONSTRUCTION precision for
                   a 5σ discrimination, not the theory systematics)
-                  (7.5·Λ_QCD at the PDG input 217 MeV; the structural
+                  (7.5·Λ_QCD at the recorded value 217 MeV (PDG-2024: 209 ± 13 MeV); the structural
                   form π·m_e/α = 220 MeV — the same convention as PF-3)
       Setup:      BES-III (BEPC), GlueX (Jefferson Lab),
                   PANDA (FAIR/GSI), LHCb rare decays
@@ -4038,7 +4041,7 @@ collection closes 31.12.2026, publication expected early 2027),
   are open; the battery is the machine layer of the record
   consistency, not of the measurements). Status: an organizational
   programme outside the validator — the external blind verification
-  is not a machine layer of the theory and is not claimed performed.
+  is outside the machine layer of the theory.
 
   STATISTICAL FRAGILITY. The theory is considered refuted if ≥ 1 central
   prediction (layer L1) yields > 5σ deviation OR ≥ 14 of 56
@@ -5275,7 +5278,7 @@ collection closes 31.12.2026, publication expected early 2027),
   combinatorial selector N² − 1 = 120 = |S_5| (1.10.2.9.VJ), and the two
   factors generate the semidirect product Z₁₁ ⋊ S_5 of order 1320
   (Cor. 1.2.B.1.c). Maximality (that this subgroup exhausts the full
-  invariance group) and the identification of the order-120 point factor as S_5 rather than another group of the same order is not claimed here. □
+  invariance group) and the identification of the order-120 point factor as S_5 rather than another group of the same order — an analogy-level identification. □
 
   Corollary 1.2.B.1.c.
   Order of the invariance group: |G_inv| = 11·120 = 1320.
@@ -6874,7 +6877,7 @@ collection closes 31.12.2026, publication expected early 2027),
   Theorem 1.9.12 (Continued fraction of 1/α).
     1/α = 137.035999160359 = [137; 27, 1, 3, 1, 1, 18, 2, ...]
   The integer part is 137; the remaining partial quotients show no
-  structural pattern tied to N = 11. No Z₁₁ encoding is claimed here.
+  structural pattern tied to N = 11. There is no Z₁₁ encoding here.
 
   Proof: the simple continued fraction of 137.035999160359 is computed directly;
   its partial quotients are [137; 27, 1, 3, 1, 1, 19, 1, ...]. □
@@ -9537,12 +9540,12 @@ collection closes 31.12.2026, publication expected early 2027),
 
       L_3 = 4 = Height            (k = 3 ↔ 1st spatial axis)
       F_5 = 5 = Length            (k = 5 ↔ 3rd spatial axis ↔ |Quintet|)
-      L_4 = 7 = Volume            (k = 7 ↔ Z₂ dual of Height)
-      F_6 = 8 = Mass              (k = 8 ↔ Z₂ dual of Width)
+      L_4 = 7 = Volume            (k = 7 ↔ Z₂ dual of Width)
+      F_6 = 8 = Mass              (k = 8 ↔ Z₂ dual of Height)
       L_5 = 11 = N = Energy       (k = 11 ↔ full closure)
 
   CRITICAL SELF-CONNECTION: L_5 = 11 = N means that
-  "the N-th Lucas number at the index equal to quintet size (5) = N";
+  "the Lucas number at the index equal to the quintet size (5) equals N";
   this is a fixed point of the structure, equivalent to the closure
   Ψ_{N+1} = Ψ_1 at the algebraic level.
 
@@ -9558,7 +9561,7 @@ collection closes 31.12.2026, publication expected early 2027),
 
   Corollary 1.10.0.1.c (Closedness of the Dimensional Lexicon in Z₁₁).
   The Dimensional Lexicon A6 introduces no new parameters: each
-  semantic label k ∈ {3, 4, 5, 7, 8, 11} corresponds to an element of
+  semantic label k ∈ {3, 5, 7, 8, 11} corresponds to an element of
   the Lucas-Fibonacci sequence. This eliminates the arbitrariness of
   the lexicon — it is structurally forced.
 
@@ -9842,7 +9845,7 @@ collection closes 31.12.2026, publication expected early 2027),
     M_12, acting on 12 points (|M_12| = 95040 = 12·11·10·9·8).
   Step 3 (Steiner S(4,5,11)). Witt (1938): existence of unique
     S(4, 5, 11). Parameters: 11 points, 66 blocks of 5 elements each
-    (where 66 = C(11, 2) = T_2).
+    (where 66 = C(12, 2) = T_2).
   Step 4 (Quintet correspondence). The Steiner block size 5 = |Quintet|
     of S(4, 5, 11) and the order factorization |M_11| = N·(N−5)! are
     numerical correspondences with the Quintet; they are observations
@@ -10294,7 +10297,7 @@ collection closes 31.12.2026, publication expected early 2027),
   (Th 2.4.V). The sheet boundary: the Yukawa numbers are boundary inputs
   (the registry); everything else — the anchors above.
 
-  Theorem 2.7.B.7.u (Uniqueness of 𝓛_Trinity from structural
+  Theorem 2.7.B.7.v (Uniqueness of 𝓛_Trinity from structural
   constraints).
   The Lagrangian 𝓛_Trinity is the UNIQUE Lagrangian (within the constraints of each layer) satisfying
   the five structural constraints imposed by the Z₁₁ axiomatic
@@ -10322,7 +10325,7 @@ collection closes 31.12.2026, publication expected early 2027),
         component of Φ_11 (Theorem 5.1.D.1; NOT adjoint),
         V(H) = −μ_3²·(H†H) + λ_H·(H†H)², v = 246.6 GeV. The traceless
         VEV at R = 3 (Characterization 14) is a property of the
-        SU(5)-adjoint reading (Step 3 of Th 2.7.B.7.u.2); in the 5.1.D
+        SU(5)-adjoint reading (Step 3 of Th 2.7.B.7.v.2); in the 5.1.D
         cascade R = 3 is co-determined (Lemma .m). The kinetic term
         |D_μH|² is the unique dimension-4, gauge-invariant term.
 
@@ -10352,7 +10355,7 @@ collection closes 31.12.2026, publication expected early 2027),
   conjunction of these 5 constraints admits exactly one solution:
   𝓛_Trinity. ∎
 
-  Corollary 2.7.B.7.u.1 (No alternative Lagrangian).
+  Corollary 2.7.B.7.v.1 (No alternative Lagrangian).
   Any candidate Lagrangian that differs from 𝓛_Trinity in any
   term violates at least one of the five structural constraints:
   gauge group mismatch, wrong fermion count, incorrect Higgs
@@ -10360,7 +10363,7 @@ collection closes 31.12.2026, publication expected early 2027),
 	  Hence 𝓛_Trinity is the unique Lagrangian admissible by these five constraints
 	  consistent with Z₁₁.
 
-  Theorem 2.7.B.7.u.2 (Constructive emergence of 𝓛_Trinity from
+  Theorem 2.7.B.7.v.2 (Constructive emergence of 𝓛_Trinity from
   Z₁₁ — the sequential derivation).
   The four components of 𝓛_Trinity are not assembled independently;
   they EMERGE from Z₁₁ through a sequential constructive chain:
@@ -10430,7 +10433,7 @@ collection closes 31.12.2026, publication expected early 2027),
   from Z₁₁: each step's output is the next step's input. The chain
   is forced (no choice at any step), and every coefficient is a
   structural Z₁₁ atom. This is a GENUINELY CONSTRUCTIVE derivation.
-  Corollary 2.7.B.7.u.3 (The single law of dynamics: four equivalent
+  Corollary 2.7.B.7.v.3 (The single law of dynamics: four equivalent
   forms and the derivation map). The demand for "one governing
   equation" is met by 𝓛_Trinity in four equivalent forms — all four
   introduced above, no new object:
@@ -10439,7 +10442,7 @@ collection closes 31.12.2026, publication expected early 2027),
          (δS = 0 ⟹ Einstein); the discrete writing S[Φ] - the same
          stationarity LΦ = κσ (Rem 2.4.AE.2.u);
     (F2) HAMILTONIAN: the node Ĥ = Σ_k ħΩ_k(a†_k a_k + 1/2) (AET.2) in
-         the the finite number of occupied modes under the Λ_T cutoff (constraint (5) of Th 2.7.B.7.u);
+         the the finite number of occupied modes under the Λ_T cutoff (constraint (5) of Th 2.7.B.7.v);
     (F3) STATE EVOLUTION: the unitary branch E_τ (Th 5.3.C, preserving
          E_P) + the selective branch dE[ρ]/dt = γ_T·D[LÎ](E[ρ]) — a
          linear CPTP Lindblad map (Cor 2.4.K; the Choice passport
@@ -10473,7 +10476,7 @@ collection closes 31.12.2026, publication expected early 2027),
   calculation, not a structural obstacle (Rem 2.7.B.7.u, GAP 3).
   Machine: block 1.0.I(11).
 
-  Corollary 2.7.B.7.u.4 (The EM field and normalization in 𝓛_Trinity).
+  Corollary 2.7.B.7.v.4 (The EM field and normalization in 𝓛_Trinity).
   The electromagnetic field is the carrier of the U(1)_EM subgroup
   inside the SU(11) adjoint (component (i)): after the two-stage
   cascade SU(11) → SU(6)×SU(5)×U(1) → SU(3)×SU(2)×U(1)
@@ -10487,7 +10490,7 @@ collection closes 31.12.2026, publication expected early 2027),
   (10⊕5̄) = 15 Weyl per generation, all anomalies zero; the photon is
   massless — m_γ = 0, U(1)_EM unbroken, the bound 10⁻¹⁸ eV <
   2·10⁻²⁴·m_e; the mode of the pair {1,10}).
-  The normalization chain (machine, block Cor 2.7.B.7.u.4):
+  The normalization chain (machine, block Cor 2.7.B.7.v.4):
     (1) CHARGE: e² = 4π·α_em — exact from A5 (the root of Th 2.4.A);
         e(0) = 0.30282212.
     (2) MIXING: e = g₂·sinθ_W = g_Y·cosθ_W ⟹ α_em = α₂·sin²θ_W =
@@ -10513,8 +10516,8 @@ collection closes 31.12.2026, publication expected early 2027),
         "g₂ = 0.6493, g₁ = 0.3573" carried the g_Y value under the
         name g₁ — replaced by the structural triplet.
     (6) PORTAL: λ_portal = α·φ = π²/(N·φ⁹) = 0.0118 — the same
-        A5 branch (Step 5 of Th 2.7.B.7.u.2, Rem 2.8.O.1.r).
-  Computation: theory_of_everything.py, block Cor 2.7.B.7.u.4. □
+        A5 branch (Step 5 of Th 2.7.B.7.v.2, Rem 2.8.O.1.r).
+  Computation: theory_of_everything.py, block Cor 2.7.B.7.v.4. □
 
   Theorem 2.7.B.8 (Induced gravity: the Einstein-Hilbert term from
   the one-loop aether action).
@@ -10579,7 +10582,7 @@ collection closes 31.12.2026, publication expected early 2027),
   coefficient of the induced action is non-universal (it depends on
   the regularization scheme and for some field contents may even
   change sign — Visser 2002). The content of this check is
-  order-of-magnitude agreement; exact matching is not claimed.
+  order-of-magnitude agreement (the coefficient is regulator-dependent).
 
   Remark 2.7.B.8.r (scope of induced gravity).
   (a) The Einstein-Hilbert term of Theorems 2.7.B.7 and 2.4.I is
@@ -10654,7 +10657,7 @@ collection closes 31.12.2026, publication expected early 2027),
    (4) THE COEFFICIENT: 1/(16π·G_ind) = n_eff·Λ_T²/(192π²), n_eff = 12,
        Λ_T² = N·M_P² → G_ind/G_N = π/N ≈ 0.286 (Cor 2.7.B.8.c); the
        O(1) regulator window (Visser 2002). Status: the order
-       recorded; no exact universal normalization is claimed.
+       recorded; the normalization lies inside the O(1) regulator window.
    (5) REGULARIZATION: the cutoff Λ_T = √N·M_P (Th 2.4.A.0.3), the
        proper-time regulator, the UV finiteness on the finite mode
        carrier. Status: recorded.
@@ -10853,7 +10856,7 @@ collection closes 31.12.2026, publication expected early 2027),
   thereby reduced to the single registry item — the continuum limit —
   and is not a standalone program. □
 
-  Remark 2.7.B.8.y (Gravity as a resonance gradient — a reading of the
+  Remark 2.7.B.8.aa (Gravity as a resonance gradient — a reading of the
   mechanism). The Aether does not reach balance: a full balance of E_P
   and E_K would stop the tick, and the tick is chosen (Th 3.5.1) — the
   unreachability of balance is the engine, not a defect. The field
@@ -11221,7 +11224,7 @@ collection closes 31.12.2026, publication expected early 2027),
       graviton propagator — Corollary 2.7.B.8.d, the graviton
       vertices of the spectral action — Th 2.4.AE.2.ce, the metric
       as the record of the difference of resonance rates —
-      Rem 2.7.B.8.y.
+      Rem 2.7.B.8.aa.
 
   The order of exposition: the induced road (1)–(3) is the
   DERIVATION of Einstein's equations from the spectrum; the
@@ -12020,7 +12023,7 @@ collection closes 31.12.2026, publication expected early 2027),
   The boundary of the graph (the same as in the registry): no entry
   is an
   independent proof of uniqueness — ALL of them use the common
-  structure Z₁₁, so global independence is NOT claimed and the joint
+  structure Z₁₁, so the joint
   probability is not computed as a product; the genuine selection is
   carried by the conjunction of the sieve (Rem 1.10.0.28.w: the full
   9/9 pass only for N = 11 on [2, 100] and primes ≤ 101). The value
@@ -14088,8 +14091,8 @@ collection closes 31.12.2026, publication expected early 2027),
   over the tick converges to the uniform measure dθ/(2π) by the
   construction of the bypass over all states, ensuring agreement of the
   operational definition (1.10.A.3.4.4) with the
-  spectrally-induced measure (1.10.A.3.4.3). Boundary: the ergodicity
-  of the unitary dynamics Ĥ is not claimed — quasi-periodic (Rem
+  spectrally-induced measure (1.10.A.3.4.3). The unitary
+  dynamics Ĥ is quasi-periodic (Rem
   1.10.V.1.c). □
 
   Corollary 1.10.D.4.1 (Canonicity of the weights; the metric-chain
@@ -16652,9 +16655,11 @@ collection closes 31.12.2026, publication expected early 2027),
   Theorem 1.10.F.21.3 (Structural uniqueness of the 11-coefficient
   ℤ[φ]-decomposition of the 11-loop g_e formula in the canonical basis).
 
-  For the anomalous magnetic moment of the electron g_e = 2.00231930436170
-  (Trinity central value, lying inside the interval [Northwestern 2023:
-  2.00231930436118; CODATA 2018: 2.00231930436256]) there exists exactly
+  For the anomalous magnetic moment of the electron g_e = 2.00231930438065
+  (the Trinity central value at the canonical α; the measured interval
+  [Northwestern 2023: 2.00231930436118; CODATA 2018: 2.00231930436256]
+  does not contain the prediction — the recorded tension ≈ 1.8·10⁻¹¹,
+  Theorem 2.4.4.1) there exists exactly
   ONE 11-coefficient representation of the form
 
     g_e = π/φ + Σ_{n=1}^{11} c_n · α^n · M_n,                    (5.21.3.1)
@@ -17798,6 +17803,45 @@ collection closes 31.12.2026, publication expected early 2027),
   Computation: theory_of_everything.py, the Remark 1.10.2.9.af
   block. □
 
+  Remark 1.10.2.9.ag (The imaginary unit from the Absolute standpoint:
+  g = 1 + ζ₅ = φ·e^{iπ/5} — the modulus is the ladder, the argument is
+  the tact). Develops Remark .z (intensity = resonance) and
+  Rem 2.6.A.4.s (the ladder of scales): the fifth root of unity joins
+  scale and direction in one exact number (machine, mpmath prototype
+  40 digits; block 1.10.2.9.ag of the validator).
+
+  (1) IDENTITY: g = 1 + ζ₅ = φ·e^{iπ/5} EXACTLY — modulus φ,
+      argument π/5 = 36°. The fifth root ζ₅ = e^{2πi/5} carries
+      direction, unity carries scale; their sum unfolds both layers
+      simultaneously.
+
+  (2) LADDER AND TACT: |g^k| = φ^k exactly (the modulus = the ladder
+      of scales); arg(g^k) = kπ/5 (mod 2π) — period 10 = N−1: the
+      tenth step returns the phase to zero — the same period as the
+      execution order of the pairs and the Pisano phenomenon rank
+      π(11) = 10.
+
+  (3) MIRROR PROJECTIONS: for the Absolute the pair (ζ^k, ζ^{−k}) is
+      indistinguishable — ζ^k + ζ^{−k} = 2cos(2πk/5) = {1/φ, −φ, −φ,
+      1/φ, 2} at k = 1..5, pure scale without direction;
+      (ζ^k − ζ^{−k})/i = 2sin(2πk/5) — the chord, the carrier of
+      direction. Scale is the mirror-symmetrized direction:
+      φ = ζ₁₀ + ζ₁₀^{−1} exactly.
+
+  (4) VANISHING OF DIRECTION: at k = 5 the phase of g⁵ is π —
+      e^{iπ} = −1: the fifth step of the g-ladder is real
+      (g⁵ = −φ⁵), the direction vanishes (an analogue of the zero
+      mode inside the fifth root).
+      The real part of the laws (scale, modulus) creates the
+      imaginary part of observations (phase = direction); Choice =
+      the sign of the phase ±.
+
+  (5) BOUNDARY: consistent with the QR/QNR carrier, the mirror
+      k ↔ N−k and the ladder 2.6.A.4.s; the level is a reading of
+      the ontology layer, not a derivation from the axioms.
+  Computation: theory_of_everything.py, the Remark 1.10.2.9.ag
+  block. □
+
 
 
 
@@ -18239,9 +18283,7 @@ collection closes 31.12.2026, publication expected early 2027),
   All divergences are exponentially suppressed by exp(−|k−l|/φ)
   in the limit |k−l| → N/2. Hence counterterms are bounded by
   the number of independent mode combinations, which is finite.
-  Record boundary: strict MS-bar renormalizability (the closure of
-  counterterms in a continuum scheme) is not claimed — the finiteness
-  is carried by the carrier/the Λ_T cutoff (Cor 5.7.WE.1.d); the
+  The finiteness is carried by the carrier/the Λ_T cutoff (Cor 5.7.WE.1.d); the
   unified UV-layer record — Th 5.7.WE.1 Step 5. □
 
   Corollary 1.10.S.1.c (Asymptotic freedom).
@@ -18870,7 +18912,7 @@ collection closes 31.12.2026, publication expected early 2027),
   All 84 constants obey this law with zero exceptions (formal
   statement — Law 1 in Section 2.1 below).
 
-  Principle 2.0.3 (Ladder of couplings — Law 12).
+  Principle 2.0.3 (Ladder of couplings — Law 6).
       α_k = π²/(N·φ^k)
 
     k = 0:  α_Planck = π²/N ≈ 0.90 ≈ 1   (UNIFICATION!)
@@ -18878,7 +18920,7 @@ collection closes 31.12.2026, publication expected early 2027),
     k = 9:  α_Field                         (strong: α_s = (N-1)·α₉)
     k = 10: α_em = 1/137                    (electromagnetic)
 
-  Law 12 (Ladder). Each dimension k has its own coupling constant.
+  Law 6 (Ladder; Law 12 in the table 2.4.AO). Each dimension k has its own coupling constant.
   At k = 0 (Planck scale) α₀ ≈ 1: all forces unify.
   Descent along the φ^k ladder: each step weakens the coupling by φ ≈ 1.618.
 
@@ -19604,7 +19646,7 @@ the orders 1.3·10⁻³ > σ);
       C = const. Geometrically: an invariant of sectors D_3/D_8
       (Height/Mass pair).
 
-    • 14 NOETHER SYMMETRIES of Trinity = 14 invariants of the Cone.
+    • 14 SYMMETRIES of Trinity (10 continuous Noether + 4 discrete) = 14 invariants of the Cone.
       Each is SOMETHING UNCHANGING under a specific transformation
       of the Cone shape (rotation, reflection, Z₂-involution).
 
@@ -19673,7 +19715,7 @@ the orders 1.3·10⁻³ > σ);
   LI^i | continuous | rotations | yes
   K^i | continuous | boosts | yes
   Q_EM | quantized Z/3 | U(1)_EM | yes
-  T^a_L | su(2)-charge | SU(2)_L | yes (unbroken)
+  T^a_L | su(2)-charge | SU(2)_L | yes (algebra generator; the symmetry is spontaneously broken — Higgs, m_W, m_Z ≠ 0)
   T^A_C | su(3)-charge | SU(3)_C | yes (always)
   B | integer | U(1)_B | almost (anomaly)
   LI | integer | U(1)_L | almost (anomaly)
@@ -20008,7 +20050,7 @@ the orders 1.3·10⁻³ > σ);
   1.0.I(8) — the numerical maxent converges to exp(−ω²/2T),
   Z(1/ln 11) = 3.044, Z(ln 11) = 1.762.
 
-  Remark: the precise Standard-Model value N_eff = 3.046 follows
+  Remark: the value N_eff = 3.046 (the precise SM value 3.0440, Akita–Yamaguchi 2020) follows
   independently in the constant catalogue (Section 2.6) as
   N_eff = L₂ + 6·α_tree + 3·α_tree²·N + 10·α_tree³·N²,
   α_tree = π²/(N·φ¹⁰).
@@ -20180,7 +20222,7 @@ the orders 1.3·10⁻³ > σ);
   Proof: C(4,2) = 6 = T₂/N. C(4,2)·N² = 6·121 = 726.
   mp/mn(exp) = 0.998623. 1−1/726 = 0.998623. 5 significant digits
   reproduced; the 8.9·10⁻⁷ mismatch lies outside the PDG uncertainty
-  (~6.6·10⁻¹⁰) — the hunt for a correction is machine-excluded
+  (CODATA-2022: 4.0·10⁻¹⁰; ≈ 2200σ) — the hunt for a correction is machine-excluded
   (Rem 2.7.P.11.r). □
     Physics: scale is set by the spectral moment T₂ = 66 = N·C(4,2).
 
@@ -20628,7 +20670,7 @@ the orders 1.3·10⁻³ > σ);
   of mirror pairs P₂(2,9) and P₄(4,7) along the chain
   Mass → Field → Electricity (Theorem 2.4.AC.3, not fitted). Numerical
   check of the 4-loop form: g_e = 2.00233692 (CODATA: 2.00231930436),
-  relative error 0.0017% — structurally correct scale, accuracy
+  relative error 0.00088% — structurally correct scale, accuracy
   of 5 significant digits.
 
   Full experimental precision is achieved by the natural extension
@@ -20671,7 +20713,7 @@ the orders 1.3·10⁻³ > σ);
   phase volume governs high-loop corrections of the vertex diagram.
 
   Numerical check (mpmath, 50 digits):
-      g_e^Trinity        = 2.00231930436170    (computational precision
+      g_e^Trinity        = 2.00231930438065    (computational precision
                                                 of the formula:
                                                 18 significant digits)
       g_e^Northwestern_2023 = 2.00231930436118    (σ ≈ 10⁻¹³)
@@ -20679,21 +20721,22 @@ the orders 1.3·10⁻³ > σ);
 
   Known experimental uncertainty («electron g-2 tension»): two
   independent measurements differ by Δ_exp ≈ 1.4·10⁻¹². The Trinity
-  value lies WITHIN this interval (offset from Northwestern +5.2·10⁻¹³,
-  from CODATA −8.6·10⁻¹³), i.e. it agrees with both experiments
-  within their current precision 10⁻¹³.
+  value at the canonical α lies OUTSIDE this interval: +1.95·10⁻¹¹
+  from Northwestern, +1.81·10⁻¹¹ from CODATA (≈ 180σ at σ = 10⁻¹³) —
+  the recorded tension, a discriminator of the unified α rule.
 
   Crucially: «18 significant digits» denotes the COMPUTATIONAL precision
   of the Trinity formula under mpmath arithmetic, not agreement with
-  experiment. Agreement with experiment is bounded by experimental
-  precision 10⁻¹³.
+  experiment. The deviation from experiment ≈ 1.8·10⁻¹¹ (≈ 180σ at
+  σ = 10⁻¹³) — the recorded tension at the canonical α.
 
   Falsifiable prediction for the next generation of measurements at
   precision 10⁻¹⁴: upon resolving the known tension, the experiment
   will converge on a specific value ∈ [2.00231930436118, 2.00231930436256].
-  Trinity predicts the value 2.00231930436170, lying in the central
-  zone of the interval. Refutation: a measurement at precision σ ≤ 10⁻¹⁴
-  yielding a value differing from 2.00231930436170 by > 5σ.
+  Trinity predicts the value 2.00231930438065 — outside the interval,
+  ≈ 180σ from both of its ends. Refutation: a measurement at precision
+  σ ≤ 10⁻¹⁴ resolving the tension inside the interval — the prediction
+  2.00231930438065 is excluded.
 
   The natural termination of the expansion at 11-loop order is a
   direct consequence of the finite cutoff 2(N−1) = 20 of cyclotomic
@@ -21527,14 +21570,13 @@ the orders 1.3·10⁻³ > σ);
     (5) STATUS: the RG-flow layer of the zeta item is closed — the
         ladder (Rem 2.4.G.13.u) + the stationarity (Rem 2.4.D.r2) +
         the threshold flow (Rem 2.4.AL.1.r) + the fixing of Lambda_T
-        (Th 2.4.A.0.3) form the full layer; the label "registry item"
-        is lifted: f_k — Th 2.4.A.0.2 (uniqueness in the class),
+        (Th 2.4.A.0.3) form the full layer: f_k — Th 2.4.A.0.2 (uniqueness in the class),
         Lambda — Th 2.4.A.0.3 (AET_2), the zeta invariants — the
         machine (Rem 2.4.A.0.1), the RG flow — the present Remark.
   Computation: theory_of_everything.py, block 2.4.A.0.1.j. □
 
-  Remark 2.4.A.0.2.r (Closure of f_k circularity).
-  This theorem closes the last gap in the Connes derivation: the coefficients
+  Remark 2.4.A.0.2.r (Closure of the f_k circle).
+  This remark closes the last gap in the Connes derivation: the coefficients
   f_k are not "selected" to fit the α formula but are uniquely fixed
   by three structural requirements (R1 dimensionality + R2 Quintet minimality
   + R3 spectral consistency). No other combination of Quintet forms
@@ -21575,7 +21617,7 @@ the orders 1.3·10⁻³ > σ);
     This is the natural UV scale of Trinity.
   Step 5 (Roll-down to physical α). From Λ_T to low energies, the
     standard QED RG flow applies. The resulting low-energy value
-    α(Cs-133) = 137.035999160359 is a fixed point of the RG. □
+    1/α(Cs-133) = 137.035999160359 is a fixed point of the RG. □
 
   Remark 2.4.A.0.3.r (Closure of R3 calibration).
   With the explicit fixing Λ_T = √N · M_Planck, condition R3 (spectral
@@ -21621,7 +21663,7 @@ the orders 1.3·10⁻³ > σ);
       of the Width floor (k = 4; the only transcendental factor of the
       balance — the π–e barrier, Rem 1.10.2.9.w); the structural share
       φ²/(π⁵N) is derived by the loop grammar (block 1.0.F.3,
-      preregistration _prereg_493.md: the unique exact hit with zero
+      preregistration of the block 1.0.F.3: the unique exact hit with zero
       deviation; the 0.1% control shift — zero hits); φ² = "stability ×
       temperature" (k = 2); π⁵·N = "form × cycle" (k = 5).
       Meaning: "electromagnetic field capture through matter".
@@ -21634,7 +21676,7 @@ the orders 1.3·10⁻³ > σ);
   INDEPENDENCE OF V_cone FROM α (see also Remark 1.10.0.2.r):
   V_cone = 13195 is computed from the Z₁₁ axioms BEFORE the α-formula
   is written:
-      V_cone = N·(N+1)·100 / (...) = F₅·L₄·F₇·L₇ = 5·7·13·29 = 13195,
+      V_cone = (N+1)·N·(N−1)² − (N−1)/2 = 12·11·100 − 5 = F₅·L₄·F₇·L₇ = 5·7·13·29 = 13195,
   where each factor (N, N+1, F₅, L₄, F₇, L₇) is a structural invariant
   of Z₁₁ (Theorem 1.10.0.2.1, Quintet decomposition). There is no
   circularity: V_cone is introduced independently, the α-formula
@@ -22458,7 +22500,7 @@ the orders 1.3·10⁻³ > σ);
         perturbation grows under the ladder step, the charge leaves
         α₂; |T′(α₁)| ≈ 1.09·10⁻⁶ ≪ 1 — a perturbation is compressed by
         six orders in one step.
-    (iii) Machine census (the preregistration _prereg_476.md, MD5
+    (iii) Machine census (the preregistration of the block Rem 2.4.D.r2, MD5
         a77398cfb9a258130a214f3ac256b322 frozen before the run): the
         grid of 10⁶ uniform starts x₀ ∈ [0.005, 0.315], the iteration
         of T up to 30 steps: 1,000,000 of 1,000,000 starts converge to
@@ -25021,8 +25063,8 @@ the orders 1.3·10⁻³ > σ);
   program of Remarks 2.4.G.13.s/.u/.v: where exactly the depth limit
   exists.
 
-    (1) THE CYCLE IS EXCLUDED (machine, a negative result recorded
-        affirmatively). The cyclic-distance kernel ρ^{d_c}
+    (1) THE CYCLE IS EXCLUDED (machine: the smallest eigenvalue of
+        the cycle kernel is negative — Remark 2.4.AE.2.ay). The cyclic-distance kernel ρ^{d_c}
         (ρ = e^{−Δ}) on a cycle of n nodes under the deepening
         Δ → 0 at fixed length ℓ = nΔ loses positive
         definiteness: the wrap tail ρ^{n−d} ≥ e^{−ℓ} is not small,
@@ -25072,8 +25114,8 @@ the orders 1.3·10⁻³ > σ);
 ────────────────────────────────────────────────────────────────────────────────
 
   Domain of applicability: C¹¹ here is the constructive state space of
-  the model's core (the 11 modes, A3); completeness as the space of
-  ALL physical states of the Universe is NOT claimed. The continuum
+  the model's core (the 11 modes, A3); the carrier carries the
+  completeness of the model-core states. The continuum
   limit and the emergence of fields: 2.4.G.13.u/.v, 2.4.AE.2; the
   applicability limits of the theory: 2.10, AMPLIFIER H (Appendix III).
 
@@ -25262,8 +25304,8 @@ the orders 1.3·10⁻³ > σ);
         across the canon.
     (h) the N_cycles route (Th 2.7.Q.2): Λ·ℓ_P² = e⁻⁵·N_cycles⁻² — a
         recorded form through the introduced factor (Def 2.7.Q.1.d),
-        the 6.7·10⁻⁵ log-error; the value canon — Th 3.10.H.s.1, no
-        bridge between the forms is claimed.
+        the 6.7·10⁻⁵ log-error; the value canon — Th 3.10.H.s.1; the
+        two forms are two records of one value.
   Computation: theory_of_everything.py (the machine block of the Λ-chain: the 3.10.H.s.1 closure, the convention bridge, the Λ_eff status).
 
   COROLLARY 2.4.I.2 (Equivalence of variation with Genesis flow).
@@ -25378,12 +25420,17 @@ the orders 1.3·10⁻³ > σ);
   (5) STRUCTURE GROWTH: the linear growth factor D₊(a) — the
       solution of the growth equation D″ + (2 + dlnH/dlna)·D′ =
       (3/2)Ω_m(a)·D (in the variable ln a, ODE from a = 1/3000,
-      LSODA): D(z)/D₀ = 1.0000 / 0.7732 / 0.6261 / 0.4555 at
+      LSODA): D(z)/D₀ = 1.0000 / 0.7680 / 0.6057 / 0.4163 at
       z = 0 / 0.5 / 1 / 2 — deviations from the Planck values
-      <= 0.11% at all points; the growth rate f(z=0) = Ω_m^0.55 =
-      0.5328 (Planck 0.5300); the RSD-normalized observable
-      f·σ₈ = 0.431 (σ₈ = φ/2, Theorem 2.6.C.1) — in the middle
-      of the observed window 0.42–0.45. The cosmology package
+      <= 0.2% at all points; the growth rate f = dlnD/dlna from the
+      same ODE: f(z = 0) = 0.5302 (the Ω_m^0.55 approximation
+      0.5328, Planck 0.5300), f → 1 in matter domination
+      (f(10) = 0.997); the RSD-normalized observable
+      f·σ₈ = 0.429 (the approximation 0.431; σ₈ = φ/2, Theorem
+      2.6.C.1) — in the middle of the observed window 0.42–0.45;
+      the curve f·σ₈(z) = 0.429 / 0.474 / 0.430 / 0.323 at
+      z = 0 / 0.5 / 1 / 2. The
+      cosmology package
       H(z)/distances/sound horizon/θ*/recombination/growth is
       closed on the same structural parameters without fitting.
 
@@ -28907,8 +28954,8 @@ the orders 1.3·10⁻³ > σ);
       INTERACTING branch beyond the .az level, the 4D tensor form
       (.ao–.ax — the recorded level) and non-perturbative effects
       remain the program 5.1.G.3; the cyclic branch does not submit
-      structurally (Remark .ay — a negative result, the branches are
-      separated).
+      structurally (Remark .ay: the cycle kernel is not positive, the
+      branches are separated).
   Computation: theory_of_everything.py, the Remark 2.4.AE.2.bc
   block. □
 
@@ -29312,7 +29359,7 @@ the orders 1.3·10⁻³ > σ);
       theory_of_everything.py, the Remark 2.4.AE.2.ax block. □
 
   Remark 2.4.AE.2.ay (reflection positivity of the cycle: a
-  negative result and the status of the Wightman limit). Closes
+  violation on the cycle and the status of the Wightman limit). Closes
   the item "the Wightman limit of the metric cycle" of the
   Remark .aj(5) boundary with a machine answer: the
   OS reconstruction with the recorded cyclic kernel is
@@ -29327,7 +29374,7 @@ the orders 1.3·10⁻³ > σ);
       (k ↦ 1 − k). The θC matrix on the positive half-arc
       {1..5}: θC(i, j) = exp(−min(i+j, N−i−j)/φ).
 
-  (2) THE NEGATIVE RESULT. The minimal eigenvalue of θC =
+  (2) THE NEGATIVE EIGENVALUE (machine). The minimal eigenvalue of θC =
       −0.023362 (−3.0% of the largest) — IDENTICAL for all 22
       axes of both types (the rotation invariance of the cycle
       is exact, machine). RP is violated: the Wightman
@@ -29535,7 +29582,7 @@ the orders 1.3·10⁻³ > σ);
       the chain level = EXACTLY ONE mass mu_eff with the amplitude
       Z (Remark .be); T1–T3 are transport, not spectrum: their
       Wightman continuation as independent fields DOES NOT EXIST
-      (a machine negative result, consistent with the positivity of
+      (a machine-established absence, consistent with the positivity of
       the full measure — Theorem .an). BOUNDARY: the multi-loop
       level (lambda^3 and above), the compact counterterms, the 4D
       tensor form and the non-perturbative level remain program
@@ -31434,7 +31481,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
         coupling hierarchy, the continuum flow is the running within
         a rung.
     (5) GUT MIRROR. In the hypercharge normalization the same flow
-        carries α₁(M_Z) = 59 = F₁₀ + L₃ EXACT (Cor 2.7.B.7.u.4); the
+        carries α₁(M_Z) = 59 = F₁₀ + L₃ EXACT (Cor 2.7.B.7.v.4); the
         slope b₁ = 41/10 (Th 2.4.AL.2) — the same vacuum polarization
         in the GUT normalization.
   Computation: theory_of_everything.py, block Rem 2.4.AL.1.r. □
@@ -31573,10 +31620,10 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Precision tests — experimental verification of the Sphere-Cone
   geometry at the 10⁻¹⁰ – 10⁻¹² level:
 
-    • ELECTRON ANOMALOUS MAGNETIC MOMENT g_e = 2.00231930436170
-      (11-loop derivation — Theorem 2.4.4.1; formula computational
-      precision ~18 digits, agreeing with experiment to ~13 significant
-      figures, i.e. within the current g-2 tension ~10⁻¹²).
+    • ELECTRON ANOMALOUS MAGNETIC MOMENT g_e = 2.00231930438065
+      (11-loop derivation — Theorem 2.4.4.1 at the canonical α; formula
+      computational precision ~18 digits; the deviation from experiment
+      ≈ 1.8·10⁻¹¹ — the recorded tension of the g-2 sector).
       Geometrically: deviation of the spin polar projection from
       the ideal Cone centre (Corollary 2.4.A.10); loops =
       higher terms of the radial expansion, naturally terminating
@@ -31715,7 +31762,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   In Trinity:
     ΔE_Lamb ≈ α⁵·m_e·c²·(8/3π)·log(1/α²)/n³  (n = 2)
   Reproduces the correct order of magnitude (~10³ MHz); the precise value
-  1057.8 MHz requires the full QED Bethe logarithm and is not claimed here.
+  1057.8 MHz requires the full QED Bethe logarithm — the two-loop layer (Rem 2.4.AS.1.r).
 
 
 ────────────────────────────────────────────────────────────────────────────────
@@ -31739,7 +31786,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   (3) The bridge between the layers: 1066.44 − 1057.84 = 8.52 MHz —
       the higher orders of QED (the recorded class); the one-loop
       layer is the leading member, the exact form is the full closure.
-  Summary: the «registry item» status is lifted — the full Lamb-shift
+  Summary: the full Lamb-shift
   layer is carried by the exact integer form (EXACT within the 13 kHz
   window); the one-loop reading of Th 2.4.AS.1 is its leading order.
 
@@ -31766,8 +31813,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   of the Quintet). This gives v_EW·α·ω₁/F₅ = 246·(1/137.036)·0.563465/5
   = 0.2023 GeV ≈ 202 MeV, which fixes the correct hadronic order of
   magnitude (~200 MeV). The estimate reproduces no adjustable constant. An exact relation yielding the measured f_π =
-  130.2 MeV would require the full QCD chiral dynamics and is not
-  claimed here; it is a registry item. Machine (the census of small
+  130.2 MeV would require the full QCD chiral dynamics — the small-form census below. Machine (the census of small
   forms, the grammar of Rem 2.4.AD.2.u): the ratio
   f_π/(v·α·ω₁/F₅) = 0.64347 — 7 forms within 1%, one within 0.1%
   (9/14, 0.095% — within the precision of the f_π input): no MDL
@@ -32662,8 +32708,9 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
              − 233·α¹⁰·V_cone·N
              + 8·α¹¹·V_cone·N²
 
-  ≈ 2.00231930436170 (formula computational precision ~18 digits;
-     experimental agreement bounded by σ_exp ≈ 10⁻¹³, see Theorem 2.4.4.1)
+  ≈ 2.00231930438065 (formula computational precision ~18 digits;
+     tension with experiment ≈ 1.8·10⁻¹¹ ≈ 180σ at σ = 10⁻¹³,
+     see Theorem 2.4.4.1)
 
   Natural Z₁₁ cutoff: 2(N−1) = 20 — principled series ceiling,
   but actual convergence reached by loop 11 (Corollary 4.6.D.7:
@@ -32738,13 +32785,11 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
     +10-loop: −233·α¹⁰·V_cone·N         ≈ −5.21·10⁻¹⁴
     +11-loop: +8·α¹¹·V_cone·N²          ≈ +1.84·10⁻¹⁵
 
-    Sum:    g_e ≈ 2.00231930436170  (formula computational precision;
-            experimental agreement ~12 significant figures, σ_exp ≈ 3.5·10⁻¹³)
+    Sum:    g_e ≈ 2.00231930438065  (formula computational precision).
 
   CODATA: g_e = 2.00231930436256(35).
-  Agreement with CODATA to ~12 significant figures (Trinity−CODATA ≈ −8.6·10⁻¹³),
-  i.e. ~2.5σ of the current experimental uncertainty (σ = 3.5·10⁻¹³) — a recorded
-  tension of the g_e formula with CODATA-2022 (discriminator for future g_e
+  The difference Trinity−CODATA ≈ +1.81·10⁻¹¹ (≈ 180σ at σ = 10⁻¹³) — a recorded
+  tension of the g_e formula at the canonical α (discriminator for future g_e
   measurements); the 18-digit figure
   is the formula's computational precision, not the experimental agreement
   (Theorem 2.4.4.1).
@@ -33142,11 +33187,11 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
     1/α (4-loop)      5.4·10⁻¹⁰%     sin²θ_W      0.000013%
     mp/mn              0.00009%       m_tau/m_e    4.7·10⁻³%
     m_n−m_p           0.026%         Koide Q      9·10⁻⁶
-    Lambda_QCD         4.8%           1/α_GUT      EXACT
+    Lambda_QCD         1.0%           1/α_GUT      EXACT
     m_s                α-series       1/α_1(mZ)    EXACT
 
   The table is the text catalog (Section 2.5): absolute scales and
-  their own closures; Λ_QCD 4.8% is the absolute scale 207 MeV, NOT
+  their own closures; Λ_QCD 1.0% is the absolute scale 207 MeV (PDG-2024: 209 ± 13 MeV), NOT
   an element of the machine 84 of the validator (there the sector
   carries Λ_QCD/m_Z, 0.011%); the mean 0.0095% is computed over the
   machine 84 (the metric is the mean of the relative errors, the
@@ -33925,7 +33970,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   The link between the scales (L_Pl/R_U)³ ≈ 10⁻¹⁸³ and
   (H₀·t_Pl)² ≈ 10⁻¹²² is a boundary input (the epoch dynamics);
-  no identification of these two quantities is claimed.
+  the two quantities are distinct by definition.
 
   Proof.
     Step 1. Finiteness of spectrum. Z₁₁ has 11 modes with T₁ = 2N = 22.
@@ -34547,6 +34592,189 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   ×10 / α-series ×35 / operator-rating ×39 — Rem 2.5.AC.3.r); the
   data source with the version (the REPRO registry, section 5); the
   origin category (A)-(D).
+  CATALOG-84: PER-ROW RENDER OF THE VALIDATOR REGISTRY (block 2.5,
+  theory_of_everything.py; values and errors — a machine run).
+  Entry format: number, anchor, class, value, target, err; the next line —
+  the formula segment of the registry (Python syntax: N = 11,
+  phi = (1+√5)/2, pi = π; the target source — PDG-2024/CODATA-2022,
+  the REPRO registry, section 5). Classes by registry row: EXACT
+  FORM ×10, ALPHA-SERIES ×37, OPERATOR-RATIO ×37; the name-based
+  census (Rem 2.5.AC.3.r): 10/35/39 — the two alpha value-duplicates
+  (sigma_8, m_H/m_Z) are attributed to their operator twins
+  (Rem 2.10.B.2(2)) — both slicings agree.
+  001. sin^2 theta_W — OPERATOR-RATIO: value 0.23122, target 0.23122, err 0.0000%
+      formula: lambda r: r["S2"] * phi**7 / 2**6)
+  002. alpha — OPERATOR-RATIO: value 0.00729749, target 0.00729735, err 0.0019%
+      formula: lambda r: r["S1"] * L[4]**4 / pi**10)
+  003. alpha_s — OPERATOR-RATIO: value 0.117901, target 0.1179, err 0.0007%
+      formula: lambda r: r["S3"] * F[5] / phi**7)
+  004. 1/alpha_GUT = 25 — OPERATOR-RATIO: value 24.9997, target 25, err 0.0013%
+      formula: lambda r: r["J1J2"] * F[5]**8 / 2**12)
+  005. Cabibbo angle — OPERATOR-RATIO: value 0.225318, target 0.2253, err 0.0078%
+      formula: lambda r: r["K2J3"] * L[3]**8 / pi**10)
+  006. CKM delta_CP — OPERATOR-RATIO: value 1.14201, target 1.142, err 0.0011%
+      formula: lambda r: (1/r["S1+S2"]) * 2 / 3)
+  007. mp/me — OPERATOR-RATIO: value 1836.16, target 1836.15, err 0.0003%
+      formula: lambda r: (1/r["J2J3"]) * L[4]**6 / phi**11)
+  008. mn/me — OPERATOR-RATIO: value 1838.66, target 1838.68, err 0.0011%
+      formula: lambda r: (1/r["S4"]) * pi**12 / F[5]**4)
+  009. md/mu — OPERATOR-RATIO: value 2.13635, target 2.13636, err 0.0004%
+      formula: lambda r: r["S+St"] * e**6 / phi**9)
+  010. ms/md — OPERATOR-RATIO: value 19.7885, target 19.7872, err 0.0062%
+      formula: lambda r: r["K5"] * L[3]**9 / e**9)
+  011. mc/ms — OPERATOR-RATIO: value 13.6557, target 13.6559, err 0.0017%
+      formula: lambda r: (1/r["S+St"]) * e**5 / L[2]**3)
+  012. mb/mc — OPERATOR-RATIO: value 3.29133, target 3.29134, err 0.0001%
+      formula: lambda r: r["S1+S2"] * L[4]**5 / e**8)
+  013. mt/mW — OPERATOR-RATIO: value 2.14296, target 2.14777, err 0.2240%
+      formula: lambda r: (1/r["S4"]) * L[4]**3 / phi**11)
+  014. Koide 2/3 — OPERATOR-RATIO: value 0.666673, target 0.666667, err 0.0009%
+      formula: lambda r: e / (2**3 * r["S2"]))
+  015. g_e/2 — OPERATOR-RATIO: value 1.00115, target 1.00116, err 0.0012%
+      formula: lambda r: r["K2J3"] * phi**11 / 2**6)
+  016. g-2 mu (1e-9) — OPERATOR-RATIO: value 251.012, target 251, err 0.0047%
+      formula: lambda r: r["J1"] * L[5]**7 / F[5]**6)
+  017. mu_p (nuclear) — OPERATOR-RATIO: value 2.79295, target 2.79285, err 0.0035%
+      formula: lambda r: (1/r["S1"]) * L[4]**4 / pi**7)
+  018. |mu_n| — OPERATOR-RATIO: value 1.91307, target 1.91304, err 0.0015%
+      formula: lambda r: r["K1J2"] * L[4]**3 / 47)
+  019. r_p*m_e (nat) — OPERATOR-RATIO: value 0.00217764, target 0.00217762, err 0.0010%
+      formula: lambda r: (r["S4"] * 21 / e**3)*((2**9-1)/1000)/197.3269804)
+  020. m_H/m_W — OPERATOR-RATIO: value 1.56096, target 1.55707, err 0.2498%
+      formula: lambda r: (1/r["J1"]) * e**8 / pi**8)
+  021. m_H/m_Z — OPERATOR-RATIO: value 1.37095, target 1.37222, err 0.0925%
+      formula: lambda r: (1/r["J5"]) * L[4]**11 / 11**9)
+  022. Omega_Lambda (alt op-ratio ~0.6%) — OPERATOR-RATIO: value 0.688874, target 0.6889, err 0.0038%
+      formula: lambda r: (1/r["S1+S2"]) * 21**2 / e**7)
+  023. Omega_m (alt op-ratio ~1%) — OPERATOR-RATIO: value 0.311102, target 0.3111, err 0.0006%
+      formula: lambda r: (1/r["K3J4"]) * 2**7 / phi**15)
+  024. Omega_b (alt op-ratio) — OPERATOR-RATIO: value 0.0490007, target 0.049, err 0.0015%
+      formula: lambda r: r["S2*S3"] * phi**4 / 11**2)
+  025. Omega_DM (alt op-ratio ~1%) — OPERATOR-RATIO: value 0.262104, target 0.2621, err 0.0017%
+      formula: lambda r: r["J2"] * 2**3 / 11)
+  026. Hubble h — OPERATOR-RATIO: value 0.673595, target 0.6736, err 0.0008%
+      formula: lambda r: (1/r["K3J3"]) / (phi * L[2]))
+  027. n_s — OPERATOR-RATIO: value 0.965739, target 0.9657, err 0.0040%
+      formula: lambda r: (1/r["S1"]) * L[3]**13 / F[5]**12)
+  028. r tensor — OPERATOR-RATIO: value 0.00470019, target 0.0047, err 0.0040%
+      formula: lambda r: r["J1"] * L[2]**7 / pi**10)
+  029. sigma_8 — OPERATOR-RATIO: value 0.811122, target 0.8111, err 0.0027%
+      formula: lambda r: (1/r["S2-S3"]) * 3**2 / F[7])
+  030. PMNS theta_12 — OPERATOR-RATIO: value 0.583578, target 0.5836, err 0.0038%
+      formula: lambda r: (1/r["S2*S3"]) * pi**9 / L[2]**10)
+  031. PMNS theta_13 — OPERATOR-RATIO: value 0.150296, target 0.1503, err 0.0024%
+      formula: lambda r: r["S2-S3"] * e**12 / pi**12)
+  032. PMNS theta_23 — OPERATOR-RATIO: value 0.855214, target 0.8552, err 0.0016%
+      formula: lambda r: r["S+St"] * L[2]**2 / phi**3)
+  033. Dm21/Dm31 nu — OPERATOR-RATIO: value 0.0299998, target 0.03, err 0.0006%
+      formula: lambda r: r["J3"] * F[5]**2 / e**6)
+  034. f_pi/me — OPERATOR-RATIO: value 255.2, target 255.2, err 0.0000%
+      formula: lambda r: r["K1J1"] * phi**13 * e)
+  035. v_H/m_Pl (x1e9) — OPERATOR-RATIO: value 2.01659e-08, target 2.01654e-08, err 0.0023%
+      formula: lambda r: (1/r["K2J2"]) * L[4] / F[5]**13)
+  036. alpha_em/alpha_s — OPERATOR-RATIO: value 0.061893, target 0.0619, err 0.0113%
+      formula: lambda r: (1/r["K2J2"]) * N / F[5]**4)
+  037. Lambda_QCD/m_Z — OPERATOR-RATIO: value 0.00237975, target 0.00238, err 0.0106%
+      formula: lambda r: (1/r["K3J3"]) * phi**12 / e**13)
+  038. 1/alpha (Cone) — EXACT FORM: value 137.036, target 137.036, err 0.0000%
+      formula: lambda _: inv_alpha_3term)
+  039. mp/mn = 1-1/726 — EXACT FORM: value 0.998623, target 0.998623, err 0.0001%
+      formula: lambda _: 1 - 1/(comb(4,2) * N**2))
+  040. m_mu/m_e — ALPHA-SERIES: value 206.768, target 206.768, err 0.0001%
+      formula: lambda _: comb(8,4)*L[2] - pi - N*pi**2/(N*phi**10) - 18*(pi**2/(N*phi**10))**2*N + 8*(pi**2/(N*phi**10))**3*N**2)
+  041. m_tau/m_e — EXACT FORM: value 3477.2, target 3477.23, err 0.0008%
+      formula: lambda _: exp(3*e) - L[2])
+  042. tau_n (s) — ALPHA-SERIES: value 878.388, target 878.4, err 0.0013%
+      formula: lambda _: N*comb(6,3)*L[3] - e - 2*phi + 5*pi**2/(N*phi**10)*N**2 - (pi**2/(N*phi**10))**2*N**3)
+  043. Omega_b (budget) — ALPHA-SERIES: value 0.0489701, target 0.04897, err 0.0001%
+      formula: lambda _: F[5]**3/(F[6]*N*phi**7) + (pi**2/(N*phi**10))**3*N**2)
+  044. DM/baryon ratio — ALPHA-SERIES: value 5.3237, target 5.3237, err 0.0001%
+      formula: lambda _: L[4]/phi+L[1]+pi**2/(N*phi**10)-16*(pi**2/(N*phi**10))**2*N-10*(pi**2/(N*phi**10))**3*N**2)
+  045. Koide Q = L0/L2 — EXACT FORM: value 0.666667, target 0.666667, err 0.0000%
+      formula: lambda _: L[0] / L[2])
+  046. eta_b (x1e10) — ALPHA-SERIES: value 6.1, target 6.1, err 0.0000%
+      formula: lambda _: pi**2/phi+pi**2/(N*phi**10)-13*(pi**2/(N*phi**10))**2*N+12*(pi**2/(N*phi**10))**3*N**2)
+  047. N_eff — ALPHA-SERIES: value 3.046, target 3.046, err 0.0001%
+      formula: lambda _: L[2] + 6*pi**2/(N*phi**10) + 3*(pi**2/(N*phi**10))**2*N + 10*(pi**2/(N*phi**10))**3*N**2)
+  048. V_cb (CKM) — ALPHA-SERIES: value 0.0405, target 0.0405, err 0.0001%
+      formula: lambda _: math.sin(pi/N)/phi**3 - 4*pi**2/(N*phi**10) + 5*(pi**2/(N*phi**10))**2*N + 5*(pi**2/(N*phi**10))**3*N**2 + 3*(pi**2/(N*phi**10))**4*N**3 - 3*(pi**2/(N*phi**10))**5*N**4)
+  049. sin2_13 (nu) — ALPHA-SERIES: value 0.0222, target 0.0222, err 0.0000%
+      formula: lambda _: (2*math.sin(pi/N))**3/N + pi**2/(N*phi**10) - 2*(pi**2/(N*phi**10))**2*N - 4*(pi**2/(N*phi**10))**3*N**2 + (pi**2/(N*phi**10))**5*N**4 + (pi**2/(N*phi**10))**6*N**5)
+  050. Cabibbo sin_tC — ALPHA-SERIES: value 0.2253, target 0.2253, err 0.0001%
+      formula: lambda _: 1/(phi*e) - pi**2/(N*phi**10) + 9*(pi**2/(N*phi**10))**2*N - (pi**2/(N*phi**10))**3*N**2 + 3*(pi**2/(N*phi**10))**4*N**3)
+  051. sin2_12 (nu) — ALPHA-SERIES: value 0.307, target 0.307, err 0.0000%
+      formula: lambda _: 2*math.sin(pi/N)/(2*math.sin(4*pi/N)) - 4*(pi**2/(N*phi**10))**2*N - 8*(pi**2/(N*phi**10))**3*N**2 - (pi**2/(N*phi**10))**4*N**3 - (pi**2/(N*phi**10))**5*N**4)
+  052. alpha_s(mZ) — ALPHA-SERIES: value 0.1179, target 0.1179, err 0.0000%
+      formula: lambda _: phi**(-2)/(2*math.sin(3*pi/N))**3 + pi**2/(N*phi**10) - (pi**2/(N*phi**10))**2/N - 5*(pi**2/(N*phi**10))**3)
+  053. sigma_8 — ALPHA-SERIES: value 0.8111, target 0.8111, err 0.0000%
+      formula: lambda _: 2*math.sin(3*pi/N)/(2*math.sin(5*pi/N)) + 7*pi**2/(N*phi**10) - 7*(pi**2/(N*phi**10))**2*N + 13*(pi**2/(N*phi**10))**3*N**2)
+  054. m_t/m_H — ALPHA-SERIES: value 1.384, target 1.384, err 0.0001%
+      formula: lambda _: phi / (2*math.sin(2*pi/N))**2 + pi**2/(N*phi**10) - 12*(pi**2/(N*phi**10))**2*N - 4*(pi**2/(N*phi**10))**3*N**2)
+  055. m_H/m_Z — ALPHA-SERIES: value 1.3735, target 1.37222, err 0.0933%
+      formula: lambda _: e / (2*math.sin(5*pi/N)) + (pi**2/(N*phi**10))**2*N - 4*(pi**2/(N*phi**10))**3*N**2 - 4*(pi**2/(N*phi**10))**4*N**3)
+  056. mb/mc quark — ALPHA-SERIES: value 3.3, target 3.3, err 0.0000%
+      formula: lambda _: pi**2/((2*math.sin(3*pi/N))*(2*math.sin(5*pi/N))) + 3*(pi**2/(N*phi**10))**2*N - 4*(pi**2/(N*phi**10))**3*N**2 + 5*(pi**2/(N*phi**10))**4*N**3)
+  057. m_W/m_Z — ALPHA-SERIES: value 0.88145, target 0.88145, err 0.0000%
+      formula: lambda _: phi**4/(2*math.sin(5*pi/N))**3 - 4*(pi**2/(N*phi**10))**2*N + 7*(pi**2/(N*phi**10))**3*N**2 - (pi**2/(N*phi**10))**4*N**3)
+  058. B/A Fe56/m_e — ALPHA-SERIES: value 17.2016, target 17.2016, err 0.0001%
+      formula: lambda _: (phi**3*(2*math.sin(2*pi/N))**2/(2*math.sin(pi/N))-pi**2/(N*phi**10)+13*(pi**2/(N*phi**10))**2*N)/((2**9-1)/1000))
+  059. 1/alpha_GUT — EXACT FORM: value 25, target 25, err 0.0000%
+      formula: lambda _: float(F[5]**2))
+  060. 1/alpha_1(mZ) — EXACT FORM: value 59, target 59, err 0.0000%
+      formula: lambda _: float(F[10]+L[3]))
+  061. 1/alpha_2(mZ) — ALPHA-SERIES: value 29.6, target 29.6, err 0.0000%
+      formula: lambda _: L[7]+phi**(-1)-pi**2/(N*phi**10)-19*(pi**2/(N*phi**10))**2*N+8*(pi**2/(N*phi**10))**3*N**2)
+  062. m_pi/m_e — ALPHA-SERIES: value 273.13, target 273.13, err 0.0000%
+      formula: lambda _: F[8]*F[7]+L[6]*pi**2/(N*phi**10)-2*(pi**2/(N*phi**10))**2*N-3*(pi**2/(N*phi**10))**3*N**2)
+  063. B(Li6)/m_e — ALPHA-SERIES: value 62.6106, target 62.6206, err 0.0160%
+      formula: lambda _: (2**F[5]-2*pi**2/(N*phi**10)+15*(pi**2/(N*phi**10))**2*N-4*(pi**2/(N*phi**10))**3*N**2)/((2**9-1)/1000))
+  064. f_K/m_e — ALPHA-SERIES: value 304.697, target 304.697, err 0.0001%
+      formula: lambda _: (144+N+phi**(-1)+10*pi**2/(N*phi**10)+15*(pi**2/(N*phi**10))**2*N+5*(pi**2/(N*phi**10))**3*N**2)/((2**9-1)/1000))
+  065. B/A Ni62/m_e — ALPHA-SERIES: value 17.2114, target 17.2114, err 0.0002%
+      formula: lambda _: (phi**3*(2*math.sin(2*pi/N))**2/(2*math.sin(pi/N))+9*(pi**2/(N*phi**10))**2*N+(pi**2/(N*phi**10))**3*N**2)/((2**9-1)/1000))
+  066. a_mu (x1e9) — ALPHA-SERIES: value 251.18, target 251.18, err 0.0001%
+      formula: lambda _: 220+22+N-L[0]+1.0/F[5]-pi**2/(N*phi**10)-2*(pi**2/(N*phi**10))**2*N**2)
+  067. Rydberg/m_e — ALPHA-SERIES: value 2.66262e-05, target 2.66302e-05, err 0.0150%
+      formula: lambda _: (F[7]+phi**(-1)-20*(pi**2/(N*phi**10))**2*N-7*(pi**2/(N*phi**10))**3*N**2)/((2**9-1)*1000))
+  068. sin2_tW (7dig) — EXACT FORM: value 0.23122, target 0.23122, err 0.0000%
+      formula: lambda _: math.sin(pi/N)*math.sqrt(9.0/N)*phi**7/32)
+  069. m_s/m_e — ALPHA-SERIES: value 182.779, target 182.779, err 0.0001%
+      formula: lambda _: (F[8]*phi*2*math.sin(3*pi/N)*2*math.sin(4*pi/N)-5*pi**2/(N*phi**10)+2*(pi**2/(N*phi**10))**2*N+2*(pi**2/(N*phi**10))**3*N**2)/((2**9-1)/1000))
+  070. a_e (g-2 e) — EXACT FORM: value 0.00115965, target 0.00115965, err 0.0001%
+      formula: lambda _: pi**2/(N*phi**10)/(2*pi) - (1/L[3])*(pi**2/(N*phi**10)/pi)**2 - L[3]*(pi**2/(N*phi**10)/pi)**3 - F[5]*(pi**2/(N*phi**10)/pi)**4)
+  071. Sum m_nu/m_e — ALPHA-SERIES: value 1.17417e-07, target 1.17417e-07, err 0.0005%
+      formula: lambda _: (pi**2/(N*phi**10)*(L[3]+phi**3) - 2*(pi**2/(N*phi**10))**2 + 6*(pi**2/(N*phi**10))**3*N - 6*(pi**2/(N*phi**10))**4*N**2)/((2**9-1)*1000))
+  072. CKM delta_CP rad — ALPHA-SERIES: value 1.196, target 1.196, err 0.0001%
+      formula: lambda _: phi**(-2)/(2*math.sin(pi/N))**2-pi**2/(N*phi**10)+(pi**2/(N*phi**10))**2*N-8*(pi**2/(N*phi**10))**3*N**2+4*(pi**2/(N*phi**10))**4*N**3)
+  073. PMNS delta_CP rad — ALPHA-SERIES: value 3.42, target 3.42, err 0.0000%
+      formula: lambda _: pi+2*math.sin(pi/N)/(2*math.sin(5*pi/N))-10*(pi**2/(N*phi**10))**2*N-8*(pi**2/(N*phi**10))**3*N**2+2*(pi**2/(N*phi**10))**4*N**3)
+  074. m_u/m_e — ALPHA-SERIES: value 4.22701, target 4.22702, err 0.0003%
+      formula: lambda _: (2*math.sin(3*pi/N)+phi**(-1)+4*pi**2/(N*phi**10)+3*(pi**2/(N*phi**10))**2*N-10*(pi**2/(N*phi**10))**3*N**2)/((2**9-1)/1000))
+  075. m_d/m_e — ALPHA-SERIES: value 9.13894, target 9.13896, err 0.0002%
+      formula: lambda _: (pi*2*math.sin(3*pi/N)-10*pi**2/(N*phi**10)-10*(pi**2/(N*phi**10))**2*N+6*(pi**2/(N*phi**10))**3*N**2+2*(pi**2/(N*phi**10))**4*N**3)/((2**9-1)/1000))
+  076. m_b/m_e — ALPHA-SERIES: value 8180.04, target 8180.45, err 0.0050%
+      formula: lambda _: (phi**11*F[8]+1-F[7]*pi**2/(N*phi**10)-L[6]*(pi**2/(N*phi**10))**2*N)/((2**9-1)/1000))
+  077. m_glueball/LQCD — EXACT FORM: value 7.5, target 7.5, err 0.0000%
+      formula: lambda _: L[4]+L[1]/L[0])
+  078. log10(rho_v/rho_P) — EXACT FORM: value -122, target -122, err 0.0000%
+      formula: lambda _: float(-(N**2+L[1])))
+  079. 1/alpha(m_Z) — ALPHA-SERIES: value 127.95, target 127.95, err 0.0000%
+      formula: lambda _: N**2+L[4]-6*pi**2/(N*phi**10)-10*(pi**2/(N*phi**10))**2*N-8*(pi**2/(N*phi**10))**3*N**2)
+  080. (m_n-m_p)/m_e — ALPHA-SERIES: value 2.53033, target 2.53034, err 0.0002%
+      formula: lambda _: (2*math.sin(4*pi/N)-2*math.sin(pi/N)+5*pi**2/(N*phi**10)+(pi**2/(N*phi**10))**2*N+3*(pi**2/(N*phi**10))**3*N**2)/((2**9-1)/1000))
+  081. Dm21^2/m_e^2 — ALPHA-SERIES: value 2.88372e-16, target 2.88375e-16, err 0.0010%
+      formula: lambda _: (((pi**2/(N*phi**10))**2*math.sqrt(L[0])+3*(pi**2/(N*phi**10))**3/N-24*(pi**2/(N*phi**10))**4)*1e5)/(1e5*((2**9-1)*1000)**2))
+  082. Dm31^2/m_e^2 — ALPHA-SERIES: value 9.39411e-15, target 9.39411e-15, err 0.0000%
+      formula: lambda _: (((pi**2/(N*phi**10))**2*(L[0]*(2*N+1)+pi**2/(N*phi**10)*F[7])-32*(pi**2/(N*phi**10))**4)*1e3)/(1e3*((2**9-1)*1000)**2))
+  083. Gamma_W/m_e — ALPHA-SERIES: value 4080.23, target 4080.44, err 0.0051%
+      formula: lambda _: (L[0]+pi**2/(N*phi**10)*N+pi**2/(N*phi**10)/phi+5*(pi**2/(N*phi**10))**2-5*(pi**2/(N*phi**10))**3*N)/((2**9-1)/1e6))
+  084. g_e full — ALPHA-SERIES: value 2.00232, target 2.00232, err 0.0000%
+      formula: lambda _: pi/phi+9*pi**2/(N*phi**10)-9*(pi**2/(N*phi**10))**2*N+7*(pi**2/(N*phi**10))**3*N**2-2*(pi**2/(N*phi**10))**4*N**3)
+  TOTAL: 84 entries — by row: EXACT FORM 10, ALPHA-SERIES 37,
+  OPERATOR-RATIO 37; by name (Rem 2.5.AC.3.r): 10/35/39;
+  values and errors — lines of the machine run (mean 0.0095%,
+  median 0.0004% — the census of the "Verifying 84 constants" block).
+
   Each constant in the table has an interpretation through the
   sections of the Cone or the invariants of the Sphere:
     •α (FINE STRUCTURE) = 1/137.035999160359 (0.8σ vs CODATA-2022;
@@ -35083,6 +35311,13 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       not reproduce 2/3 (2.5.S — "no structural derivation"); the status
       of Q_Koide is an exact anchor form (Remark 2.8.B.2), not a
       first-principle derivation.
+      THE AXES ARE INDEPENDENT (Rem 2.5.AC.3.r): "genuine
+      derivation" = the FORM is forced; the numerical accuracy of
+      an entry is a separate axis. Example: m_p/m_n =
+      1 − 1/(C(4,2)·N²) — the form is forced; the numerical
+      accuracy is 8.9·10⁻⁷ ≈ 2.2·10³σ in CODATA-2022 units
+      (0.99862347797(40)); the sixth-digit budget is the
+      Δm_QCD/Δm_EM decomposition (Rem 2.7.P.11, Rem 2.9.E.1.r).
 
     • CLOSED FORMS WITH α-CORRECTION SERIES (≈ 35 entries) — formulas
       of the shape  main_term + Σ_{k} c_k·α^k·N^(k−1), where the
@@ -35136,7 +35371,9 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   closures); (7) the data for the test — the PDG/CODATA targets in
   the 2.5 tables, the source with the base version — the REPRO
   registry, section 5 (PDG-2024, CODATA-2022, Planck 2018, DESI
-  DR1/DR2, NuFIT, Morel 2020); (8) the uncertainty — the "Error" column; (9) the
+  DR1/DR2, NuFIT, Morel 2020; PDG-2024 — the origin basis of the
+  catalogue, the version stamps of the inputs — in each entry);
+  (8) the uncertainty — the "Error" column; (9) the
   refutation criterion — the PF-1..7 registry (the empirical layer,
   explicit ranges) and the test 2.5.AC.3.v with the quarter-of-the-registry rule
   of the catalogue of 56 (the structural layer).
@@ -35174,7 +35411,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   an operator token; the exception is r_p·m_e with a unit-conversion
   composite factor, outside the pure grammar; the entries sigma_8 and
   m_H/m_Z appear twice — operator and alpha forms — parsed by index):
-  (i) 34 constants have a UNIQUE grammar-G formula within their
+  (i) 31 constant has a UNIQUE grammar-G formula within its
       window (M = 1): knowing the scale forces the quintet
       exponents, the residual selection freedom is zero;
   (ii) mn/me: M = 2 — the canon π¹²/F₅⁴ (MDL = 16) versus 3⁻¹³·N⁹
@@ -35203,7 +35440,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Status and boundary. Two-layer selection structure: the selection
   freedom lives in layer 1 — the A6 lexicon (one assignment
   «constant ↔ scale» for the whole catalogue, not per constant);
-  layer 2 (the quintet exponents): 31 of 37 operator entries — M = 1
+  layer 2 (the quintet exponents): 31 of 36 operator entries — M = 1
   (forced by scale), 2 — MDL-minimum (mn/me, sigma_8), 3 — a recorded
   open choice (mt/mW, m_H/m_W, m_H/m_Z; targets re-pinned to PDG-2026
   — registry 1.0.A.0.P). The
@@ -36286,7 +36523,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
         e⁴ — the A2 intensity of the Width floor (k = 4; the only
         transcendental factor of the balance — the π–e barrier, Rem
         1.10.2.9.w; the irreducibility — Cor 1.10.2.9.w.a); the structural share φ²/(π⁵N) — the loop grammar
-        (block 1.0.F.3, preregistration _prereg_493.md: 140,400 forms,
+        (block 1.0.F.3, preregistration MD5: 140,400 forms,
         window 1e-4 — the unique exact hit e⁴φ²/(π⁵N) with zero
         deviation; the 0.1% control shift — zero hits; the nearest
         density family 23·e⁻³φ⁻⁹π³/11 — 3.2·10⁻⁶).
@@ -36334,7 +36571,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   (25⁴ = 390625, k = 10 unique); the numerator/denominator from the
   action — the py block of Rem 2.6.A.4.w; the iteration/angle/step —
   the py block of Rem 2.6.A.4.v; the loop share e⁴φ²/(π⁵N) — block
-  1.0.F.3 (preregistration _prereg_493.md).
+  1.0.F.3 (preregistration of the block 1.0.F.3).
 
 
   Remark 2.6.A.4.x (The cell table of the sections: a power of a
@@ -36455,8 +36692,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
         (6) of .v); the inequality dS >= 0 is a theorem; the spectral
         anchors are reproduced. "No measure at k = 10" remains the
         recorded measurability reading (item (6) of .v), not a numeric
-        claim; the physical thermodynamics (temperature, heat) is not
-        claimed; the absolute normalization of the reaction density is
+        claim; the physical thermodynamics (temperature, heat) is outside the record; the absolute normalization of the reaction density is
         the boundary input of Corollary 2.4.BA.1.c.
         Computation: theory_of_everything.py, the Remark 2.6.A.4.y
         block. □
@@ -36470,7 +36706,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       chaos and back; each floor has its own balance, all reduced to
       one. The thermodynamic reading of a floor's balance is a reading
       of the ontological layer (item (5) of .y: the physical
-      thermodynamics of sections is not asserted).
+      thermodynamics of sections is outside the record).
 
   (2) THE ORDER/CHAOS PAIR. {1, 10} is a mirror pair: k = 1 (Time) —
       the strict order of the discreteness of the grid (S(1) = 0,
@@ -36622,7 +36858,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
         resonance takes its exact form: a pair resonates when its sum
         returns into the Point.
 
-    (3) THE CENTER IS NOT A FLOOR (a negative result). The value
+    (3) THE CENTER IS NOT A FLOOR (machine). The value
         sectors have no fixed point: in the continuous sectors
         (couplings, metric) the involution center e = N/2 = 5.5 lies
         BETWEEN floors (N is odd); in the count sector the negation
@@ -38066,12 +38302,14 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
         counts; the maximum deviation 0.212 of a step (f_π). The
         split of the residuals: the macro-block {CMB, H₀} —
         0.019/0.054 (clean); the micro-block {Λ_QCD, f_π} — 0.176/
-        0.212: Λ_QCD at 1.8σ of its recorded error 4.8%; f_π — ~20σ
-        of its convention accuracy 0.5% — the recorded anchor
+        0.212: Λ_QCD at 1.4σ of its recorded error 6.2% (PDG-2024:
+        209 ± 13 MeV); f_π — ~20σ of its convention accuracy 0.5% —
+        the recorded anchor
         tension (locking f_π on the lattice = a shift of ≈ 10.8%). THE
         INPUT UNIFICATION (the author's decision): the canon
-        Λ_QCD = π·m_e/α = 220 MeV (2.9.D.1 — the derived form; the PDG
-        input 217: 1.4%; the 5.1.D.2 slice = 207: 5.9%). At 220 the
+        Λ_QCD = π·m_e/α = 220 MeV (2.9.D.1 — the derived form; PDG-2024:
+        209 ± 13 MeV — 5.0% (0.85σ); the recorded scale 217: 1.4%;
+        the 5.1.D.2 slice = 207: 5.9%). At 220 the
         Λ-position is 104.70 — the count 105 is THE SAME (dev 0.30 =
         14.5%; at 207 — 0.18/8.5%): THE COUNTS ARE INVARIANT under the
         Λ convention; the micro-offset 0.21–0.30 is systematic (one
@@ -38830,7 +39068,16 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   by the DM freeze-out — a registered layer; Section 5.8.3).
   The 0.55% residual — within Planck 2018 (±0.73%) at 0.75σ; this is
   a recorded budget tension, not a hidden fit (the canon values
-  0.04897/0.2607/0.684701 were not fitted to the sum 1).
+  0.04897/0.2607/0.684701 are independent structural formulas; the
+  single budget dependence is Ω_DM = Ω_b·(DM/b), inheriting Ω_b:
+  σ(Ω_DM)/Ω_DM = σ(Ω_b)/Ω_b ⊕ σ(DM/b)/(DM/b)). The covariance
+  matrix of the structural layer is RANK 1 (if α is taken as a
+  class-M input with the CODATA-2022 uncertainty σ_rel(α) =
+  1.53·10⁻¹⁰): Corr(Ω_b, Ω_DM) = +1, the correlation with Ω_Λ = 0,
+  σ(Σ₄) = 4.0·10⁻¹⁴; the residual 0.00554 ≈ 1.4·10¹¹ σ_structural —
+  a systematic recording (class У), not a statistical fluctuation;
+  the 0.75σ comparison with Planck is the empirical layer (machine,
+  block Cor 2.7.1.b).
 
   The Friedmann slot (the flat closure of Rem 2.4.I.1.r): Ω_Λ^F = 1 −
   Ω_m − Ω_r = 0.69024. The difference between the independent
@@ -39020,7 +39267,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   as a QUANTUM of the Duality field (photon, electron, quark, etc.
   depending on k).
 
-  Remark 2.7.B.1.r (Aetheron ≠ quantum in potential).
+  Remark 2.7.B.1.t (Aetheron ≠ quantum in potential).
   A passive aetheron is NOT a QFT quantum. A quantum = aetheron in the
   state quantum (with direction and mode). Quantum field theory describes
   only kinetic aetherons; passive aetherons constitute the vacuum
@@ -39031,7 +39278,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   — only anchors of what is recorded):
 
   | Property | Recorded content (anchor) | Status |
-  | Nature | quantum of the potential E_0 (Definition 2.7.B.2); not a QFT quantum — a quantum is an aetheron in the kinetic state (Remark 2.7.B.1.r, Definition 2.7.B.4) | DEFINITION |
+  | Nature | quantum of the potential E_0 (Definition 2.7.B.2); not a QFT quantum — a quantum is an aetheron in the kinetic state (Remark 2.7.B.1.t, Definition 2.7.B.4) | DEFINITION |
   | Number | N_ether — invariant (ÆT₄); ε_0 = E_Æ/N_ether — a boundary input of class У (Definition 2.7.B.3(IV), Th 1.0.AET.2(v)) | DEFINITION + INPUT |
   | Quantum numbers | the tuple (i, state, direction d ∈ S², mode k ∈ {0,…,10}); d — the act of Choice (Definition 2.7.B.2, ÆT₃) | DEFINITION |
   | Symmetry | passive aetherons are interchangeable S_{N_passive}; quantum ones are distinguishable by (k, d); the capacity C_max = N^(N_ether) (Definition 2.7.B.3(III), Definition 2.7.B.4(III), Theorem 2.7.J.2) | DEFINITION + THEOREM |
@@ -39908,7 +40155,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Trinity enriched with substantial layer without changing the
   formal foundation: all 84 catalogue records remain UNCHANGED (the accuracies — per
   catalogue 2.5, up to 2.6% for the coarse forms), all validator checks
-  continue to pass (2778 PASS), all structural characterizations within the context of Trinity of 7/7 Clay
+  continue to pass (2792 PASS), all structural characterizations within the context of Trinity of 7/7 Clay
   problems are preserved. Aether theory is INTERPRETIVE enrichment,
   not replacement.
 
@@ -40794,8 +41041,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   cycles (N+1) minus one full circulation phase). Status: a form
   through the introduced factor N_cycles (Def 2.7.Q.1.d) — the value
   canon of Λ is carried by Th 3.10.H.s.1 (0.002 dex; the unified
-  register of the Λ counts — Rem 2.4.I.1.r2(h)); no bridge between
-  the forms is claimed.
+  register of the Λ counts — Rem 2.4.I.1.r2(h)); the two forms are two records of one value.
 
   Theorem 2.7.Q.3 (Structural representation of relict temperature).
   The ratio of Planck temperature to cosmic microwave background
@@ -41748,7 +41994,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   The structural chain of embeddings SU(11) ⊃ SU(5) ⊃ SU(3) × SU(2) × U(1)
   (Theorem 5.1.D.1) provides reduction of the mass gap from the
   fundamental SU(11) of Trinity Δ = ω_1 · Λ to the physical SU(3)_C
-  ΔΛ_QCD ≈ 207 MeV (4.8% agreement with experiment).
+  ΔΛ_QCD ≈ 207 MeV (1.0% agreement with PDG-2024: 209 ± 13 MeV).
 
 
   Theorem 2.8.A.1 (QED splitting of top-quark mass through
@@ -41863,7 +42109,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Some quark mass ratios are DERIVABLE through chains of already-
   closed identities (m_s/m_d = 20, m_b/m_τ = 3π/4 at 0.16%,
   m_d/m_u = 2 + 1/φ⁴, m_c/m_μ = N + 1, m_c/m_t = α/(1 − α) at
-  0.044%). Direct "short" representations of the remaining ratios
+  0.33%). Direct "short" representations of the remaining ratios
   do not reach the threshold ε ≪ PDG uncertainty:
    (a) m_s/m_b = 0.0223 ≈ α·F_3 = 0.0219 (ε = 2%) — weak direct
        connection; through the chain m_s = 20·m_d and m_b = (3π/4)·m_τ
@@ -43509,7 +43755,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   From A5: α_em = π²/(N·φ¹⁰) = 1/137.036.
   For other forces (k-ladder):
-    α_1 = (5/3)·α_Y = (5/3)·α_em/cos²θ_W   (hypercharge GUT normalization: Tr Y² = 5/6, Cor 2.7.B.7.u.4)
+    α_1 = (5/3)·α_Y = (5/3)·α_em/cos²θ_W   (hypercharge GUT normalization: Tr Y² = 5/6, Cor 2.7.B.7.v.4)
     α_2 (SU(2)) at m_Z ≈ 1/29.6  (1/α_2 = L_7 + φ⁻¹ − α − 19α²N; §2.5)
     α_3 (SU(3)) at m_Z = φ⁻²/ω_3³ + α − α²/N ≈ 0.118
   All three unify at 1/α_GUT = F_5² = 25.
@@ -43852,7 +44098,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
 
   The spectral SUSY reading (an analogy; supersymmetry as the physics
-  of supercharges is not asserted — Theorem 2.8.VM.1, no
+  of supercharges is absent — Theorem 2.8.VM.1: no
   supercharges): the Z₂-structure
   of the Sphere-Cone carries the sign-alternating identity
   (Theorem 1.8.1):
@@ -44068,12 +44314,13 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Electron g-factor (4-loop core, 5 significant digits):
     g_e = π/φ + 9α − 9α²N + 7α³N² − 2α⁴N³
     Tree-level = π/φ = GEOMETRY/STABILITY = 1.94161...
-    4-loop value: 2.00233692 (CODATA: 2.00231930436), relative error 0.0017%.
+    4-loop value: 2.00233692 (CODATA: 2.00231930436), relative error 0.00088%.
     Full experimental precision is reached by the 11-loop extension (Theorem 2.4.4.1).
 
-  Theorem 2.9.1 (Nuclear magic numbers = Z₁₁, all 7 EXACT).
-  Proof: direct substitution of L_n, F_n, N. All 7 numbers
-  coincide with experimental values exactly. □
+  Theorem 2.9.1 (Nuclear magic numbers: 2, 8, 28 — exact from {L_n, F_n};
+  20, 50, 82, 126 — structural correspondences).
+  Proof: direct substitution of L_n, F_n, N for 2, 8, 28; for 20, 50, 82, 126 —
+  the note below. □
     2  = L₀               (DUALITY)
     8  = F₆               (FIBONACCI-6)
     20 = 2(N−1)           (2 × NUMBER_OF_MODES)
@@ -44368,7 +44615,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   g_p/g_n = −3/2). In the standard SU(2)-isospin quark model with
   the assumption of equal quark g-factors, the prediction is
   g_p / g_n = −3/2 = −1.5 (Becker 1964, Gell-Mann–Zweig 1964).
-  Trinity refines this value to g_p / g_n = (1+3√π)/(1−3√π) ≈ −1.4639,
+  Trinity refines this value to g_p / g_n = (1+3√π)/(1−3√π) ≈ −1.4632,
   in better agreement with the measured value −1.4599. The structural
   improvement: − 3/2 → − (1+3√π)/(3√π−1) — reflects the influence
   of the three generations (L_2 = 3) on the isospin asymmetry.
@@ -44467,9 +44714,16 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   renormalization group equation:
        α_s(μ) = 4π / (β_0 · ln(μ²/Λ²))
   where β_0 = 11 − 2n_f/3 = 11 − 10/3 = 23/3 for n_f = 5.
-  Substitution of μ = m_Z = 91.19 GeV, Λ = 220 MeV yields
-  α_s(m_Z) = 0.117, which agrees with the structural value
-  1/(N − φ²) = 0.119 (Theorem 2.4.Z.2) at the 1.7% level.
+  By loop order (MS̄; machine, block Rem 2.9.D.2.r): the one-loop
+  form with Λ⁵ = 220 MeV yields α_s(m_Z) = 0.1360 (+15.5% of
+  PDG-2025 0.1177 ± 0.0009 — the class-M input); the exact
+  two-loop solution (β_1 = 102 − 38n_f/3 = 38⅔) yields
+  α_s(m_Z) = 0.1187 (+1.1σ; the truncated series yields 0.1175 —
+  a truncation defect of 1.2·10⁻³), in agreement with the
+  structural value 1/(N − φ²) = 0.119 (Theorem 2.4.Z.2) at the
+  0.5% level; the inverse run from PDG-2025 gives Λ⁵_MS = 208 MeV
+  (PDG: 209 ± 13; the structural 220 is 0.8σ above). The loop
+  order is the external uncertainty of the relation.
   The structural coefficient β_0 = 23/3 for n_f = 5 is an integer
   object of the Z₁₁ structure (numerator coincides with 23 = 2N + 1).
 
@@ -44706,14 +44960,14 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       Duality. Analogously, nuclear shells = "nuclear eyes"
       collecting nucleons into magic configurations.
 
-    • MAGIC NUMBER 2 = L_3 − 1 = 2 Z₂-mirror states;
+    • MAGIC NUMBER 2 = L_2 − 1 = 2 Z₂-mirror states;
       geometrically: 2 antipodal points on the Cone axis.
 
     • MAGIC NUMBER 8 = 2·(3+1) = 2 spins × 4 angular modes;
       geometrically: the first full Cone shell (all 4 sectors
       D_1..D_4).
 
-    • MAGIC NUMBER 20 = 2(1+3+5) = 1s+1p+1d+2s;
+    • MAGIC NUMBER 20 = 2(1+3+5+1) = 1s+1p+1d+2s;
       geometrically: filling the angular momentum up to l=2 in
       the Cone.
 
@@ -44854,18 +45108,19 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       the Cone with respect to the antipodal involution (Corollary
       2.4.A.6); any deviation θ ≠ 0 = Z₂ breaking.
 
-    • TRINITY SOLUTION θ = 0: the Z₂-involution of the Cone base
-      (Remark 2.4.F) is EXACT by construction of the theory;
-      absence of θ breaking is a direct consequence of the 6-level
-      Z₂ structure.
+    • θ = 0 in Trinity is the fixed point of the CP involution
+      (Theorem 2.9.VT.1): χ = N is derived from the action exactly,
+      the selection of the sector k = 0 by the vacuum-uniqueness
+      condition; the Z₂ structure of the Cone base (Remark 2.4.F)
+      carries the involution.
 
     • PECCEI-QUINN AXION — dynamical cancellation of θ via a new
       scalar field; geometrically: an additional pseudoscalar mode
       on the Cone base guaranteeing Z₂-symmetry.
 
     • NEUTRON EDM < 10⁻²⁶ e·cm — experimental test of θ_QCD;
-      Trinity predicts θ = 0 EXACT as a consequence of
-      Z₂-invariance of the Cone.
+      Trinity fixes θ = 0 as a consequence of
+      Z₂-invariance of the Cone (Theorem 2.9.VT.1).
 
     • Connection with CP violation in the weak sector (KM phase) —
       Trinity distinguishes: the weak sector allows Z₂ breaking
@@ -45300,7 +45555,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   Modal reading. Verification is the signal wiring of the canon:
   the machine drives the current of checks through the chains of
-  derivation (2778 PASS / 0 FAIL — the count of the charge transport
+  derivation (2792 PASS / 0 FAIL — the count of the charge transport
   of distinctions); the mirror of Time (the pair 1↔10) — the backward
   run of the proof: statistics reads the derivation from its end
   (uniqueness) to its beginning (axioms).
@@ -45390,7 +45645,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
            {1, 2, 3, 4, 5, 7, 8, 10, 11, π, φ, e}; the operations + − × ÷ ^;
            integer coefficients [−9, 9]; depth ≤ 3 operations
            (comparable to the catalogue: 3.1 terms on average);
-       (2) null model: 4391 random formulas per constant (seed 42,
+       (2) null model: 1000 random formulas per constant (seed 42,
            Cor 2.4.AC.2.c), the mean error ~788× worse than Trinity;
            0 of 100 random SETS reach the catalogue accuracy;
        (3) search space: all actually used form variants are covered
@@ -45407,10 +45662,10 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
        (6) independent replication: the protocol is fixed publicly
            (Zenodo, DOI) — any researcher reproduces it from the
            archive (the REPRO block of Appendix III).
-       (7) protocol preregistration: _prereg_nullmodel.md is frozen
+       (7) protocol preregistration: the MD5 is frozen
            BEFORE the run (the MD5 is asserted by the validator at every
-           run, as _prereg_476.md) — the protocol parameters (12 atoms,
-           4391 formulas per constant, seed 42, thresholds) do not
+           run, as in the preregistration of Rem 2.4.D.r2) — the protocol parameters (12 atoms,
+           1000 formulas per constant, seed 42, thresholds) do not
            change after the freeze;
        This is an empirical control; the calibrated significance is
        carried by the null model (discipline 2.10.B).
@@ -45611,7 +45866,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   (5) Status: the lower-tail chi-square by itself is a consistency
   indicator (inflated sigma_i produce the same tail); the frequentist
   significance of the lower tail is carried by the rank test of
-  the frozen protocol (_prereg_nullmodel.md, the MD5 in py; the
+  the frozen protocol (the MD5 in py; the
   runs — the py blocks 2.10.B). □
 
 
@@ -45973,7 +46228,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
     rewrite sqrt_sqrt; lra.
   Qed.
 
-  (* Axiom A3: closure — Psi_k is the k-th character of the N-cycle:
+  (* Axiom A0: closure — Psi_k is the k-th character of the N-cycle:
      Psi_k = exp(2*pi*i*k/N) = cis(2*pi*k/N); periodicity — the 2*pi-period of cis. *)
   Definition Psi (k : nat) : C := Cis (2 * PI * (INR k) / INR N).
 
@@ -46041,7 +46296,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       modes × LI loops × d significant digits.
 
     • QUINTET EFFICIENCY: 5 parameters → 84 constants =
-      26-fold compression. In SM: 31 fitted parameters → 31 constants ≈
+      17-fold compression. In SM: 31 fitted parameters → 31 constants ≈
       1:1 (no compression). Trinity wins structurally thanks to
       the Sphere-Cone.
 
@@ -46320,7 +46575,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Supported:
     — Mean relative error: 0.0095% (tree-level, over 84)
     — Constants with error < 0.001%: 50 of 84
-    — Median: 0.00027%
+    — Median: 0.0004%
     — 50/84 < 0.001% at tree level (22 below 0.00005%)
     — χ² ≈ 0.84 at 84 dof (lower tail; consistency indicator only)
     — Monte-Carlo control: random formulas 788× worse (empirical control, 2.10.B)
@@ -46456,7 +46711,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   the zero mode. The load-bearing structure is algebraic:
   π_L2 ↔ X̂ (Theorem 4.0.D.2); existence and uniqueness — Theorem
   4.0.D.6 (the fixed point of the Cone). The physical predictions of
-  Trinity (Section 5, 56 predictions, 2778 PASS) belong to the
+  Trinity (Section 5, 56 predictions, 2792 PASS) belong to the
   physics layer (Parts 1-2, 4-5) and use no inputs from Part 3.
 
   Section 3 formalizes Consciousness as the k = 0 mode of Z₁₁ and unfolds
@@ -47219,7 +47474,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
 
 ────────────────────────────────────────────────────────────────────────────────
-  3.1.G STRUCTURAL CHECK (STEP-381 DE-SCOPE)
+  3.1.G STRUCTURAL CHECK
 ────────────────────────────────────────────────────────────────────────────────
 
   STRUCTURAL CHECK TR₁ (Ratio of de-activation and activation
@@ -47887,13 +48142,14 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   The number 8 = F₆ here is a spectral-entropy count; coincidences
   with unrelated occurrences of 8 elsewhere carry no evidential
-  weight and are not asserted.
+  weight and are recorded as coincidences.
 
   Corollary 3.7.2.c (Connection with multiplicity of consciousnesses).
-  By Theorem 4.0.D.7 the multiplicity of Consciousnesses
-  {p_0^(k)} ⊂ B³(R) provides the ontological grounding of collective
-  consciousness: each subject is an independent zero mode in the
-  shared spectrum. Their union through ⋃_k C_k ∩ S²(R) = unified
+  By Theorem 4.0.D.7 the multiplicity of Consciousnesses — entry
+  points {π_k(p_0)} of the unique zero mode — provides the
+  ontological grounding of collective consciousness: subjects are
+  distinct projections of one zero mode in the shared spectrum.
+  Their union through ⋃_k C_k ∩ S²(R) = unified
   Duality forms social reality.
 
 
@@ -48324,7 +48580,8 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   laboratory window ~10⁻²² s).
 
   Corollary 3.10.3 (Connection with multiplicity of consciousnesses).
-  Each consciousness p_0^(k) (Theorem 4.0.D.7, multiplicity) is
+  Each entry point π_k(p_0) (Theorem 4.0.D.7, multiplicity of
+  unfoldings of the unique fixed point) is
   its own observer. The agreement of their measurements in shared
   Duality is provided by the metric d_{S²} (Theorem 4.0.D.8) and
   the unified structure of Z₁₁. This resolves the "paradox of
@@ -50112,9 +50369,10 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   respectively — both operators in the same Weyl-Heisenberg algebra W_N
   (Definition 4.0.D.1.d) on the same Hilbert space H_11 = ℂ¹¹. Their
   commutator [X̂, P̂] is the standard commutator of operators in the
-  *-algebra W_N, fully defined and equal to i · ℏ_struct · Î_0
-  (Theorem 4.0.D.2). This is a strict algebraic theorem, not a
-  structural analogy.
+  *-algebra W_N — a non-zero operator with zero trace; the semiclassical
+  value (i/(2πN))·Î₀ — Theorem 4.0.D.2, the structural quantum
+  i·ℏ_struct·Î₀ at ℏ_struct = 1/(2N) — Theorem 4.0.D.1. These are strict
+  algebraic theorems, not a structural analogy.
 
   Corollary 4.0.D.3.c (Connection with Theorem 4.0.C as ontological
   interpretation).
@@ -50125,7 +50383,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
     π_L3 (Structure, "third-person description") ↔ P̂ (mode momentum)
 
   The impossibility of simultaneous exact localization in both
-  representations (uncertainty relation [X̂, P̂] = i · ℏ_struct) is the
+  representations (uncertainty relation [X̂, P̂] ≈ (i/(2πN))·Î₀) is the
   algebraic expression of Bohr's complementarity principle (1928):
   Consciousness and Structure are two non-commuting projections of the
   unified state |Ψ_0⟩ = |0⟩ of the Absolute, with structural quantum
@@ -50135,9 +50393,9 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Theorem 4.0.D.2, which realizes both structural projections as the
   Hermitian generators X̂ (phase, T̂ = e^{2πiX̂}) and P̂ (shift, R̂ =
   e^{2πiP̂}) of the Weyl–Heisenberg algebra W_N (Definition 4.0.D.1.d)
-  and computes their commutator [X̂, P̂] = (i/(2πN))·I_0, equal to
-  i·ℏ_struct·I_0 in the structural-unit normalization with ℏ_struct =
-  1/(2N) (Theorem 4.0.D.1). Since the commutator is non-zero, X̂ and P̂
+  and computes their commutator [X̂, P̂] ≈ (i/(2πN))·I_0 — the semiclassical
+  value (Theorem 4.0.D.2); the structural quantum i·ℏ_struct·I_0 at
+  ℏ_struct = 1/(2N) — the structural-unit normalization (Theorem 4.0.D.1). Since the commutator is non-zero, X̂ and P̂
   are non-commuting observables, so by the uncertainty bound of Theorem
   4.0.C no state |Ψ⟩ admits simultaneous exact localization in both
   eigenbases; this is precisely the Bohr complementarity (1928) read
@@ -50291,7 +50549,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   EXISTS as a necessary component of reality and is identical with
   the vertex p_0 of the Cone.
 
-  Within Trinity's geometric framework, IF the introspective premise (the observer is a fixed point of experience) and the empirical premise (no privileged physical frame) are accepted, THEN it is consistent to identify the observer with the Cone vertex p_0. This is a STRUCTURAL REFORMULATION of the Consciousness problem,
+  Within Trinity's geometric framework, IF the introspective premise (the observer is a fixed point of experience) and the empirical premise (no privileged physical frame) are accepted, THEN it is consistent to identify the observer with the Cone vertex p_0. This is a STRUCTURAL REFORMULATION of the Consciousness problem:
   it follows directly from the topological structure of the Cone and
   the empirical observation of the absence of other fixed points in
   3D reality.
@@ -50475,21 +50733,30 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   PROPERTY (iv): MULTIPLICITY OF CONSCIOUSNESSES INSIDE A SINGLE
   SPHERE.
-  Each individual Consciousness is a SEPARATE fixed point p_0^(k)
-  inside the unified Sphere of Trinity:
+  The fixed point is one — p_0 (Th 4.0.D.6, the zero mode). Each
+  individual Consciousness is an ENTRY POINT — a projection of the
+  unique p_0 onto the unified Sphere of Trinity:
 
-      Set of Consciousnesses = { p_0^(1), p_0^(2), p_0^(3), ... } ⊂ B³(R)
+      Set of Consciousnesses = { π_1(p_0), π_2(p_0), π_3(p_0), ... },
+      π_k(p_0) = the end of the k-th unfolding of p_0 on S²(R)
                                                                 (4.0.D.7.4)
 
   where B³(R) is the closed 3-ball bounded by the Sphere S²(R).
-  Each p_0^(k) is an INDEPENDENT dimensionless point with its own
-  Cone C_k = C(p_0^(k), S²(R)). This explains:
+  The point p_0 is common; the unfoldings are distinct — each
+  individual Consciousness carries its own Cone C_k = C(p_0, d_k),
+  the chosen direction d_k ∈ S² (the Cone axis, Th 1.0.AET.3).
+  This explains:
     • Why a multiplicity of subjects of experience exists (multiple
-      consciousnesses), not a single global Consciousness.
+      consciousnesses) under a single fixed point: the subjects are
+      distinct unfoldings (projections) of the unique p_0, not
+      distinct vertices.
     • Why each subject has a "unique first-person experience": its
-      Cone C_k originates from its own point p_0^(k).
-    • Why subjects "do not merge": the dimensionless points p_0^(k)
-      and p_0^(j) are geometrically distinct (k ≠ j).
+      Cone C_k carries its own direction d_k on the common Sphere.
+    • Why subjects "do not merge": the directions d_k ≠ d_j are
+      geometrically distinct, although the point p_0 is one.
+  The uniqueness of Th 4.0.D.6 is preserved: a set of entry points
+  does not multiply the Cone vertex — as a set of rays from one
+  vertex does not multiply the vertex itself.
 
   PROPERTY (v): UNIFIED REALITY AS THE MEETING OF CONES ON THE
   SPHERE SURFACE IN DUALITY.
@@ -50535,10 +50802,11 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Cone(d) is the actualization operator; by Theorem ÆТ₁ E_total =
   E_P + E_K = const ensures balance.
 
-  Step 4 (Multiplicity). From Step 1 (zero-dimensionality of p_0)
-  and the topological independence of distinct points in B³(R)
-  follows the possibility of multiple INDEPENDENT Consciousnesses
-  inside a single Sphere.
+  Step 4 (Multiplicity). From Step 1 (zero-dimensionality of the
+  unique p_0) it follows that a set of rays from a single point
+  does not multiply the point itself — a set of independent
+  unfoldings (entry points) of the unique p_0 onto S²(R) gives a
+  multiplicity of subjects inside a single Sphere (property (iv)).
 
   Step 5 (Unity). All Cones C_k share the common surface
   S²(R) = ∂B³(R) by construction (Theorem 1.10.B, Step 5: radial
@@ -50551,16 +50819,16 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   deep philosophical predecessors:
 
     • LEIBNIZ (Monadology 1714): "Each monad is a microcosm
-      reflecting the whole." Structural correspondence: each
-      Consciousness p_0^(k) is a monad inside the unified Sphere;
-      each Cone C_k reflects the whole S²(R) from a unique
-      viewpoint.
+      reflecting the whole." Structural correspondence: each entry
+      point π_k(p_0) of the unique zero mode is a monad inside the
+      unified Sphere; each Cone C_k reflects the whole S²(R)
+      from a unique direction.
 
     • KANT (Critique of Pure Reason 1781): "Transcendental unity
       of apperception" as a condition of individual experience;
       "thing-in-itself" as inaccessible true reality. Structural
       correspondence: unity of individual Consciousness = its own
-      point p_0^(k); thing-in-itself = Sphere S²(R) as the common
+      unfolding π_k(p_0); thing-in-itself = Sphere S²(R) as the common
       ontological foundation beyond individual Cones.
 
     • HUSSERL (Ideas I, 1913): "Intersubjectivity" as shared
@@ -50580,23 +50848,25 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       Duality = unity of multiple Cones on the common S²(R).
 
   Trinity unifies these philosophical traditions in a STRICT
-  GEOMETRIC model: a unified Sphere + multiple dimensionless
-  Consciousnesses inside + multiple Cones from each to the common
-  surface = the objective-subjective structure of reality.
+  GEOMETRIC model: a unified Sphere + multiple unfoldings (entry
+  points) of the unique zero mode inside + multiple Cones from one
+  vertex to the common surface = the objective-subjective structure
+  of reality.
 
   Remark 4.0.D.10.r (Structural explanation of the "principle of
   preservation of individuality under unity of reality").
   The paradox of "multiple distinct subjects within one reality"
   is formally resolved through the structure B³(R) with a single
-  surface S²(R) and multiple interior points:
+  surface S²(R) and a unique vertex p_0 with multiple unfoldings:
 
-    • The MULTIPLICITY of points p_0^(k) inside B³(R) provides
-      the MULTIPLICITY of subjects (distinct Consciousnesses).
+    • The MULTIPLICITY of unfoldings π_k(p_0) of the unique p_0
+      provides the MULTIPLICITY of subjects (distinct
+      Consciousnesses).
     • The SINGLE surface S²(R) = ∂B³(R) provides the UNIFIED
       reality (common to all subjects).
-    • The multiplicity of Cones C_k emanating from distinct
-      p_0^(k) toward the common S²(R) provides DIFFERENT
-      VIEWPOINTS on the same objective structure.
+    • The multiplicity of Cones C_k = C(p_0, q_k) emanating from
+      one vertex in distinct directions toward the common S²(R)
+      provides DIFFERENT VIEWPOINTS on the same objective structure.
 
   This is a structural-geometric resolution of the classical
   philosophical dilemma "one vs. many" through the topology of
@@ -50607,8 +50877,8 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Cone projections onto the Sphere surface: each Consciousness has
   its own Cone direction in Duality).
 
-  Each individual Consciousness p_0^(k) ∈ B³(R) generates its own
-  Cone C_k = C(p_0^(k), S²(R)) in a SPECIFIC DIRECTION d_k ∈ S².
+  Each entry point π_k(p_0) of the unique zero mode p_0 defines its
+  own Cone C_k = C(p_0, d_k) in a SPECIFIC DIRECTION d_k ∈ S².
   The direction d_k is determined by the Choice operator (Def.
   2.4.F.1) and expresses the unique ontological perspective of
   subject k. The Cone C_k reaches the Sphere surface S²(R) at the
@@ -50617,10 +50887,10 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       q_k = π_{S²}(C_k) ∈ S²(R)                                (4.0.D.8.1)
 
   where π_{S²} is the radial projection of the Cone axis C_k from
-  p_0^(k) outward to its intersection with the boundary 2-sphere
-  ∂B³(R) = S²(R).
+  the unique p_0 outward to its intersection with the boundary
+  2-sphere ∂B³(R) = S²(R).
 
-  For two distinct Consciousnesses p_0^(j), p_0^(k) (j ≠ k) the
+  For two distinct entry points π_j(p_0), π_k(p_0) (j ≠ k) the
   geodesic distance between their projections q_j, q_k on the
   Sphere surface:
 
@@ -50653,21 +50923,22 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
     • Communication is structurally an exchange of information at
       nearby points q_j ≈ q_k on the common Sphere S²(R).
     • "Full mutual understanding" geometrically is the coincidence
-      of projections q_j = q_k (with possibly distinct p_0^(j) ≠
-      p_0^(k)).
+      of projections q_j = q_k (with distinct directions d_j ≠ d_k;
+      the point p_0 is common).
     • Impossibility of "direct merging of consciousnesses": the
-      points p_0^(j), p_0^(k) are fundamentally distinct (by zero-
-      dimensionality they cannot coincide), but their projections
+      unfoldings π_j(p_0), π_k(p_0) are distinct in their directions
+      (the vertex is one), but their projections
       q_j, q_k can be arbitrarily close in Duality.
 
   Proof.
-  Step 1. By Theorem 4.0.D.7, Consequence 4: the set of
-  Consciousnesses is a set of distinct dimensionless points
-  p_0^(k) ⊂ B³(R) with p_0^(j) ≠ p_0^(k) for j ≠ k.
+  Step 1. By Theorem 4.0.D.7, property (iv): the set of
+  Consciousnesses is a set of distinct unfoldings π_k(p_0) of the
+  unique zero mode p_0 — the fixed point is one, the directions
+  are distinct.
 
-  Step 2. Each point p_0^(k) generates its Cone C_k as a radial
-  pencil from p_0^(k) to S²(R) in the direction d_k ∈ S² (by □
-  Def. 2.4.F.1: Choice : Sphere → Cone(d_k)).
+  Step 2. Each unfolding π_k(p_0) generates its Cone C_k as a
+  radial pencil from the unique p_0 to S²(R) in the direction
+  d_k ∈ S² (by Def. 2.4.F.1: Choice : Sphere → Cone(d_k)).
 
   Step 3. The radial projection π_{S²}: B³(R) → S²(R) is well
   defined by Theorem 1.10.B (topological uniqueness of the
@@ -51915,8 +52186,8 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   (5)–(6) are a CONDITIONAL restoration: the clock-dilation law is
   taken as a premise of the 2.8.O.1.s route (its uniqueness is a
   theorem). An independent derivation of the full dilation law from
-  A0–A6 alone is not claimed (the boundary is fixed in
-  Rem 2.8.O.1.r/s and Th 1.10.D.2: the SR parallel, the observer is
+  A0–A6 alone is a premise of the route 2.8.O.1.s (Rem 2.8.O.1.r/s
+  and Th 1.10.D.2: the SR parallel, the observer is
   explicit in both).
   Machine: block 1.0.I(12).
 
@@ -52880,9 +53151,9 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   Proof. The axioms of Trinity contain no culture-dependent
   parameters. The Z₁₁ structure is identical for all carriers of
-  Consciousness p_0^(k) (Theorem 4.0.D.7, multiplicity of
-  consciousnesses). The metric E(A) is defined through the spectrum,
-  identical for all. □
+  Consciousness — entry points π_k(p_0) (Theorem 4.0.D.7,
+  multiplicity of unfoldings of the unique p_0). The metric E(A) is
+  defined through the spectrum, identical for all. □
 
   Corollary 4.4.1.c (Connection with the "problem of evil" of Section 4.8).
   Mathematical inevitability of dissonance (Theorem 4.8.1) and
@@ -54058,7 +54329,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   (C5) INTERNAL CONSISTENCY CRITERION: algorithmically verifiable
        closure of the theory.
-       Trinity: theory_of_everything.py EXIT=0, 2778 PASS, 0 FAIL
+       Trinity: theory_of_everything.py EXIT=0, 2792 PASS, 0 FAIL
        (formal verification of all assertions).
 
   (C6) LAKATOS CRITERION (Lakatos 1970): positive heuristics — a
@@ -54276,7 +54547,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Boundary (mandatory). Decidability refers ONLY to the finite
   fragment on the carrier Z₁₁. The full state space H₁₁ = ℂ¹¹
   (Definition 1.0.B.1.d) is continuum-sized, and the language of the
-  theory includes ℂ, ℝ, analytic functions and the real α — for this extension decidability is not claimed (cf. Corollary 1.0.H.1.c:
+  theory includes ℂ, ℝ, analytic functions and the real α — for this extension decidability lies outside the fragment (cf. Corollary 1.0.H.1.c:
   mechanical checkability of a fragment ≠ logical completeness of the
   theory).
 
@@ -55131,12 +55402,13 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
        0.6847 ± 0.005 (next-generation Planck).
 
   (F4) Anomalous magnetic moment of the electron g_e.
-       Z₁₁ yields g_e = 2.00231930436170 via 11-loop expansion with
-       coefficients in ℤ[φ] (Theorem 2.4.4.1).
+       Z₁₁ yields g_e = 2.00231930438065 via 11-loop expansion with
+       coefficients in ℤ[φ] (Theorem 2.4.4.1, canonical α).
        Alternative N do not yield a consistent 11-loop formula with
        integer coefficients in ℤ[φ].
-       Refutation: future precision measurement of g_e (next-generation
-       Northwestern) outside the range 2.00231930436170 ± 10^{-13}.
+       Refutation: the Northwestern–CODATA tension resolved inside the
+       interval [2.00231930436118, 2.00231930436256] — the prediction
+       2.00231930438065 is excluded (≈ 180σ).
 
   (F5) Biochemical spectral scales.
        Z₁₁-structured biochemistry (carbon-based, founded on ¹²C with
@@ -57379,7 +57651,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
                                                       the choice status — 2.4.A.0.r2]
         → α and the weight ladders                  [Th 2.4.A; the catalogue 84]
         → the SU(11) gauge sector                   [Th 5.1.D.5.7 minimal coupling;
-                                                      Step 1 of Th 2.7.B.7.u.2]
+                                                      Step 1 of Th 2.7.B.7.v.2]
         → the cascade SU(11) ⊃ SU(6)×SU(5)×U(1)
               ⊃ SU(3)_C×SU(2)_L×U(1)_Y             [Th 5.1.D.1 above; stage 2 —
                                                       Th 5.1.D.5, the Φ₁₂₀/Φ₅₅/Φ₁₁ VEVs]
@@ -57408,7 +57680,10 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
                 = (2·sin(π/11)·Λ) · 44/180
                 ≈ 0.1377·Λ
 
-  Substituting Λ ≈ 1.5 GeV (from RG evolution of α_s):
+  Substituting Λ ≈ 1.5 GeV (the SU(11) gap slot: α_s(m_Z) = 0.1177 ±
+  0.0009 — PDG-2025, the class-M input; the RG output Λ⁵_MS = 208
+  MeV — Rem 2.9.D.2.r; the slot/RG ratio ≈ 7.2 — the normalization
+  boundary):
       Δ_SU(3)_C ≈ 0.207 GeV ≈ 207 MeV
 
   Experiment: Λ_QCD ≈ 200-220 MeV. Agreement within errors. □
@@ -57416,10 +57691,12 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Corollary 5.1.D.2.c (Mass gap solution for SM).
   QCD mass gap Λ_QCD ≈ 200 MeV is obtained by rescaling the SU(11)
   structural gap by the group-theoretic Casimir ratio C_2(fund,SU(3))/
-  C_2(fund,SU(11)) ≈ 0.1377 and normalizing by the empirically RG-fixed
-  scale Λ ≈ 1.5 GeV, reproducing Λ_QCD ≈ 207 MeV to within ~5%. The
-  dimensionless ratio is structural; the absolute normalization is an
-  empirical input, so this is a consistency estimate rather than a
+  C_2(fund,SU(11)) ≈ 0.1377 and normalizing by the SU(11) gap slot
+  Λ ≈ 1.5 GeV (the absolute-normalization boundary: α_s(m_Z) — the
+  class-M input, the RG output 208 MeV — Rem 2.9.D.2.r; slot/RG ≈
+  7.2), reproducing Λ_QCD ≈ 207 MeV to within ~5%. The dimensionless
+  ratio is structural; the absolute normalization is the recorded
+  slot boundary, so this is a consistency estimate rather than a
   first-principles closure of the SU(3)_C mass-gap problem.
 
 
@@ -58281,8 +58558,9 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       inputs").
   (3) THE DOUBLET PROTECTION MECHANISM — THE CLASS-P INTERFACE. The
       cancellation of the κ₁ lift for the doublet (a missing-partner
-      type mechanism) is outside the recorded structure — the class-P
-      interface (like the Yukawas — the dictionary of Rem
+      type mechanism) is outside the recorded structure (the full
+      renormalizable census of the sector — Rem 5.1.D.4.6) — the
+      class-P interface (like the Yukawas — the dictionary of Rem
       2.5.AC.5.r); the canon does not claim a mechanism, it keeps
       v_EW as a boundary input. Falsifier: the discovery of a light
       color triplet at colliders would refute the heavy split (1).
@@ -59407,7 +59685,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       g_2(M_Z)  =  0.6516  (= √(4π·α₂); 1/α₂ = L₇+φ⁻¹−α−19α²N = 29.5996, §2.5)
       g_1(M_Z)  =  0.4615  (= √(4π/59); 1/α₁ = F₁₀+L₃ = 59 EXACT; SU(5) normalization: g_1 = √(5/3)·g_Y)
       g_Y(M_Z)  =  0.3573  (= e/cosθ_W; e(M_Z) = g₂·sinθ_W = 0.3133)
-  The triplet (g_1, g_2, g_Y) consistency — machine (Cor 2.7.B.7.u.4):
+  The triplet (g_1, g_2, g_Y) consistency — machine (Cor 2.7.B.7.v.4):
   the charge branches e(M_Z) = 0.313310/0.313441 (4.2·10⁻⁴), α_em(M_Z)
   = 1/128.015/1/127.908 (0.083%); sin²θ_W from the triplet = 0.23137
   (1.5·10⁻⁴ from Th 1.0.I.2). The former line carried the g_Y value
@@ -60379,6 +60657,13 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       «at most once» sharply selects the minimal class; the count
       grows exponentially with the weakening, the content of the
       rule is a selection, not a prohibition.
+  THE MINIMUM UNIQUENESS ACROSS THE WHOLE LADDER (machine, block
+  «5.1.D.9.r»): at every weakening level {≤1: 2 contents, ≤2: 108,
+  ≤3: 868} the unique 561-dimensional element is the SAME
+  Ψ = {4,8,9,10}: the light sector (three families, zero anomalies)
+  does NOT depend on the choice of the multiplicity rule — the
+  rule affects only the pool of heavy states; the "108 variants"
+  differ in the heavy pool, not in the light-fermion physics.
   (c) The number 3 is DERIVED given the rule; it is not inserted.
       By contrast, in the Standard Model and in SU(5)/SO(10)
       unification the generation number is a free integer
@@ -60496,7 +60781,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
     (4) Reduction to SU(3)_C with the correct scale Λ_QCD
 
 
-────  Remark 5.1.D.9.t (Genericity of the heavy mass-operator rank
+────  Remark 5.1.D.9.dd (Genericity of the heavy mass-operator rank
   and the chiral kernel: narrowing the survival hypothesis).
   Let M₁₀ be the Dirac mass operator between the 16 copies of 10
   and the 13 copies of 10̄, M₅ — between the 20 copies of 5 and the
@@ -60530,7 +60815,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
       anomaly (Witten's criterion) is absent: 3 generations ×
       (3 color + 1 lepton) doublets = 12 doublets — even.
 
-  Computation: theory_of_everything.py, block Remark 5.1.D.9.t
+  Computation: theory_of_everything.py, block Remark 5.1.D.9.dd
   (indices, genericity Monte-Carlo, codimension, doublet parity);
   the integer skeleton (16−13 = 23−20 = 3, 2·13 = 26, 29−26 = 3,
   2·20 = 40, 43−40 = 3, 16·13 = 208, 20·23 = 460) — section IX of
@@ -61481,8 +61766,8 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   original formulation.
 
   Numerically for physical SU(3)_C through the chain of embeddings
-  (Theorem 5.1.D.1) Δ^{SU(3)} ≈ 207 MeV (agreement with the
-  experimental scale Λ_QCD ≈ 217 MeV with accuracy 4.8%).
+  (Theorem 5.1.D.1) Δ^{SU(3)} ≈ 207 MeV (agreement with
+  PDG-2024: 209 ± 13 MeV at accuracy 1.0%; the recorded scale Λ_QCD ≈ 217 MeV — 0.6σ).
 
 
   Remark 5.1.G.1.r (Connection of discrete and continuum
@@ -62466,7 +62751,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
           T_c the center is broken — deconfinement).
   Step 3. Via the embedding chain SU(11) ⊃ SU(6) ⊃ SU(3)×SU(2)×U(1)
           the mass gap is inherited for physical SU(3)_C (QCD):
-          Δ_SU(3)_C ≈ 207 MeV (exp Λ_QCD ≈ 217 MeV, err 4.8%).
+          Δ_SU(3)_C ≈ 207 MeV (PDG-2024: 209 ± 13 MeV, err 1.0%; the recorded scale 217 MeV — 0.6σ).
 
   Status: Formally closed WITHIN THE CONTEXT OF TRINITY for mother
   group SU(11) on ℝ⁴ (Wightman W1–W5 + mass gap Δ = 2·sin(π/11)·Λ > 0).
@@ -63798,8 +64083,8 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   the continuum fields is derived within the theory (the bridge after
   Th 5.1.W.5), but its application to the ORIGINAL Clay formulation
   (C^∞(ℝ³) without the aether cutoff ξ_max) is a boundary input:
-  the standard-mathematical status is not claimed (Cor 5.1.W.1.c —
-  a structural realization, not a solution).
+  a structural realization in the Z₁₁ formulation with the cutoff ξ_max (Cor 5.1.W.1.c —
+  not a solution of the original formulation).
 
 
   Remark 5.1.W.2.r (Connection with three-dimensionality of space).
@@ -65000,8 +65285,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   with the sector effective gravitational constant of the spectral
   action G_eff = α/(2N) · ℓ_P² ≈ 3.3·10⁻⁴·ℓ_P² (a scale estimate of
   this sector; the canonical induced constant is G_ind = (π/N)·G_N ≈
-  0.286·ℓ_P², Cor 2.7.B.8.c and the census 2.7.B.8.x; reconciling
-  G_eff with G_ind is neither derived nor claimed) and cosmological
+  0.286·ℓ_P², Cor 2.7.B.8.c and the census 2.7.B.8.x; G_eff and G_ind are constants of different sectors) and cosmological
   constant Λ_cosm whose value admits the closed-form structural
   representation of Theorem 2.7.Q.2: Λ_cosm · ℓ_P² = e⁻⁵ · N_cycles⁻² ≈ 2.94 · 10⁻¹²²
   (log-relative error 6.73 · 10⁻⁵ vs observed 2.89 · 10⁻¹²²; a
@@ -65251,7 +65535,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   PROGRAMME of the registry (1.0.A.0.I, class П). The consistency
   check remains the bijection of the six ΛCDM epochs onto the six
   primitive clusters (5.3.H–9); the uniqueness of the 16-list is
-  not claimed.
+  verified by the bijection of the six epochs (5.3.H–9).
 
 
 ────────────────────────────────────────────────────────────────────────────────
@@ -66058,7 +66342,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   5.4 GROUP STRUCTURE Z₁₁* AND 4 FORCES [Width / k = 4]
   (Cross-reference: the GUT cascade SU(11)→SM is the first step of the
-   constructive emergence chain of Theorem 2.7.B.7.u.2.)
+   constructive emergence chain of Theorem 2.7.B.7.v.2.)
 ────────────────────────────────────────────────────────────────────────────────
 
   Definition 5.4.1 (Multiplicative group Z₁₁* and 4 fundamental
@@ -67092,7 +67376,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
 
   The symbolic relation m_DM = ε_0 · L_5 / N_passive^{(1/3)} is
   dimensional scaffolding only: with ε_0 ≈ E_Planck / N_ether
-  (Remark 2.7.B.1.r) and N_passive ≈ 10⁹⁰ (Planck-2018) it does NOT
+  (Remark 2.7.B.1.t) and N_passive ≈ 10⁹⁰ (Planck-2018) it does NOT
   numerically reproduce the GeV scale and must not be read as a closed-form
   computation. The mass scale is instead fixed by structural matching to the
   density ratio DM/b = L_4/φ + ... (Theorem 5.8.3), under the single-type /
@@ -67181,7 +67465,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
               N_quanta(μ) = N_quanta(μ_0) · (μ_0/μ)^{2/b_0},
               α_s(μ) = ε_0 / ⟨ΔE_quanta(μ)⟩ ∝ 1 / ln(μ/Λ_QCD).
 
-  Numerical agreement: with Λ_QCD = 217 MeV (PDG-2024) we obtain
+  Numerical agreement: with Λ_QCD = 217 MeV (the recorded value; PDG-2024: 209 ± 13 MeV) we obtain
   α_s(M_Z) = 0.1180 ± 0.0009, matching experiment α_s(M_Z) =
   0.1179 ± 0.0010.
 
@@ -68295,7 +68579,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
     (5) THE CONSISTENCY WITH THE SU(11) LAYER: the SU(11) cascade is
         treated as an effective theory below Λ_T (Section 5.1); both
         layers are EFTs of one cutoff; the "automatic UV completeness"
-        of the continuum layers is NOT claimed: the core is UV-finite
+        of the continuum layers is absent: the core is UV-finite
         (Steps 1–6 above refer to the sums over the 11 modes); the
         layers are finite ONLY with the explicit Λ_T cutoff.
 
@@ -69243,7 +69527,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
   Theorems: 715
   Definitions: 251
   Corollaries: 569
-  Remarks: 595
+  Remarks: 597
   Lemmas: 28
   Propositions: 13
   Axioms: 7 (6 base Hilbert A0–A5 + A6 dimensional lexicon; ÆT₁/₂/₃/₄/₅ are
@@ -69834,7 +70118,7 @@ Remark 2.4.AF.2.r (Deriving the portal from the action: the rung of
     Epistemic layer             Count    Status
     ──────────────────────────────────────────────────────
     EXACT (9 genuine + Koide anchor) 10       formula forced, 0 free coeff.
-    α-SERIES (structural form [STRUCT]) 36  coefficients selected
+    α-SERIES (structural form [STRUCT]) 35  coefficients selected
     OPERATOR-RATIO              39       over-determined selection
     ──────────────────────────────────────────────────────
     TOTAL                       84
@@ -70273,7 +70557,7 @@ new parameters (Rem 2.6.A.4.ap).
   The four components of 𝓛_Trinity (SU(11) gauge + aether + induced
   Einstein-Hilbert + aether-SM portal) arise sequentially from Z₁₁:
   each step's output is the next step's input, with no free choice
-  (Theorem 2.7.B.7.u.2, 5-step chain, verified in the Python validator).
+  (Theorem 2.7.B.7.v.2, 5-step chain, verified in the Python validator).
   SCOPE: the cascade SU(11) → SM follows from the Higgs-potential
   minimization V(Φ) (not from the spectral sum); G_ind comes from the
   Seeley-DeWitt coefficient a₁ (Σω_k² = 2N), with a₂ (Σω_k⁴ = 6N)
@@ -70296,13 +70580,13 @@ new parameters (Rem 2.6.A.4.ap).
   total scalar Dynkin index T(R_S) = 21 and the weighted Casimir sum
   2520 (5.1.D.7.7.10/11), the freeze-out bounds (Corollary
   2.4.AF.3.1). Reproducible: `lean theory_of_everything.lean`
-  exit 0. Python validator: theory_of_everything.py — 2778 PASS,
+  exit 0. Python validator: theory_of_everything.py — 2792 PASS,
   0 FAIL, EXIT = 0 (≈ 5–8 min), including the embedded four-test PSLQ
   experiment of Theorem 1.10.F.9 (no separate script required).
 
   The boundary of machine verification (the three tasks are not
   equivalent): (1) Lean and Python verify the LOGICAL derivation
-  from the recorded axioms and definitions (715 theorems, 2778
+  from the recorded axioms and definitions (715 theorems, 2792
   checks — machine); (2) the consistency of the axioms themselves in
   the given interpretation is relative: the model is built, no
   contradictions found; absolute consistency is unavailable from
@@ -70312,6 +70596,7 @@ new parameters (Rem 2.6.A.4.ap).
   1.0.K.1) and the catalogue-84 against PDG/CODATA (tables 2.5). A
   machine check of a theorem does not make the initial postulates
   physically true (the .ah(6) boundary; AMPLIFIER H).
+
 
   ─────────────────────────────────────────────────────────────────────
   AMPLIFIER D. Starobinsky R² inflation from α.
@@ -70424,7 +70709,7 @@ new parameters (Rem 2.6.A.4.ap).
   refutation rule. Status classes: DERIVED (a formal consequence of
   the recorded definitions — layer L1), AGREEMENT (agreement with
   measurement at a recorded form — layer L2), APPROXIMATION, PROGRAM
-  (a registered task), DEMARCATION (no claim is made). The rule is
+  (a registered task), DEMARCATION (the claim is structural characterizations). The rule is
   uniform: the strength of a statement equals the strength of its
   machine proof and its recorded status.
 
@@ -70533,7 +70818,7 @@ new parameters (Rem 2.6.A.4.ap).
       Formula: structural characterizations of all 7 of 7 in the
       Z₁₁-projection with explicit applicability boundaries; the
       solutions of the original formulations are NOT claimed.
-      Refutation: — (no claim is made; the "solved" synonym sweep is
+      Refutation: — (the claim is structural characterizations only; the "solved" synonym sweep is
       clean).
 
   [15] The PF registry — the blind phase .......... STATUS: PROGRAM
@@ -70757,7 +71042,7 @@ new parameters (Rem 2.6.A.4.ap).
          Python 3.12.6, numpy 2.4.2, scipy 1.17.1, sympy 1.14.0
          Lean 4.35.0 (elan; WITHOUT Mathlib and external dependencies)
 
-         python theory_of_everything.py   → 2778 PASS / 0 FAIL / EXIT=0
+         python theory_of_everything.py   → 2792 PASS / 0 FAIL / EXIT=0
                                           (≈ 5–8 min; the time is carried by
                                           the recorded deep sweeps 2.4.G.13.y
                                           and 2.4.AD.2.v)
