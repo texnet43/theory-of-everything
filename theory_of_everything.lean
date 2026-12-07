@@ -1,4 +1,4 @@
-/-  Trinity ToE — Lean 4 machine verification (212 theorems, sections I-X).
+/-  Trinity ToE — Lean 4 machine verification (203 theorems, sections I-X).
     Author: texnet43 | DOI: 10.5281/zenodo.19600779 | License: CC BY 4.0 (c) 2026
 -/
 /-
@@ -12,14 +12,13 @@ Lean 4.33+, NO Mathlib dependency. All theorems use native_decide/rfl.
 
 Reproduce:   lean theory_of_everything.lean    (must exit 0, no errors)
 
-Sections (212 machine-verified theorems total):
+Sections (203 machine-verified theorems total):
   I.   Core identities (25)            — Z11 basics, Higgs VEV, mass ratios
   II.  V11 Core: D1-D5 amplifiers (42) — Lambda exponent 2N^2, RH coefficient,
                                          constructive emergence, catalogue 10/35/39
-  III. Step-3 arithmetic (28)          — net chirality = 3 generations (Th 5.1.D.9),
+  III. Step-3 arithmetic (19)          — net chirality = 3 generations (Th 5.1.D.9),
                                          cubic cascade anomaly 28-20-7-1 = 0 (Cor
-                                         5.1.D.8.1), portal Casimirs 181/22, 84/11,
-                                         289/33 (Th 5.1.D.7.1 Step 3), T(R_S) = 21,
+                                         5.1.D.8.1), T(R_S) = 21,
   IV.  Variant B (7)                  — two-ends decomposition, Heegner mod 4,
                                          Z7/Z13 prohibition, m_e anchor
   V.   Fibonacci end, group orders,
@@ -440,7 +439,7 @@ theorem total_resonant_modes : 2 * 5 = N - 1 := by native_decide
 
 /-
 HISTORICAL NOTE — this file was originally a separate D1-D5 file; the
-unified theory_of_everything.lean now contains 212 theorems (sections I-X).
+unified theory_of_everything.lean now contains 203 theorems (sections I-X).
 THEOREMS OF THE ORIGINAL D1-D5 FILE (28):
 
 D1 (Λ derivation):
@@ -544,11 +543,9 @@ theorem T_gen_half_units : 3 + 1 = 4 := by native_decide
 /-- Three generations: 3 · 2 = 6. -/
 theorem T_three_gen : 3 * 2 = 6 := by native_decide
 
-/-! ## Portal effective Casimirs (Theorem 5.1.D.7.1 Step 3)
+/-! ## Quadratic Casimirs of the Higgs representations (Theorem 5.1.D.7.7)
 
-κ₁ = (C2(adj) + C2(fund))/2 = (11 + 60/11)/2 = 181/22.
-κ₂ = (C2(2-form) + C2(fund))/2 = (108/11 + 60/11)/2 = 84/11.
-κ₃ = (C2(adj) + C2(2-form) + C2(fund))/3 = (11 + 108/11 + 60/11)/3 = 289/33. -/
+C2(fund SU(11)) = (N²−1)/(2N) = 60/11; C2(2-form SU(11)) = (N−2)(N+1)/N = 108/11. -/
 
 /-- C2(fund SU(11)) = (N²−1)/(2N): numerator 11²−1 = 120, half = 60. -/
 theorem C2_fund_num : 11 * 11 - 1 = 120 := by native_decide
@@ -556,27 +553,6 @@ theorem C2_fund_half : 120 / 2 = 60 := by native_decide
 
 /-- C2(2-form SU(11)) = (N−2)(N+1)/N: numerator 9·12 = 108. -/
 theorem C2_2form_num : (11 - 2) * (11 + 1) = 108 := by native_decide
-
-/-- κ₁ numerator: 11·11 + 60 = 181 (over 2·11 = 22). -/
-theorem kappa1_num : 11 * 11 + 60 = 181 := by native_decide
-theorem kappa1_den : 2 * 11 = 22 := by native_decide
-
-/-- κ₂: 108 + 60 = 168, reduced 168/2 = 84 (over 11). -/
-theorem kappa2_sum : 108 + 60 = 168 := by native_decide
-theorem kappa2_reduced : 168 / 2 = 84 := by native_decide
-
-/-- κ₃ numerator over 11: 11·11 + 108 + 60 = 289; then over 3·11 = 33. -/
-theorem kappa3_num_over_11 : 11 * 11 + 108 + 60 = 289 := by native_decide
-theorem kappa3_den : 3 * 11 = 33 := by native_decide
-
-/-- κ₃ cross-check: (289/11)/3 = 289/33, i.e. 289·33 = (289·3)·11. -/
-theorem kappa3_cross : 289 * 33 = (289 * 3) * 11 := by native_decide
-
-/-- κ₁ cross-check: 181/22 self-consistency 181·22 = 181·2·11. -/
-theorem kappa1_cross : 181 * 22 = 181 * 2 * 11 := by native_decide
-
-/-- κ₂ cross-check: 84/11 = 168/22, i.e. 84·22 = 168·11. -/
-theorem kappa2_cross : 84 * 22 = 168 * 11 := by native_decide
 
 /-! ## Total scalar Dynkin index T(R_S^total) = 21 (5.1.D.7.7.10)
 
@@ -1408,15 +1384,6 @@ block — the exact axiom set of the file.
 #print axioms Trinity.V12.Step3.C2_fund_num
 #print axioms Trinity.V12.Step3.C2_fund_half
 #print axioms Trinity.V12.Step3.C2_2form_num
-#print axioms Trinity.V12.Step3.kappa1_num
-#print axioms Trinity.V12.Step3.kappa1_den
-#print axioms Trinity.V12.Step3.kappa2_sum
-#print axioms Trinity.V12.Step3.kappa2_reduced
-#print axioms Trinity.V12.Step3.kappa3_num_over_11
-#print axioms Trinity.V12.Step3.kappa3_den
-#print axioms Trinity.V12.Step3.kappa3_cross
-#print axioms Trinity.V12.Step3.kappa1_cross
-#print axioms Trinity.V12.Step3.kappa2_cross
 #print axioms Trinity.V12.Step3.T_RS_half_units
 #print axioms Trinity.V12.Step3.T_RS_total
 #print axioms Trinity.V12.Step3.weighted_casimir_x11
@@ -1531,4 +1498,4 @@ block — the exact axiom set of the file.
 #print axioms Trinity.V15.Washout.Trinity.V16.ConeReadings.cell_generator
 #print axioms Trinity.V15.Washout.Trinity.V16.ConeReadings.half_cycle_negation
 
-#print "TRINITY UNIFIED: ALL 212 MACHINE-VERIFIED THEOREMS PASS" 
+#print "TRINITY UNIFIED: ALL 203 MACHINE-VERIFIED THEOREMS PASS" 
