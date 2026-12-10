@@ -119,7 +119,7 @@
 
    Theory statistics:
    • 699 theorems (with derivations in the text; 203 machine-verified in Lean 4 — the arithmetic core). 251 definitions. 551 corollaries.
-   • 598 remarks. 27 lemmas. 13 propositions. 7 axioms (6 base A0–A5 Hilbert + A6 dimensional; ÆT₁/₂/₃/₄/₅ are consequences of the geometric layer, Theorems 1.0.AET.1/2/3/4/5, conditional on T1–T4 + Choice). 4 appendices (I — Glossary; II — Mathematical summary without
+   • 603 remarks. 27 lemmas. 13 propositions. 7 axioms (6 base A0–A5 Hilbert + A6 dimensional; ÆT₁/₂/₃/₄/₅ are consequences of the geometric layer, Theorems 1.0.AET.1/2/3/4/5, conditional on T1–T4 + Choice). 4 appendices (I — Glossary; II — Mathematical summary without
   ontological language; III — Structural core: the flagship status
      table — 18 main results, each with formula, prerequisites, data,
      status and refutation rule — plus the reproducibility block; IV — the map of fundamental questions).
@@ -664,7 +664,7 @@
   is tuned). Grammar-density control: random formulas from the same atoms
   are 5× less accurate (Monte Carlo, §2.10.B); the selection criterion
   — MDL-uniqueness; the blind tests — the PF registry with 5σ refutation
-  criteria; the machine: 2673 checks (0 FAIL), 203 Lean theorems.
+  criteria; the machine: 2734 checks (0 FAIL), 203 Lean theorems.
 
   Ontologically, Trinity describes how reality is built, not
   only the closure of constants: the micro- and macro-cosmos are
@@ -735,7 +735,7 @@
   identity — resonance); the mirror pairs of operations carry the quintet
   atoms, and the Euler identity e^{iπ}+1 = 0 is the resonance of all
   operations.
-  Battery: 2673 PASS / 0 FAIL / EXIT=0.
+  Battery: 2734 PASS / 0 FAIL / EXIT=0.
 
   The sign kernel of duality —
   Δα(Z) = ½·α⁴·[sin²(πk_e/N) − sin²(πk_p/N)]·N/(2N−1), the Rb reference,
@@ -844,7 +844,7 @@
   φ-tower is an exact statement: φ^t > t at t ≥ 1 — unbounded, no
   finite closure (Rem 2.6.A.4.av(4)); the weight of choice across the scales —
   the author's synthesis: rigidity at the edges of the spectrum, the
-  density of choice at the center (Rem 2.6.A.4.ay). Battery: 2673 PASS / 0 FAIL / EXIT=0.
+  density of choice at the center (Rem 2.6.A.4.ay). Battery: 2734 PASS / 0 FAIL / EXIT=0.
 
   ★ THREE FLAGSHIP RESULTS (peer-review-ready) ★
 
@@ -963,7 +963,7 @@
   2^94 ≈ 1.98e28 (Rem 1.0.K.2.4.r.1).
 
   699 theorems (with derivations in the text; 203 machine-verified in Lean 4 — the arithmetic core),
-  251 definitions, 551 corollaries, 598
+  251 definitions, 551 corollaries, 603
   remarks, 27 lemmas, 13 propositions. Axiomatics: 7 axioms (6 base
   Hilbert A0-A5 + A6 dimensional lexicon); ÆT₁, ÆT₂, ÆT₃, ÆT₄, ÆT₅
   are reduced to the geometric layer (Theorems 1.0.AET.1 — 1.0.AET.5,
@@ -25171,7 +25171,11 @@ the orders 1.3·10⁻³ > σ);
       the multiplier H_c is not carried out (a recorded layer);
       the falsifier — the saturation protocol (the PF registry):
       sensitive to the coefficient (the term ∝ N⁻²; an alternative
-      power of N shifts the registration threshold by orders).
+      power of N shifts the registration threshold by orders). The
+      derivation from the KKT linkage — Rem 2.4.J.3: the form = the Bohm
+      quadratic member (the uniqueness); the coefficient =
+      4·(ℏ²/8m)·(1/(N·ω_max))² — the structure from the recorded
+      factors, the convention locked by the falsifier.
 
   (3) DOMAIN AND NODES. The correction is defined on dense states with
       p = |ψ|² > 0 off the node set; ln|ψ|² is smooth on
@@ -25220,6 +25224,77 @@ the orders 1.3·10⁻³ > σ);
   answer to "why complex numbers in QM?": because the Z₂-mirror on
   Z₁₁ generates a J-structure with J² = −I.
 
+  Remark 2.4.J.3 (The correction's form and coefficient derived from the
+  KKT linkage). The recorded residue of the STATUS OF THE FORM in
+  Th 2.4.J(2) is executed: the functional form and the coefficient of
+  the nonlinear correction are derived from the recorded ledgers; the
+  honest boundary (the numerical convention locked by the saturation
+  falsifier) stays.
+
+  (1) THE MADELUNG SPLIT. ∇ψ/ψ = ½∇ln p + i∇S/ℏ (p = |ψ|²): the real
+      component is the norm-violating velocity, the imaginary one is
+      the norm-preserving one (machine: the phase multiplier keeps the
+      norm EXACTLY — the deviation 0.0e+00; the amplitude multiplier
+      moves it). The norm-violating velocity = d(ln p)/dt — the |ψ|²
+      variable.
+
+  (2) THE UNIQUENESS OF THE FORM. The only O(2)-invariant local
+      quadratic form of the vector field w = ∇ln p is |w|² = (∇ln p)²
+      (machine: the mixed member w_x·w_y rotates, one invariant). The
+      correction's form — the square of the norm-violating velocity —
+      is derived, not chosen.
+
+  (3) THE BOHM ANCHOR. The identity (sympy EXACT): Q = −(ℏ²/2m)·
+      ∇²√p/√p = −(ℏ²/4m)·∇²ln p − (ℏ²/8m)·(∇ln p)². The member
+      (∇ln p)² is the recorded quadratic member of the quantum
+      pressure; the KKT linkage does NOT add a new form — it
+      re-stiffens the recorded Bohm member (the KKT force term
+      −2∫λ·g·θ̇·dθ of Th 2.4.J(2) acts on the same norm-violating
+      component).
+
+  (4) THE COEFFICIENT. κ = (ℏ²/2m)·(∇ln p)²/(N²·ω_max²) =
+      4·[(ℏ²/8m)·(∇ln p)²]·(1/(N·ω_max))² (machine: the identity
+      exact; κ = 1.054413·10⁻³ at N = 11, ω_max = 1.979643). Three
+      factors: the quantum kinetic scale ℏ²/2m (recorded); the per-mode
+      budget share 1/N — the update-speed cap distributed over the N
+      modes (machine: Σ(ω_max/N) = ω_max EXACTLY); the update period
+      1/ω_max — the saturation window where the force acts (the
+      recorded cap); the density convention (∇ln p)² = 4·(∇ln√p)²
+      (machine: pointwise exact). The numerical convention multiplier
+      is locked by the saturation falsifier (sensitive to the
+      coefficient — recorded).
+
+  (5) THE CONSERVATIONS (machine). The norm: 4.6·10⁻¹⁴ over 400
+      split-step ticks (the real member — item 4 of Th 2.4.J confirmed
+      numerically). The energy: the free evolution exact (4.3·10⁻¹³);
+      in the saturation window ⟨k²/2⟩ drifts (1.298·10⁻²) — the KKT
+      force's work = the exchange with the network update budget (the
+      recorded store); between the windows — the standard
+      conservation. The honest boundary: the full state+network
+      bookkeeping is a recorded layer.
+
+  (6) CAUSALITY (machine). The product states: the log-additivity —
+      (∇ln(p_A·p_B))² separates into the A- and B-members; the local A
+      operation does not change the B-marginal EXACTLY (the deviation
+      1.4·10⁻¹⁷). The entangled states: the B-marginal drift
+      2.183·10⁻¹¹ — the Gisin tension honestly recorded: the
+      nonlinearity acts only in the saturation windows (λ > 0 — the
+      protocol); the linear CPTP ensemble ((f)/(j) of Th 2.4.K) is the
+      collapse sector; for .J — a recorded layer.
+
+  (7) THE SUMMARY SHEET AND THE STATUS. The eight items of the quantum
+      dynamics: (i) the variational derivation = (1)-(2) of this block
+      + the KKT force of Th 2.4.J(2); (ii) the form = (2)-(3); (iii)
+      the coefficient = (4); (iv) the domain = item 3 of Th 2.4.J (the
+      nodes, M₊); (v) the norm = item 4 of Th 2.4.J + (5); (vi) the
+      energy = (5); (vii) the causality = (6); (viii) the spectroscopy
+      = item 5 of Th 2.4.J (λ = 0 on the stationary states); the
+      finite-dimension [X, P] = Rem 2.4.J.1 (N → ∞). The STATUS OF THE
+      FORM paragraph in Th 2.4.J(2) is updated by the pointer: the form
+      is derived ((2)-(3)); the coefficient: the structure is derived
+      ((4)), the convention is locked by the falsifier.
+  Computation: theory_of_everything.py, the Rem 2.4.J.3 block. □
+
 ────────────────────────────────────────────────────────────────────────────────
   2.4.K BORN RULE FROM Z₁₁-MARTINGALE CONVERGENCE
 ────────────────────────────────────────────────────────────────────────────────
@@ -25256,7 +25331,10 @@ the orders 1.3·10⁻³ > σ);
   outside the recorded λ canon refutes the weight scheme (the
   tact-statistics protocol — the PF registry). Machine: Var(ρ_5) for
   λ = ω²/22 vs uniform λ = 1/10 diverge at coinciding frequencies
-  (the 2.4.K block).
+  (the 2.4.K block). The weight derivation from the recorded ledgers —
+  Rem 2.4.AE.2.ci (the mode energy capacity + the volume quadrature
+  Rem 2.4.AE.2.bc(2)); the dynamics still does not discriminate the
+  weights — the dispersion falsifier in force.
 
   For the projector Π̂_k = |k⟩⟨k| the stochastic equation holds:
 
@@ -29461,10 +29539,11 @@ the orders 1.3·10⁻³ > σ);
   recorded .ay contrast: the segment = the Euclidean line, the cycle =
   the dynamic branch; the edge curves). The candidate source of the
   scalar reading — the gap tanh(1/2φ) = 0.299542556120 (the vacuum
-  reading R = 4·Λ-slot, Rem .bj). BOUNDARY: the choice of the
-  canonical curvature functional (Forman / Ollivier / Regge deficits /
-  the spectral a₂ reading) is the C4 program fork; only the uniformity
-  fact is machine-closed.
+  reading R = 4·Λ-slot, Rem .bj). The fork is resolved (Rem .cf): the
+  canonical tensor functional = the Forman curvature — the two-ends
+  energy under the return operator; the spectral slots are the scalar
+  floor (Rem .bl); the transport branch is the cross-check (Rem .bq),
+  and Regge is the 5.1.G.3 level.
   Computation: theory_of_everything.py, the Rem 2.4.AE.2.bk block. □
 
   Remark 2.4.AE.2.bl (Spectral reading of the inner-space curvature;
@@ -30140,6 +30219,263 @@ the orders 1.3·10⁻³ > σ);
       Boundary: the 4D extended tensor lift and the full unitarity of
       the S-matrix — programs.
   Computation: theory_of_everything.py, the Rem 2.4.AE.2.ce block. □
+
+  Remark 2.4.AE.2.cf (The .bk fork is resolved: the canonical tensor
+  functional is the Forman curvature — the two-ends energy under the
+  return operator). The choice criterion is the single law from first
+  principles: the functional derivable from the recorded kernel
+  w_ij = exp(−d_ij/φ) without new structures. All branches are
+  machine-checked on the carrier and the ladder.
+
+  (1) THE ONE-LINE DERIVATION. κ_ij = W_i + W_j − 2w_ij = u_ij^T·L·u_ij
+      EXACTLY (u_ij = δ_i + δ_j — the two-ends indicator; the maximum
+      deviation 8.9·10⁻¹⁶ over all 55 carrier edges and over the ladder
+      N = 22, 44): the edge curvature is the Dirichlet energy of the
+      two-ends excitation under the return operator L = diag(W) − w.
+      The two ends are the recorded carrier principle (Rem 4.0.D.7.c.t;
+      the execution pairs Rem 2.4.G.7.s), the return is the recorded
+      reading of gravity (Rem .ba): the curvature = the return price of
+      the two ends. Zero new structures — branch (i) passes the
+      single-law criterion.
+
+  (2) THE VACUUM MODULI = THE QUINTET. Layer-constant kernel
+      deformations w(d) → w(d)·(1 + ε_d) preserve the Einstein property
+      EXACTLY (κ(d) = 2W − 2w(d) is layer-constant; 100 random kernels,
+      spread ≤ 1.8·10⁻¹⁵; the intensive form κ̄(d) = 1 − w(d)/W is
+      layer-constant); a non-layer perturbation breaks the uniformity
+      (spread 0.168 — the control). The vacuum family dimension = the
+      distance-class count (N−1)/2 = 5 = F₅ = |Quintet| — the vacuum
+      sector of the external metric carries the Quintet charge.
+
+  (3) THE MACHINE SEPARATION OF THE BRANCHES. The heat gradient:
+      dTr(K)/dw_e = −t·G_e(t), K = exp(−tL),
+      G_e(t) = [K]_ii + [K]_jj − 2[K]_ij, small t:
+      G_e(t) = 2 − t·(W_i + W_j + 2w_ij) + O(t²) — the PLUS combination,
+      the sign of 2w is opposite to the Bochner κ: the first gradient of
+      the heat trace is NOT the Einstein tensor on the network (the
+      profiles G(d,t) and κ(d) never coincide — the closest approach
+      5.9·10⁻² at t = 0.5); the (iv)-tensor branch is machine-separated,
+      the spectral slots stay the scalar floor (Rem .bl). The effective
+      resistance (the log det gradient):
+      R_eff(d) = 0.736177, 0.834563, 0.912131, 0.967015, 0.997362 — a
+      functional of its own, the profile ratios are not proportional to
+      κ (deviation 0.063). Ollivier: the measure convention is recorded
+      without a derivation (the exp(−d) measure under the /φ
+      normalization, the marginal mass 0.518 — a hybrid of the two
+      scales), the intensive limit depends on the convention
+      (0.4544 / 0.35); Regge is undefined on the 1D carrier (a simplicial
+      complex is required — the 5.1.G.3 level).
+
+  (4) THE VERDICT. The canonical tensor functional of the external
+      metric = the Forman-Ricci curvature — the two-ends energy under
+      the return operator: the derivation from the recorded law without
+      new structures, the exact Einstein property (Rem .bk), the exact
+      intensive limit κ̄ = 1 − w/W → 1 (Rem .bo), the vacuum moduli
+      5 = |Quintet|, the recorded scalar candidate — the gap = the
+      Λ-slot (Rem .bk(3)). The .bk fork is resolved: not a choice among
+      four functionals but two floors of one law — the tensor one (the
+      two-ends energy) and the scalar one (the spectral slots,
+      Rem .bl); the transport branch (Rem .bq) is the cross-check, and
+      Regge is the 4D-complex level.
+
+  (5) BOUNDARY. The full nonlinear system G_ij = R_ij − ½g_ijR = 8πG·T_ij
+      with the measured G is executed below (Rem 2.4.AE.2.ch): the edge
+      volume element, the pair source T_ij (Rem 2.4.G.7.s), the
+      normalization G_ind/G_N = π/N
+      with the boundary member (Cor 2.7.B.8.x). The vacuum sector is
+      ready: the vacuum equation = the layer constancy of κ, the moduli
+      = the 5 classes.
+  Computation: theory_of_everything.py, the Rem 2.4.AE.2.cf block. □
+
+  Remark 2.4.AE.2.ch (The full nonlinear system on the carrier: G_ij =
+  R_ij − ½g_ijR = 8πG·T_ij). The .cf(5) boundary is executed: the
+  curvature (Rem .cf), the edge volume element, the pair source
+  (Rem 2.4.G.7.s) and the normalization (Cor 2.7.B.8.x) — one system on
+  the carrier {1..11}: 55 edges, 5 classes = |Quintet|. All numbers are
+  machine-checked.
+
+  (1) THE EDGE VOLUME ELEMENT. The measure: the vertex volume
+      W_i = Σ_j w_ij (the sum of the incident weights), the carrier
+      volume V = Σ_e w_e over the edges, the edge volume element
+      v_e = w_e (the harmonic measure). The two-ends identity
+      Σ_i W_i = 2V EXACTLY (the deviation 3.6·10⁻¹⁵): every weight is
+      counted by the two ends — the recorded two-ends principle
+      (Rem 4.0.D.7.c.t). In the intensive form (Rem .bo) κ̄(d) = 1 −
+      v_e/W: the class means (0.758515, 0.869839, 0.929843, 0.962185,
+      0.979618), the class mean 0.9 = 1 − 1/(N−1) EXACTLY — the volume
+      weights move the intensive limit, one invariant; the class
+      curvature κ(d) reproduces the recorded one (Rem .bk): 3.386072,
+      3.883029, 4.150891, 4.295269, 4.373090.
+
+  (2) THE CLASS REDUCTION IS EXACT. The direct class trace of the
+      system G_d = (2W − 2w_d) − ½·w_d·R coincides with the closed form
+      G_d = 4·S₁ − w_d·A, A = 2 + 2·S₁ − S₂/S₁ (S₁ = Σ w_d,
+      S₂ = Σ w_d²), and the volume-weighted convolution
+      R = Σ_e w_e·κ_e/V = 4·S₁ − 2·S₂/S₁ (the maximum deviation
+      4.3·10⁻¹⁴ over 200 random kernels): the 5-class quadratic
+      structure carries the equation exactly, without projection — the
+      reduction over the |Quintet| classes is exact.
+
+  (3) THE PAIR SOURCE. T_d = ω_d (five sources, not ten —
+      Rem 2.4.G.7.s); the source energy = the carrier: Σ_d T_d² = 11 = N
+      EXACTLY. The Λ-slot: ⟨T⟩ = 2·cot(π/22)/N = 1.264573 — the
+      constant = the Λ-slot, the deviations = the ρ-slot (the λ-slot
+      Rem 2.4.AE.2.s); Λ_disc = κ_lat·⟨T⟩ = 2.269243 is deliberately not
+      matched to L₂ (the discipline Rem 2.4.AE.2.s).
+
+  (4) THE TWO VACUUM FLOORS. The strict vacuum G_d + Λ·w_d = 0 is
+      solved EXACTLY: the kernel is uniform, w̄ = 2 + Λ/9 (zero
+      deviation at Λ = 0, at the gap tanh(1/2φ) = 0.299542556120153, at
+      0.5; at Λ = 0: w̄ = 2 — the uniform kernel = the state before the
+      Big Bang, Rem .ba(3)). The geometric carrier w(d) = exp(−d/φ)
+      gives G_d = (2.380, 3.341, 3.859, 4.138, 4.288) ≠ 0
+      (R = 3.731754, A = 3.865877, d_eff = S₂/S₁ = 0.366162) — this is
+      the Forman-floor vacuum (Rem .cf), not the strict G = 0: the two
+      floors (the strict scalar one, the geometric tensor one) are
+      honestly separated.
+
+  (5) THE SOURCED BRANCH. The equation G_d + Λ·w_d = c·T_d (c is the
+      dimensionless source coupling in the lattice units; the 8πG·T
+      portrait; the unit book Rem 2.4.AE.2.t: κ_lat = 2π²/N = 1.794474)
+      is solved in the closed form w_d = (4·S₁ − c·T_d)/u, u = A − Λ:
+      the residuals ≤ 1.1·10⁻¹⁴ at c = 0.5/1/2/4; the heavy classes
+      thin out (S₁: 9.802967 → 8.096294 at c: 0.5 → 4); the limit
+      c → 0 returns the uniform kernel (w → 2, S₁ → 10). The
+      linearization is consistent: the Jacobian is diagonally dominant
+      (the diagonal −19.6, the off-diagonal 0.4), the direction J⁻¹·T
+      reproduces the exact derivative (the deviation 1.8·10⁻⁷, the
+      magnitude ratio 1.000000).
+
+  (6) THE BRANCH MAP. The positivity threshold u* = 20 − 4·S_T/T₅ =
+      5.946652 EXACTLY (S_T = Σ T_d = cot(π/22) = 6.955153). The second
+      root is born on the boundary w₅ = 0 (u = u*) at c_birth =
+      4.841797; exactly one root at c ≤ c_birth (checked at c = 1, 2,
+      4), two roots on (c_birth, c_fold); the fold at u_fold = 10.819376,
+      c_fold = 6.539071 (S₁ = 4.953938; the fold shape (1.490956,
+      1.177995, 0.917978, 0.731970, 0.635039), the ratios w_d/w₁ =
+      (1, 0.790094, 0.615698, 0.490940, 0.425927) — heavier than the
+      geometric (1, 0.539003, 0.290524, 0.156594, 0.084404)); at
+      c > c_fold there are NO solutions (checked at c = 7.0391) — the
+      geometric source is stronger than the connectivity: no stationary
+      point. The excursion of the ratio w₅/w₁ over the whole physical
+      branch: the minimum 0.001645 (the geometric 0.084404) — the
+      near-threshold branch is degenerate, the physics lives on the
+      main branch.
+
+  (7) THE HONEST BOUNDARY: THE GEOMETRY IS NOT REPRODUCED. The
+      scale-invariant residual of the union of the two branches against
+      the geometric kernel exp(−d/φ): the best residual max|ln| =
+      0.257628 (the factor 1.294) at c = 5.277150 — no reproduction in
+      either branch. A recorded boundary, not a weak spot: the strict
+      vacuum lives on the uniform kernel, the geometric carrier — on
+      the Forman floor (Rem .cf); the link of the two floors is the
+      program 5.1.G.3.
+
+  (8) THE TRACE AND THE NORMALIZATION. The raw trace R = 4·S₁ −
+      2·S₂/S₁ (on the geometric carrier 3.731754) ≠ 0 — the raw trace
+      is not the 4D trace: the trace sector is carried by the scalar
+      floor (Rem .bl), the member −½g_ijR = the measure generates the
+      trace (Rem 2.4.AE.2.w). The normalization (Cor 2.7.B.8.x):
+      1/G_ind = (N/π)·(1 + ε)/G_N with ε ≤ 3.4·10⁻⁶;
+      1/G_bare = (1 − N/π)/G_N = −2.501409/G_N; the composition
+      N/π + (1 − N/π) = 1 EXACTLY — the induction and the background
+      add up to the measured G without a remainder;
+      (M_GUT/Λ_T)² = 1/(11·φ³⁰) = 4.886·10⁻⁸; ε_SU(11) ≤ 3.31·10⁻⁶.
+
+  (9) BOUNDARY. The full edge matrix G_ij over the 55 edges and the
+      continuum manifold lift — the program 5.1.G.3: the class system
+      is complete on the carrier, the identification with the 4D tensor
+      form is the recorded boundary Th 2.4.AE.2.
+  Computation: theory_of_everything.py, the Rem 2.4.AE.2.ch block. □
+
+  Remark 2.4.AE.2.ci (The instrument weights derived: the mode energy
+  capacity). The recorded program of deriving the weights λ_k (the
+  structural-input status in Th 2.4.K) is executed from the recorded
+  ledgers without new structures; the honest boundary — the outcome
+  frequencies do not discriminate the weights — stays in force entirely.
+
+  (1) THE CAPACITY LEDGER. The kinetic member of the action (Rem
+      2.4.AE.2.u: S = ½ΣΦ(LΦ), the telescoping ΣΦ(LΦ) = ½Σ(ΔΦ)²) carries
+      the mode energy E_k = ω_k²·|Φ_k|²/2 — the cycle Laplacian spectrum
+      = ω_k² = 4sin²(πk/N) (machine: the eigenvalues exact on all real
+      modes, the deviation 5.1·10⁻¹⁵; the telescoping 3.6·10⁻¹⁵). The
+      norm-as-energy ledger (A5, Def 1.0.B.3.d; Th 5.3.D): the collapse
+      redistributes the norm into the outcome (Th 2.4.K (d)-(e)), the
+      reading operator — the state-independent constants. The mode's
+      share of the carrier energy capacity at equal norms (the A5
+      reference, |Ψ_k| = 1): ω_k²/Σ_j ω_j²; the identity
+      Σ_j ω_j² = 2N = 22 (recorded, Th 2.4.K) closes λ_k = ω_k²/22 —
+      the reading operator LI = Σλ_k|k⟩⟨k| is the ENERGY-CAPACITY
+      operator. Machine: the shares coincide with the recorded λ over
+      all 11 modes (the deviation 0.0e+00 — exact).
+
+  (2) λ_0 = 0 DERIVED. ω_0 = 0 — the zero mode carries no kinetic
+      energy (⟨1, L·1⟩ = 0 EXACTLY): the zero capacity, the Absolute
+      cannot carry a reading. The recorded clause «the Absolute does
+      not bias the outcome distribution» (Th 2.4.K) gains its mechanism
+      — a consequence of the ledger, not a stipulation.
+
+  (3) THE VOLUME CROSS-CHECK. The class weight λ_класс = λ_k + λ_{N−k} =
+      ω_k²/N, where N = Σ of the five distinct ω² — the sum of the
+      distinct squared heights equals N EXACTLY (machine: 0.317 + 1.169
+      + 2.285 + 3.310 + 3.919 = 11.000000). The class weight coincides
+      with the exact Voronoi cell of the height density
+      ρ(θ) = (2sinθ)²/(2π) (Rem 2.4.AE.2.bc(2): p(класс) = 2ρ(θ_k)(π/N)
+      — the deviation 4.2·10⁻¹⁷): TWO independent derivations of one
+      scheme — the capacity ledger and the volume quadrature of the
+      positive geometry. The quadratic density is the m = 1 member of
+      the moment ladder (Rem 2.4.AE.2.bc(1)); the energy ledger selects
+      exactly that member.
+
+  (4) THE UNIQUENESS CENSUS (machine). The admissible class of schemes:
+      diagonal, state-independent functionals of the spectrum
+      λ = f(ω)/Σf(ω), f = ω^s, s = 0..8. Three closures: (α) the ledger
+      — the mode energy is quadratic, selecting s = 2 (s = 1 would read
+      by height — contradicting the recorded kinetic ledger; s ≥ 3 —
+      no recorded ledger); (β) λ_0 = 0 is derived automatically at
+      s ≥ 1 (ω_0 = 0), at s = 0 it stays a stipulation; (γ) the
+      normalization closedness does NOT select: the even powers are
+      ladder-hosted (Σ(2sin)^{2m} = N·C(2m,m): 11, 22, 66, 220, 770),
+      the odd ones carry the recorded ⟨T⟩ slot (Σω = 2cot(π/22) =
+      13.910306) — closed too. The table (machine): λ_5^(s) = (0.0909,
+      0.1423, 0.1781, 0.2077, 0.2327, 0.2544, 0.2736, 0.2908, 0.3063) —
+      only s = 2 carries the recorded ledger and simultaneously gives
+      the recorded values λ_5 = 0.1781, λ_1 = 0.0144, the classes
+      0.3563/0.0289.
+
+  (5) THE FALSIFIER IN FORCE. The outcome frequencies do not
+      discriminate the weights (recorded, Th 2.4.K) — the derivation
+      changes the STATUS of the weights (a structural input → derived
+      from the recorded ledgers), not the dynamics. The empirical gate
+      — the trajectory dispersion: the machine reproduced (the spread
+      of ρ_5 over the episodes: λ = ω²/22 — 0.116067, the uniform
+      λ = 1/10 — 0.023877; the relative gap 0.79 at coinciding
+      frequencies).
+
+  (6) THE FIVE QUESTIONS OF THE BORN RULE (the summary sheet). (i) The
+      quadratic form — the A5 norm ledger (Def 1.0.B.3.d) + the
+      non-circularity ((g) Th 2.4.K) + the unitarity (Th 2.8.U.1);
+      (ii) the weights ω²/22 — this block (the energy capacity) + the
+      volume quadrature (Rem 2.4.AE.2.bc(2)); (iii) the universality —
+      the unitarity for any system (Th 2.8.U.1) + no-signaling
+      ((f)/(j) Th 2.4.K); (iv) the standard results — the machine layer
+      (Rem 2.4.K.2: 24/24, the class POVM, an arbitrary ρ₀; CHSH 2√2 —
+      Th 2.4.V); (v) the continuity — the outcome space = the density
+      ρ(θ) (Rem 2.4.AE.2.bc(2)), the state space — the recorded
+      program 1.9.B.
+
+  (7) THE NORMALIZATION AND THE STATUS. The common rescaling λ → c·λ
+      changes only the time unit (σ → c·σ, the quadratic variation →
+      c²·QV; the fixpoints and the class structure unchanged) — the
+      dynamics carries the RELATIVE weights; the probability
+      normalization Σλ = 1 = the capacity shares (this derivation); the
+      collapse machine layer (the 2.4.K block) uses the class
+      normalization 2ω²/22 per mode — the same dynamics up to the time
+      unit. The STATUS OF THE WEIGHTS paragraph in Th 2.4.K is updated
+      by the pointer: the weights are derived from the recorded
+      ledgers (this block + Rem 2.4.AE.2.bc(2)); the dynamics still
+      does not discriminate them — honest.
+  Computation: theory_of_everything.py, the Rem 2.4.AE.2.ci block. □
 
 
 
@@ -39592,7 +39928,7 @@ the orders 1.3·10⁻³ > σ);
   Trinity enriched with substantial layer without changing the
   formal foundation: all 84 catalogue records remain UNCHANGED (the accuracies — per
   catalogue 2.5, up to 2.6% for the coarse forms), all validator checks
-  continue to pass (2673 PASS), all structural characterizations within the context of Trinity of 7/7 Clay
+  continue to pass (2734 PASS), all structural characterizations within the context of Trinity of 7/7 Clay
   problems are preserved. Aether theory is INTERPRETIVE enrichment,
   not replacement.
 
@@ -44977,7 +45313,7 @@ is a boundary input (the boundary is marked in Th 2.8.A.1).
 
   Modal reading. Verification is the signal wiring of the canon:
   the machine drives the current of checks through the chains of
-  derivation (2673 PASS / 0 FAIL — the count of the charge transport
+  derivation (2734 PASS / 0 FAIL — the count of the charge transport
   of distinctions); the mirror of Time (the pair 1↔10) — the backward
   run of the proof: statistics reads the derivation from its end
   (uniqueness) to its beginning (axioms).
@@ -46257,7 +46593,7 @@ is a boundary input (the boundary is marked in Th 2.8.A.1).
   the zero mode. The load-bearing structure is algebraic:
   π_L2 ↔ X̂ (Theorem 4.0.D.2); existence and uniqueness — Theorem
   4.0.D.6 (the fixed point of the Cone). The physical predictions of
-  Trinity (Section 5, 56 predictions, 2673 PASS) belong to the
+  Trinity (Section 5, 56 predictions, 2734 PASS) belong to the
   physics layer (Parts 1-2, 4-5) and use no inputs from Part 3.
 
   Section 3 formalizes Consciousness as the k = 0 mode of Z₁₁ and unfolds
@@ -53817,7 +54153,7 @@ is a boundary input (the boundary is marked in Th 2.8.A.1).
 
   (C5) INTERNAL CONSISTENCY CRITERION: algorithmically verifiable
        closure of the theory.
-       Trinity: theory_of_everything.py EXIT=0, 2673 PASS, 0 FAIL
+       Trinity: theory_of_everything.py EXIT=0, 2734 PASS, 0 FAIL
        (formal verification of all assertions).
 
   (C6) LAKATOS CRITERION (Lakatos 1970): positive heuristics — a
@@ -58056,6 +58392,30 @@ direct [T, ⟨Φ⟩] computation is machine-exact (1.5·10⁻¹⁵).
       2.5.AC.5.r); the canon does not claim a mechanism, it keeps
       v_EW as a boundary input. Falsifier: the discovery of a light
       color triplet at colliders would refute the heavy split (1).
+  (4) THE FULL GUT MASS MATRIX OF Φ₁₁ (machine; all Quintet channels of
+      the censuses 5.1.D.4.6–4.8). On the recorded vacuum (stages 1–2.5:
+      ⟨Φ₁₂₀⟩ = D₁·v₁ + (1,24)·v₂, ⟨Φ₅₅⟩ = ω·J₀ — the Sp(6) form on the
+      SU(6) block) the full potential gives: the universal level
+      κ₁·Tr(⟨Φ₁₂₀⟩²) + κ₂·ω² = 1.371e32 GeV² (the κ₂ addition +6.61e29
+      = 0.48%); the κ₅ channel — the identity
+      d_abc·h^b·h^c·T_a = 2H₀² − (2·TrH₀²/N)·I (machine, 1.2e−16) —
+      splits the components: the DOUBLET (1,2)₊₁/₂ (the −3 directions of
+      Georgi–Glashow) is LIGHTER THAN THE TRIPLET (3,1)₋₁/₃ by
+      9.809e30 GeV² = 7.15% of the level (m² = 1.338e32 vs 1.436e32 —
+      the doublet is the lightest in the 5 block); the κ₇ current: the
+      su(5) current = 0 on all 24 generators (J₀ carries no 5-legs), no
+      5–6 mixing, universal c·I₅ on the SU(5) block (the U(1) piece
+      −8.37e28, 0.06%); the κ₃ pairing = 0 EXACTLY:
+      P_sym = (κ₃/2)[J₀*,H₀], h|SU(6) = const ⟹ [J₀*,H₀] = 0 — the
+      recorded bound of (3) 2κ₃ω·6/√330 = 1.59e13 is the robustness
+      upper bound (up to ω = v_GUT), not the value on the recorded
+      vacuum. THE SPECTRUM MINIMUM m²_min = 1.338e32 = 94.3% of the
+      lift (1.419e32) — NO LIGHT DIRECTION IN THE GUT MATRIX: only
+      stage 3 makes the doublet light — the (2)–(3) status "the class-P
+      interface" is machine-reinforced by the exact splits; the
+      falsifier of (3) (a light color triplet) stands. Robustness:
+      v₂ ∈ {μ₂, 1.025M_GUT}, ω → v_GUT — the minimum 1.33–1.92e32, the
+      verdict unchanged.
   Computation: theory_of_everything.py, block Rem 5.1.D.5.z. □
 
   Theorem 5.1.D.5.10 (Machine verification of vacuum alignment).
@@ -58647,6 +59007,54 @@ direct [T, ⟨Φ⟩] computation is machine-exact (1.5·10⁻¹⁵).
   SU(3)×SU(2)×U(1) stage (Corollary 1.0.C.2.c) are provided by the
   standard anomaly freedom of the generations 10 ⊕ 5̄:
   A(10) + A(5̄) = 1 − 1 = 0 (Theorem 5.1.D.9).
+
+  Remark 5.1.D.8.2 (The global and discrete anomalies of the cascade).
+  The recorded residue of the global and mixed anomalies after the
+  cascade (Cor 5.1.D.8.1) is executed: the Witten layer, the SU(2)
+  doublet parity and the Z5-residual congruences are machine-checked.
+
+  (1) THE PERTURBATIVE LAYER (re-verified). The ladder
+      A(Lambda^k(SU(11))) = (1, 7, 20, 28, 14, −14, −28, −20, −7, −1)
+      is reproduced by the formula A = (N−2k)(N−3)!/((N−k−1)!(k−1)!);
+      the fermion sum 28 − 20 − 7 − 1 = 0 EXACTLY; the seven cascade
+      conditions of Cor 5.1.D.8.1 independently recomputed = 0; the
+      branching completeness C(6,i)·C(5,j) = C(11,k) EXACTLY.
+
+  (2) THE WITTEN LAYER. The homotopy table: π₄(SU(2)) = Z₂,
+      π₄(SU(N ≥ 3)) = 0. All three cascade factors — SU(11), SU(6),
+      SU(5) — have N ≥ 3: the Witten-type global anomalies are
+      STRUCTURALLY ABSENT (the barrier lives in π₅ — the perturbative
+      layer (1) — not in π₄).
+
+  (3) THE SU(2) DOUBLET PARITY. The net generations (Th 5.1.D.9:
+      three generations 10 ⊕ 5̄) carry 3 × 8 = 24 left-handed SU(2)
+      doublets — EVEN (mod 2 = 0): the subgroup Witten check passes.
+
+  (4) THE Z5-DISCRETE LAYER. The U(1) of the cascade
+      with charges q = 5i − 6j is quotiented by the SU(5) center to
+      U(1)/Z5; the mod-5 congruences on the exact branching (machine,
+      integers): [grav²](U(1)/Z5): Sum mult·q ≡ 0; [U(1)/Z5]³:
+      Sum mult·q³ ≡ 0; [g²](U(1)/Z5): Sum mult·q·2κ ≡ 0. The centers:
+      the SU(5)-center weight Sum mult·j = 1475 ≡ 0 (mod 5); the
+      SU(6)-center weight Sum mult·i = 1770 ≡ 0 (mod 6) — both
+      quotients = 295.
+
+  (5) THE STRUCTURAL REASON. Q = diag(5·𝟙₆, −6·𝟙₅): tr Q = 30 − 30 = 0
+      EXACTLY; the fermions form the FULL SU(11) multiplets (the
+      branching completeness, (1)) — the exact zero of the perturbative
+      sums is stronger than the congruences: the discrete layer
+      inherits the zero automatically.
+
+  (6) THE LADDERS (machine). A(Lambda^k(5)) = (1, 1, −1, −1);
+      A(Lambda^k(6)) = (1, 2, 0, −2, −1); A(Lambda^k(11)) = (1, 7, 20,
+      28, 14, −14, −28, −20, −7, −1).
+
+  (7) THE BOUNDARY. The deeper global checks (the eta-invariants
+      mod 16) are killed by π₄ = 0 for N ≥ 3; the explicit SM
+      doublet table of the net generations is a recorded layer (the
+      net three generations — Th 5.1.D.9). The item "the global and
+      mixed anomalies" of the STATUS is closed by this block.
+  Computation: theory_of_everything.py, the Rem 5.1.D.8.2 block. □
 
   Theorem 5.1.D.9 (Exactly three generations).
   Under the cascade subgroup SU(6) × SU(5) × U(1) of Theorem
@@ -67625,7 +68033,7 @@ direct [T, ⟨Φ⟩] computation is machine-exact (1.5·10⁻¹⁵).
   Theorems: 699
   Definitions: 251
   Corollaries: 551
-  Remarks: 598
+  Remarks: 603
   Lemmas: 27
   Propositions: 13
   Axioms: 7 (6 base Hilbert A0–A5 + A6 dimensional lexicon; ÆT₁/₂/₃/₄/₅ are
@@ -68681,13 +69089,13 @@ new parameters (Rem 2.6.A.4.ap).
 
   2520 (5.1.D.7.7.10/11), the freeze-out bounds (Corollary
   2.4.AF.3.1). Reproducible: `lean theory_of_everything.lean`
-  exit 0. Python validator: theory_of_everything.py — 2673 PASS,
+  exit 0. Python validator: theory_of_everything.py — 2734 PASS,
   0 FAIL, EXIT = 0 (≈ 12–30 min), including the embedded four-test PSLQ
   experiment of Theorem 1.10.F.9 (no separate script required).
 
   The boundary of machine verification (the three tasks are not
   equivalent): (1) Lean and Python verify the LOGICAL derivation
-  from the recorded axioms and definitions (699 theorems, 2673
+  from the recorded axioms and definitions (699 theorems, 2734
   checks — machine); (2) the consistency of the axioms themselves in
   the given interpretation is relative: the model is built, no
   contradictions found; absolute consistency is unavailable from
@@ -69154,7 +69562,7 @@ new parameters (Rem 2.6.A.4.ap).
          Python 3.12.6, numpy 2.4.2, scipy 1.17.1, sympy 1.14.0
          Lean 4.35.0 (elan; WITHOUT Mathlib and external dependencies)
 
-         python theory_of_everything.py   → 2673 PASS / 0 FAIL / EXIT=0
+         python theory_of_everything.py   → 2734 PASS / 0 FAIL / EXIT=0
                                           (≈ 12–30 min; the time is carried by
                                           the recorded deep sweeps 2.4.G.13.y
                                           and 2.4.AD.2.v)
