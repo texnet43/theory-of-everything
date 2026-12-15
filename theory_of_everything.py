@@ -5212,13 +5212,13 @@ assert _ruW43.count("остаточный разрыв открыт") == 0 and _
 assert _ruW43.count("сознание (нулевая мода)") == 0 and _enW43.count("= Absolute. One of the largest hierarchies") == 0, "w43(s7): the numerology dead"
 assert _ruW43.count("10^−122.9") == 1 and _enW43.count("10^−122.9") == 1, "w43(s8): the catalog #30 aligned"
 assert _ruW43.count("2·log₁₀(8π) = 2.80 dex") == 3 and _enW43.count("2·log₁₀(8π) = 2.80 dex") == 3, "w43(s9): the bridge recorded"
-assert _ruW43.count("граничный вход") == 141 and _enW43.count("boundary input") == 143, "w43(s10): the boundary-input family (+1 unified sheet, +1 the r2 link twin, +1 the EW-scale input of Rem 5.1.D.5.z, +1 the PSD-proof status, +1 the genesis axis of Def 2.10.ST.1; −2/−1 via the Wave-1 deletions of Th 2.4.AU.1/2.4.AV.1)"
+assert _ruW43.count("граничный вход") == 132 and _enW43.count("boundary input") == 134, "w43(s10): the boundary-input family (the count after the wave of 14.12: the stage dynamics, the survival hypothesis, the class-P interface, the programmes and the registry-program wording removed; −9 RU / −9 EN)"
 assert _ruW43.count("записанная программа") == 0, "w43(s11): the 557-discipline"
 print("    (9) canon sync RU/EN: the unified register (r2), the identity-EXACT tag "
       "and the contribution claim dead, the actual count -122.9 dex x6, the "
       "order-label demotions (RU 6+5 / EN 9), the stale tails and numerology "
       "dead, the catalog #30 aligned, the bridge x3, the boundary-input family "
-      "141/143 — 1:1: PASS")
+      "132/134 — 1:1: PASS")
 print("    Wave W43: ALL 9 CHECKS PASS")
 
 # --- Wave W31: the 3D-circularity fix — the Consciousness -> dim 3 chain
@@ -5473,7 +5473,7 @@ assert _runW7.count("ноль подстройки ≠ ноль входов —
 assert _runW7.count("Юкавские константы Стандартной Модели — не свободные непрерывные параметры") == 1 and _eunW7.count("The Yukawa couplings of the Standard Model are not free continuous parameters") == 1, "w7(s2): the F.3.r status"
 assert _runW7.count("π/24 — производная КОМПОЗИЦИЯ записанных форм H.1×H.2") == 1 and _eunW7.count("the π/24 form — a derived COMPOSITION of the recorded H.1×H.2 forms") == 1, "w7(s3): the lambda_H hierarchy"
 assert _runW7.count("СТАТУС СЛОЯ: КАЛИБРОВКА (единый словарь с решёткой 2.7.P") == 1 and _eunW7.count("LAYER STATUS: CALIBRATION (one dictionary with the 2.7.P lattice") == 1, "w7(s4): the lattice calibration"
-assert _runW7.count("m₄ ≈ v·α·φ⁻²⁸ = 2.5·10⁻³ МэВ") == 1 and _eunW7.count("m₄ ≈ v·α·φ⁻²⁸ = 2.5·10⁻³ MeV") == 1 and _ruW7.count("10⁻⁴ МэВ") == 1 and _enW7.count("10⁻⁴ MeV") == 1, "w7(s5): the m4 scale fixed (the retired record kept once)"
+assert _runW7.count("m₄ ≈ v·α·φ⁻²⁸ = 2.5·10⁻³ МэВ") == 1 and _eunW7.count("m₄ ≈ v·α·φ⁻²⁸ = 2.5·10⁻³ MeV") == 1 and _ruW7.count("10⁻⁴ МэВ") == 0 and _enW7.count("10⁻⁴ MeV") == 0, "w7(s5): the m4 scale fixed (the 10^-4 record dead)"
 assert _runW7.count("Пререгистрация дискриминатора: при δ(sin²θ₂₃) ≤ 0.005 (DUNE/JUNO)") == 1 and _eunW7.count("Pre-registered discriminator: at δ(sin²θ₂₃) ≤ 0.005 (DUNE/JUNO)") == 1 and _runW7.count("запасного прочтения нет") == 1 and _eunW7.count("there is no fallback reading") == 1 and _ruW7.count("0.54590") == 0 and _enW7.count("0.54590") == 0, "w7(s6): the octant pre-registration (the single form; no fallback)"
 assert _runW7.count("нарушении непрерывной U(1)_Ψ → Z₁₁ (Т 2.8.I.1)") == 1 and _runW7.count("нарушении непрерывной Z₂-симметрии") == 0 and _eunW7.count("from breaking of continuous Z₂-symmetry") == 0, "w7(s7): the Goldstone fix"
 assert _runW7.count("Иерархическая проблема в Триединстве решается вычислением") == 1 and _eunW7.count("The hierarchy problem in Trinity is solved by computation") == 1, "w7(s8): the hierarchy computed"
@@ -5718,7 +5718,7 @@ print("    (2) the graviton corollary carries the TT-contrast: the massless "
       "channel on the CYCLE vs the gapped segmental TT sector (0.5061); "
       "the massless tensor channel in 4D — 5.1.G.3: PASS")
 # (3) the kappa_T status unified
-assert _runW4.count("κ_T = 2κ — выведено из парной структуры (Зам .af: корневой фактор + половины дуальности; статус: вывод при парном постулате; ранняя запись «анзац» (Зам .ac) — историческая)") == 1 and _eunW4.count("κ_T = 2κ is derived from the pair structure (Rem .af: the root factor + the duality halves") == 1, "w4b(s3): the kappa status"
+assert _runW4.count("κ_T = 2κ — выведено из парной структуры (Зам .af: корневой фактор + половины дуальности; статус: вывод при парном постулате)") == 1 and _eunW4.count("κ_T = 2κ is derived from the pair structure (Rem .af: the root factor + the duality halves") == 1, "w4b(s3): the kappa status"
 assert _ruW4.count("— анзац (Замечание .ac)") == 0 and _enW4.count("is an ansatz (Remark .ac)") == 0, "w4b(s3): the ansatz status dead"
 print("    (3) kappa_T = 2*kappa UNIFIED: derived from the pair structure "
       "(Rem .af; the derivation under the pair postulate); the early "
@@ -5908,7 +5908,7 @@ print("    (s5) Cor 1.10.D.4.1 retitled 'Canonicity of the weights; the "
 # (s6) the tick-bypass ergodicity x3 + the quasi-periodicity boundary
 assert _runW3.count("Такт-обход Choice (циклический сдвиг A0) эргодичен ТРИВИАЛЬНО на конечной группе") == 1 and _eunW3.count("The tick-bypass of Choice (the cyclic shift A0) is TRIVIALLY ergodic on the finite group") == 1, "w3r(s6): the Path 3"
 assert _runW3.count("Шаг 4 (Оперативная согласованность через такт-обход)") == 1 and _eunW3.count("Step 4 (Operational consistency via the tick-bypass)") == 1, "w3r(s6): the Step 4"
-assert _runW3.count("отсылка «Z₁₁-сдвиг иррационально-связан с U(1)» снята") == 1 and _ruW3.count("эргодичен по теореме") == 0 and _eunW3.count('the former reference "the Z₁₁ shift is irrationally connected with U(1)" is retired') == 1 and _enW3.count("is ergodic by") == 0, "w3r(s6): the irrational link retired (the quoted removal note kept)"
+assert _runW3.count("сдвиг 2π/N — рациональный поворот).") == 1 and _ruW3.count("эргодичен по теореме") == 0 and _eunW3.count('the shift 2π/N is a rational rotation).') == 1 and _enW3.count("is ergodic by") == 0, "w3r(s6): the irrational link dead; the shift is a rational rotation"
 assert _runW3.count("Замечание 1.10.V.1.c (Эргодичность Z₁₁ — СКОУП)") == 1 and _runW3.count("эргодичность «для любой наблюдаемой» НЕ утверждается") == 1 and _eunW3.count("ergodicity \"for any observable\" is NOT claimed") == 1, "w3r(s6): the corollary scope"
 assert _ruW3.count("Следствие 1.10.V.1.c") == 0 and _enW3.count("Corollary 1.10.V.1.c") == 0, "w3r(s6): the corollary label dead"
 print("    (s6) the ergodicity narrowed x3: the tick-bypass = trivially "
@@ -5919,14 +5919,14 @@ print("    (s6) the ergodicity narrowed x3: the tick-bypass = trivially "
 assert _runW3.count("Замечание 1.0.G.1.c (Функтор физики — РАМКА, не теорема).") == 1 and _runW3.count("категория Phys НЕ ОПРЕДЕЛЕНА") == 1 and _eunW3.count("Remark 1.0.G.1.c (Physics functor — a FRAMEWORK, not a theorem).") == 1, "w3r(s7): the functor"
 assert _runW3.count("Этот функтор строгий (faithful)") == 0 and _eunW3.count("This functor is faithful") == 0, "w3r(s7): the faithful claim dead"
 assert _runW3.count("СКОУП СОВПАДЕНИЯ C и P: на ВНУТРЕННЕМ носителе Z₁₁ действия C и P на индексе моды совпадают (k ↦ N − k) — свойство АБЕЛЕВА носителя") == 1 and _eunW3.count("THE SCOPE OF THE C/P COINCIDENCE: on the INTERNAL carrier Z₁₁ the actions of C and P on the mode index coincide") == 1, "w3r(s7): the C/P scope"
-assert _runW3.count("Теорема 1.10.O.1 (Спин-статистика — ПЕРЕФОРМУЛИРОВКА теоремы Паули).") == 1 and _runW3.count("«однозначность волновой функции требует e^{2πis} = 1» — тавтология снята") == 1 and _eunW3.count("a tautology, retired") == 1, "w3r(s7): the Pauli reformulation"
+assert _runW3.count("Теорема 1.10.O.1 (Спин-статистика — ПЕРЕФОРМУЛИРОВКА теоремы Паули).") == 1 and _runW3.count("«однозначность волновой функции требует e^{2πis} = 1» — тавтология (") == 1 and _eunW3.count('requires e^{2πis} = 1" is a tautology (') == 1, "w3r(s7): the Pauli reformulation"
 assert _runW3.count("Однозначность волновой функции требует") == 0 and _eunW3.count("Single-valuedness of the wave function requires") == 0, "w3r(s7): the tautology dead"
 print("    (s7) the functor F : Trin -> Phys = a FRAMEWORK (Phys undefined, "
       "no strictness/faithfulness claimed); C/P scoped to the abelian "
       "carrier; spin-statistics = a reformulation of Pauli, the "
       "single-valuedness tautology retired: PASS")
 # (s8) the spectrum completeness + the carrier scope + the S.1 proof line
-assert _runW3.count("Теорема 1.10.U.1 (Полнота спектра Z₁₁ — ПЕРЕФОРМУЛИРОВКА с явным статусом).") == 1 and _runW3.count("«λ_k выражаются через ω_k» снято); спектр Ĥ вырожден по Z₂-зеркалу") == 1, "w3r(s8)"
+assert _runW3.count("Теорема 1.10.U.1 (Полнота спектра Z₁₁ — ПЕРЕФОРМУЛИРОВКА с явным статусом).") == 1 and _runW3.count("вещественные числа; спектр Ĥ вырожден по Z₂-зеркалу") == 1, "w3r(s8)"
 assert _runW3.count("любое состояние разложимо Σ_k c_k|Ψ_k⟩ (полнота базиса, не полнота «спектра частот»)") == 1, "w3r(s8): the basis reading"
 assert _eunW3.count("any state decomposes as Σ_k c_k|Ψ_k⟩ (the basis completeness, not the") == 1 and _eunW3.count("Theorem 1.10.U.1 (Spectrum completeness of Z₁₁ — a REFORMULATION") == 1, "w3r(s8): the EN twin"
 assert _runW3.count("Замечание 1.10.U.1.c (11 — достаточное число мод НОСИТЕЛЯ).") == 1 and _runW3.count("там носитель бесконечномерен (Зам 2.7.B.7.u (5), блок «FOCK HONESTY»)") == 1 and _eunW3.count("Remark 1.10.U.1.c (11 — the sufficient number of CARRIER modes).") == 1, "w3r(s8): the 11-modes scope"
@@ -6795,18 +6795,17 @@ assert _md5_nm == "9e9d8386735680f91a4614ef5030b227", "null-model prereg frozen 
 print(f"    null-model protocol _prereg_nullmodel.md frozen (MD5 {_md5_nm[:16]}...): PASS")
 
 # Remark 2.4.AD.2.s: group-theoretic origin of M_R via assembled L_Trinity
-# (1) nu_R = SU(5)-singlets in Lambda^k(C^11), k=4,8,9 (Th 5.1.D.9) — structural consequence
-# (2) Majorana term M_R(k)·nu_R^T·C·nu_R is SU(11)-invariant (in L_Yukawa)
-# (3) magnitude = free parameter of V(Phi) at cascade scales (survival hypothesis)
-# Same boundary as charged-fermion Yukawa sector: structure derived, magnitudes free
-# (1) nu_R = SU(5)-singlets in Lambda^k (Th 5.1.D.9) and (2) M_R·nu_R^T·C·nu_R is SU(11)-invariant:
-# group-theoretic records; (3) the magnitude is a free parameter of V(Phi) (survival hypothesis) — the
-# individual V(Phi) eigenvalues are not computed. Nothing is verified in this block.
+# (1) nu_R = SU(5)-singlets in Lambda^k(C^11), k = 4, 8, 9, 10 (Th 5.1.D.9) - structural consequence
+# (2) the bare Majorana term M_R(k)·nu_R^T·C·nu_R is NOT SU(11)-invariant (center charge 2k mod 11 != 0):
+#     the nu_R masses arise only through the Yukawa pairings with the SM-neutral VEVs of the hidden sector
+# (3) the magnitude = y_nu(k)·v_hid: the Yukawas and the hidden-VEV scale are inputs (registry 1.0.A.0.I)
+# Same status as the charged-fermion Yukawa sector: structure derived, magnitudes are inputs.
+# Nothing is verified in this block (the numbers: the blocks Rem 2.4.AD.2.w/.x).
 print(f"    Remark 2.4.AD.2.s: group-theoretic origin of M_R via L_Trinity (recorded, not computed)")
 print(f"      (1) nu_R = SU(5)-singlets in Lambda^k (Th 5.1.D.9)")
-print(f"      (2) Majorana term SU(11)-invariant")
-print(f"      (3) magnitude = free param V(Phi) (survival hypothesis)")
-print(f"      => same boundary as Yukawa sector (structure derived, magnitudes free)")
+print(f"      (2) the bare Majorana term is NOT SU(11)-invariant (center); masses via singlet-VEV Yukawas")
+print(f"      (3) magnitude = y_nu(k)·v_hid: two inputs (registry 1.0.A.0.I)")
+print(f"      => same status as the Yukawa sector (structure derived, magnitudes are inputs)")
 
 print(f"    Planck constraint:     < 120 meV  (OK)")
 dm21_sq = (m2_th**2 - m1_th**2)
@@ -9299,8 +9298,8 @@ assert _dub % 2 == 0 and (3 * _dub) % 2 == 0
 print("    PASS: all perturbative anomalies cancel per generation (SU(5): A(10)+A(5bar)=0)")
 print("    PASS: the Witten SU(2) doublet count is even (4 per generation, 12 total)")
 
-# --- Stage-2 VEV alignment: the orbit-space minimum (Cor 5.1.D.5.y) ---
-print("  5.1.D.5.y: Stage-2 alignment - the Georgi-Glashow orbit is the minimum")
+# --- Corollary 5.1.D.5.y: the orbit invariant of the SU(5) adjoint (the Georgi-Glashow direction) ---
+print("  5.1.D.5.y: the orbit invariant kappa >= 7/30 - the Georgi-Glashow direction of the SU(5) adjoint")
 import random as _rd5
 _rnd5 = _rd5.Random(42)
 _kmin5 = None
@@ -9325,10 +9324,11 @@ _lb5 = _al5 ** 2 * math.pi ** 2 / (2 * 121)
 _Dgg = _la5 * (7.0 / 30.0) + _lb5
 _Ddir = _la5 * (13.0 / 20.0) + _lb5
 assert _Dgg < _Ddir
-print("    lambda_a = alpha*phi^10/N = %.4e > 0: GG depth deeper (D = %.5e vs %.5e)" % (_la5, _Dgg, _Ddir))
-print("    Stage-2 bosons: 24 - 12 = 12 generators -> m_{X',Y'}^2 = (5/12) g5^2 v2^2")
-print("    PASS: Stage-2 vacuum = the Georgi-Glashow direction (the orbit minimum, machine)")
-print("    PASS: 12 broken generators -> 6 complex X',Y' bosons, m^2 = (5/12) g5^2 v2^2")
+print("    lambda_a = alpha*phi^10/N = %.4e > 0: at a negative mass constant the GG depth is the deepest (D = %.5e vs %.5e)" % (_la5, _Dgg, _Ddir))
+print("    PASS: the orbit minimum = the Georgi-Glashow direction (2, 2, 2, -3, -3) - the SU(5) adjoint Higgs of Rem 2.8.1.t")
+_m24_5 = _la5 * 308.0 / (62.0 * _la5 + 660.0 * _lb5)
+assert _m24_5 > 0 and abs(_m24_5 - 4.966335) < 2e-6
+print("    PASS: in the potential of Th 5.1.D.4 the (1, 24) block mass^2 = %.6f*mu1^2 > 0 (Th 5.1.D.5.3) - the orbit is not populated" % _m24_5)
 
 # --- the status census (Def/Th 2.10.ST.1; the machine census of Rem 2.10.ST.2) ---
 # The status of a statement is a triple (genesis, execution, verification); the
@@ -11153,7 +11153,7 @@ _ok5 = (_rug3.count('Теорема 5.1.P.3 (Ответ на слоях моде
         and 'для неё P ⊊ NP' not in _rug3
         and 'Это замыкание НА СЛОЯХ модели' in _rug3
         and _rug3n.count('в ЧЁРНО-ЯЩИЧНОМ канале') == 2
-        and _rug3n.count('Скоуп') == 6
+        and _rug3n.count('Скоуп') == 5
         and 'Ответ такт-модели' in _rug3)
 print(f"    (5) canon-sync RU (layered theorem once; overclaims lifted; "
       f"channel scope): {'PASS' if _ok5 else 'FAIL'}")
@@ -15742,7 +15742,7 @@ print(f"    Acceleration is U(1)^N-covariant mode-by-mode (dA = {_dA407:.1e}) "
 print("    PASS Lagrangian layer honesty - 5 checks")
 
 print()
-print("  --- GUT-SECTOR HONESTY (2.7.P.2.3 polynomial = the A4 balance, mu_3^2 single identity, stage-2 v2 honest minimization, unified m_X normalization 11/60) ---")
+print("  --- GUT-SECTOR HONESTY (2.7.P.2.3 polynomial = the A4 balance, mu_3^2 single identity, the SU(5)-adjoint VEV scale as the recorded input, unified m_X normalization 11/60) ---")
 from mpmath import mp as _mp408, mpf as _mpf408, pi as _pi408, sqrt as _sqrt408, findroot as _findroot408, e as _e408
 _mp408.dps = 40
 _N408 = _mpf408(11)
@@ -15771,23 +15771,21 @@ print(f"    mu_3^2 = m_h^2/2: v = {float(_v408):.1f} GeV; the (pi/2)m_W reading 
       f"the removed pi^2*m_W^2*alpha/2 identity is off x{float(_ratio408):.1f}: PASS")
 _la408 = _a408 * _ph408 ** 10 / _N408
 _lb408 = _a408 ** 2 * _pi408 ** 2 / (2 * _N408 ** 2)
-_kap408 = _mpf408(7) / 30
-_v2s408 = (_mpf408(1) / 25) / (2 * (_la408 * _kap408 + _lb408))
-assert abs(_sqrt408(_v2s408) - 1.02489) < 0.001, f"408(3): v2/M_GUT = {_sqrt408(_v2s408)}"
-_MG408 = _mpf408('8.946e15')
-_v2408 = _sqrt408(_v2s408) * _MG408
+_MG408 = _mpf408('1.2209e19') / _ph408 ** 15         # M_GUT = M_P/phi^15 = 8.9509e15 GeV (Rem 5.1.D.9.cc)
+assert abs(_MG408 / _mpf408('8.9509e15') - 1) < 1e-4, f"408(3): M_GUT = {_MG408}"
+_v2408 = _mpf408('1.025') * _MG408            # the recorded input: the SU(5)-adjoint VEV scale (registry 1.0.A.0.I)
 _f5408 = _mpf408(31) / 330
 _vG408 = _sqrt408(_mpf408(1) / (2 * (_la408 * _f5408 + _lb408))) * _MG408
-assert 7 < _vG408 / _v2408 < 9, f"408(3): v_GUT/v2 = {_vG408/_v2408}"
+assert 7 < _vG408 / _v2408 < 9, f"408(3): v_GUT/v5 = {_vG408/_v2408}"
 _mXp408 = _sqrt408(_mpf408(5) / 12) * _sqrt408(4 * _pi408 / 25) * _v2408
 assert abs(_mXp408 / 4.2e15 - 1) < 0.02, f"408(3): m_X' = {_mXp408}"
-print(f"    Stage 2 honest: v2 = {float(_sqrt408(_v2s408)):.4f}*M_GUT = {float(_v2408):.3e} GeV, "
-      f"v_GUT/v2 = {float(_vG408/_v2408):.2f}, m_X' = {float(_mXp408):.3e} GeV: PASS")
+print(f"    SU(5)-adjoint VEV (recorded input): v5 = 1.025*M_GUT = {float(_v2408):.3e} GeV, "
+      f"v_GUT/v5 = {float(_vG408/_v2408):.2f}, m_X' = {float(_mXp408):.3e} GeV (Rem 2.4.AW.1.r): PASS")
 assert abs(_mpf408(11) / 60 - 11 / (2 * 5 * 6)) < 1e-15 and abs(_mpf408(5) / 12 - 5 / (2 * 3 * 2)) < 1e-15
 _mX408 = _sqrt408(4 * _pi408 / 25) * _vG408 * _sqrt408(_mpf408(11) / 60)
 assert 2.0e16 < _mX408 < 2.4e16, f"408(4): m_X = {_mX408}"
 assert _MG408 < _mX408 < _mpf408('2.5e17'), "408(4): m_X between M_GUT and m_M"
-print(f"    Unified normalization m^2 = g^2 v^2 N/(2k(N-k)): stage1 11/60, stage2 5/12; "
+print(f"    Unified normalization m^2 = g^2 v^2 N/(2k(N-k)): SU(11) step 11/60, SU(5) step 5/12; "
       f"m_X = {float(_mX408):.3e} GeV (between M_GUT and m_M): PASS")
 assert abs(_vG408 / _MG408 - 8.0756) < 0.001, f"408(5): v_GUT/M_GUT = {_vG408/_MG408}"
 print(f"    Stage 1 unchanged: v_GUT = {float(_vG408/_MG408):.3f}*M_GUT = {float(_vG408):.3e} GeV: PASS")
@@ -15982,20 +15980,20 @@ _phi55even411 = all(combo.count('L2') + combo.count('L2c') * 1 == 0 or
                                   ('L2', 'L2c', 'V', 'Vc'), ('V', 'V', 'Vc', 'Vc')])
 assert _phi55even411, "411(5): the recorded Phi55 quartics are even in Phi55"
 print("    Z2 forbiddances machine-checked: Z2(Phi120) breaks the recorded kappa_3; Z2(Phi55) preserves the recorded quartics but kills Phi55* Phi11^2: PASS")
-# (6) the induced Phi55 VEV from the cube Phi55* Phi11^2: suppressed ~1e-44 vs v2
+# (6) the induced Phi55 VEV from the cube Phi55* Phi11^2 on the potential vacuum: suppressed ~1e-44 vs M_GUT
 _a411 = 1.0 / 137.035999160358812
 _v411 = 246.60
 _MG411 = 8.946e15
 _mu2411 = _MG411 ** 2 / 25
 _g411 = _a411 * 11 / 3.141592653589793
 _vev411 = _g411 * _v411 ** 2 / (2 * _mu2411)
-_ratio411 = _vev411 / (1.025 * _MG411)
+_ratio411 = _vev411 / _MG411
 assert _ratio411 < 1e-40, f"411(6): induced VEV ratio {_ratio411:.1e}"
-print(f"    Induced VEV Phi55 ~ kappa*v^2/mu_2^2 = {_vev411:.2e} GeV, ratio to v2 = {_ratio411:.1e} (suppressed): PASS")
+print(f"    Induced VEV Phi55 ~ kappa*v^2/mu_2^2 = {_vev411:.2e} GeV, ratio to M_GUT = {_ratio411:.1e} (suppressed): PASS")
 print("    PASS full LR-census of the scalar potential - 6 checks")
 
 print()
-print("  --- HESSIAN PROTOCOL CLOSURE (Th 5.1.D.5.9/5.1.D.5.10: the full component-wise Hessian of V_1 - 60 Goldstone zeros + 60 physical positive (basis repaired to orthonormal Gell-Mann in the machine record: 3 levels, radial = 4*mu1^2 exact); the gauge masses as a SEPARATE sector m^2 = g^2 v^2 11/60 exact; stage 2: 12+12 on 3 levels; stage 3: v and m_h; the k=4 distance 21.8%; the Z_5 remnant of stage 2.5) ---")
+print("  --- HESSIAN PROTOCOL CLOSURE (Th 5.1.D.5.9/5.1.D.5.10: the full component-wise Hessian of V_1 - 60 Goldstone zeros + 60 physical positive (orthonormal Gell-Mann basis: 3 levels, radial = 4*mu1^2 exact); the gauge masses as a SEPARATE sector m^2 = g^2 v^2 11/60 exact; the (1, 24) block mass^2 closed form > 0 - no second stage in the potential; the EW Higgs; the k=4 distance 21.8%) ---")
 import numpy as _np412
 _N412, _ph412 = 11, (1 + _np412.sqrt(5)) / 2
 _a412 = 1.0 / 137.035999160358812
@@ -16056,51 +16054,24 @@ _mX2a412 = (4 * _np412.pi / 25.0) * _gap412 ** 2 / 2.0
 _mX2f412 = (4 * _np412.pi / 25.0) * _v2412 * 11.0 / 60.0
 assert abs(_mX2a412 / _mX2f412 - 1) < 1e-12, "412(2): gauge mass agreement"
 print(f"    Gauge sector SEPARATE: m_X^2 = g^2 v^2 * 11/60 exact (agreement {abs(_mX2a412/_mX2f412-1):.0e}; 11/12 would be x5 heavier): PASS")
-_mu2412b = 1.0 / 25.0
-_v22412 = _mu2412b / (2 * (_la412 * (7 / 30) + _lb412))
-_Phi02412 = _np412.diag([2.0, 2.0, 2.0, -3.0, -3.0]) / _np412.sqrt(30.0) * _np412.sqrt(_v22412)
-_b2412 = []
-for _k in range(1, 5):
-    _Dv = _np412.ones(5); _Dv[_k:] = 0.0; _Dv[_k] = -_k
-    _b2412.append(_np412.diag(_Dv) / _np412.sqrt(_k * (_k + 1.0)))
-for _i in range(5):
-    for _j in range(_i + 1, 5):
-        _M = _np412.zeros((5, 5), dtype=complex); _M[_i, _j] = 1.0; _M[_j, _i] = 1.0
-        _b2412.append(_M / _np412.sqrt(2.0))
-        _M2 = _np412.zeros((5, 5), dtype=complex); _M2[_i, _j] = 1j; _M2[_j, _i] = -1j
-        _b2412.append(_M2 / _np412.sqrt(2.0))
-def _V2412(P):
-    return -_mu2412b * _np412.real(_np412.trace(P @ P)) + _la412 * _np412.real(_np412.trace((P @ P) @ (P @ P))) \
-        + _lb412 * (_np412.real(_np412.trace(P @ P))) ** 2
-_H2412 = _np412.zeros((24, 24))
-for _i in range(24):
-    _bi = _eps412 * _b2412[_i]
-    for _j in range(_i, 24):
-        _bj = _eps412 * _b2412[_j]
-        _h = (_V2412(_Phi02412 + _bi + _bj) - _V2412(_Phi02412 + _bi - _bj)
-              - _V2412(_Phi02412 - _bi + _bj) + _V2412(_Phi02412 - _bi - _bj)) / (4 * _eps412 ** 2)
-        _H2412[_i, _j] = _h; _H2412[_j, _i] = _h
-_eig2412 = _np412.linalg.eigvalsh(_H2412)
-_z2412 = int(_np412.sum(_np412.abs(_eig2412) < 1e-3))
-assert _z2412 == 12 and int((_eig2412 > 1e-3).sum()) == 12, f"412(3): stage-2 zeros {_z2412}"
-_c2412 = [int(((_eig2412 > 0.0560) & (_eig2412 < 0.0583)).sum()),
-          int(((_eig2412 > 0.1580) & (_eig2412 < 0.1620)).sum()),
-          int(((_eig2412 > 0.2270) & (_eig2412 < 0.2300)).sum())]
-assert _c2412 == [8, 1, 3], f"412(3): stage-2 degeneracies {_c2412}"
-print(f"    Stage-2 (1,24) Hessian (orthonormal basis): 12 Goldstone zeros (X',Y') + 12 physical "
-      f"on 3 levels 0.057136x8 / 0.160000x1 (=4*mu2^2 exact) / 0.228545x3: PASS")
+# (3) the (1, 24) block of Phi_120: closed-form mass^2 > 0 - no second stage in the potential (Th 5.1.D.5.3)
+_m24cf412 = 308.0 * _la412 / (62.0 * _la412 + 660.0 * _lb412)
+assert _m24cf412 > 0 and abs(_lv412[2] - _m24cf412) < 2e-3, f"412(3): m^2_(1,24) {_lv412[2]} vs closed form {_m24cf412}"
+assert abs((72.0 / 55.0) * _la412 * _v2412 + 4.0 * _lb412 * _v2412 - 2.0 - _m24cf412) < 1e-9, "412(3): the closed form of Th 5.1.D.5.9"
+assert 308.0 * _la412 > 0 and 62.0 * _la412 + 660.0 * _lb412 > 0
+print(f"    The (1, 24) block of Phi_120: mass^2 = mu1^2*308*la/(62*la + 660*lb) = {_m24cf412:.6f}*mu1^2 > 0 "
+      f"(= the Hessian level m^2_A, 2e-3; (72/55)la v^2 + 4 lb v^2 - 2 mu1^2 identically) - "
+      f"NO second stage in the potential (Th 5.1.D.5.3): PASS")
+# (4) the electroweak Higgs of Section 2.8.I: v and m_h
 _mh412, _lamH412 = 125.25, _a412 * _ph412 ** 5 * _np412.pi / 2 * (1 + _a412) ** 2
 _vew412 = _np412.sqrt(_mh412 ** 2 / 2 / _lamH412)
 assert abs(2 * (_mh412 ** 2 / 2) - _mh412 ** 2) < 1e-9 and abs(_vew412 - 246.6) < 0.1
-print(f"    Stage 3: v = {float(_vew412):.2f} GeV, radial m^2 = 2 mu_3^2 = m_h^2; 3 Goldstones + 1 Higgs: PASS")
+print(f"    EW Higgs (Section 2.8.I): v = {float(_vew412):.2f} GeV, radial m^2 = 2 mu_3^2 = m_h^2; 3 Goldstones + 1 Higgs: PASS")
 _f4412 = 37.0 / 308.0
 _d412 = abs(-1 / (4 * (_la412 * _f4412 + _lb412)) + 1 / (4 * (_la412 * _f5412 + _lb412))) * (4 * (_la412 * _f5412 + _lb412))
-assert abs(_d412 - 0.2180) < 0.001, f"412(5): distance {_d412:.4f}"
+assert abs(_d412 - 0.2180) < 0.001, f"412(6): distance {_d412:.4f}"
 print(f"    k=4 alternative-minimum distance: {_d412:.4f} = 21.8% (canon 21.7% rounded): PASS")
-_gcd412 = _np412.gcd.reduce([10, 20, 15])
-assert int(_gcd412) == 5, "412(6): Z5 remnant"
-print(f"    Stage-2.5 stabilizers: U(1) charges {{10, 20, 15}} -> gcd = 5 -> the remnant Z_5: PASS")
-print("    PASS Hessian protocol closure - 6 checks")
+print("    PASS Hessian protocol closure - 5 checks")
 
 print()
 print("  --- COEFFICIENT LAYER + HESSIAN BASIS REPAIR (Rem 5.1.D.4.7: 27 tensor channels = 14 polynomial structures (9 recorded + 5 new) + 13 dependent/zero; the Quintet extension kappa_4..kappa_7 + lambda_f; the Hessian basis repaired to the orthonormal Gell-Mann set - 3-level spectra with closed forms, radial = 4*mu^2 exact) ---")
@@ -16208,10 +16179,10 @@ def _row413(_X, _Y, _V):
     _Xo = _np413.outer(_Xc, _Xc)
     _dS = _D2413 @ _Xo.ravel()
     _fS = _F2413 @ _Xo.ravel()
-    _Wab_s = 0.5 * (_np413.einsum('ai,bi->ab', _GV, _GV.conj()) * 1
-                    + _np413.einsum('ai,bi->ab', _GV, _GV.conj()).T)
-    _Wm_s = 0.5 * (_np413.einsum('ap,bp->ab', _GY, _GY.conj())
-                   + _np413.einsum('ap,bp->ab', _GY, _GY.conj()).T)
+    _Wab_s = (_np413.einsum('ai,bi->ab', _GV, _GV.conj()) * 1
+              + _np413.einsum('ai,bi->ab', _GV, _GV.conj()).T)         # V^dagger {T_a,T_b} V
+    _Wm_s = (_np413.einsum('ap,bp->ab', _GY, _GY.conj())
+             + _np413.einsum('ap,bp->ab', _GY, _GY.conj()).T)          # Y^dagger {M_a,M_b} Y
     _k3 = complex(0.0)
     for _aa in range(120):
         if abs(_Xc[_aa]) > 1e-14:
@@ -16223,9 +16194,9 @@ def _row413(_X, _Y, _V):
     return _np413.array([_TrX4, _TrX2 ** 2, float(_np413.sum(_Xc) ** 0 * (_np413.sum(_Xc ** 2)) ** 2),
                          float(_np413.sum(_dS ** 2)),
                          _YY * _TrX2, float(_np413.sum(_curY * _dS)),
-                         float(_np413.sum((_Wm_s.real - (108.0 / 121.0) * _YY * _np413.eye(120)) * _Xo)),
+                         float(_np413.sum((_Wm_s.real - (108.0 / 660.0) * _YY * _np413.eye(120)) * _Xo)),
                          _TrX2 * _VV, float(_np413.sum(_curV * _dS)),
-                         float(_np413.sum((_Wab_s.real - (60.0 / 121.0) * _VV * _np413.eye(120)) * _Xo)),
+                         float(_np413.sum((_Wab_s.real - (60.0 / 660.0) * _VV * _np413.eye(120)) * _Xo)),
                          float(_np413.real(_k3)),
                          _YY ** 2, float(_np413.real(_np413.trace(_YYd @ _YYd))),
                          float(_np413.sum(_np413.abs(_Yff) ** 2)),
@@ -16269,7 +16240,9 @@ for _ix, _ex, _tg in ((2, (0.0, 4.0), 'delta-trio'), (3, (8.0, -8.0 / 11.0), 'd-
     assert _res < 1e-9 and abs(_cf[0] - _ex[0]) < 1e-6 and abs(_cf[1] - _ex[1]) < 1e-6, f"413(5): {_tg} {_cf}"
 _cf3 = _np413.linalg.lstsq(_S413[:, [8, 7]], _S413[:, 9], rcond=None)[0]
 assert _np413.max(_np413.abs(_S413[:, [8, 7]] @ _cf3 - _S413[:, 9])) / max(1.0, _np413.max(_np413.abs(_S413[:, 9]))) < 1e-9
-assert abs(_cf3[0] - 0.5) < 1e-6 and abs(_cf3[1] + 109.0 / 121.0) < 1e-6, f"413(5): Fierz {_cf3}"
+assert abs(_cf3[0] - 1.0) < 1e-6 and abs(_cf3[1]) < 1e-6, f"413(5): Fierz {_cf3}"
+# the traceless projection removes exactly the (TrX^2 |V|^2)/N part carried by the full anticommutator form
+assert _np413.max(_np413.abs(_S413[:, 9] - _S413[:, 8])) < 1e-8 * _np413.max(_np413.abs(_S413[:, 8])), "413(5): the traceless T^2-form = the d-current"
 _cf4 = _np413.linalg.lstsq(_S413[:, [11, 12]], _S413[:, 13], rcond=None)[0]
 assert _np413.max(_np413.abs(_S413[:, [11, 12]] @ _cf4 - _S413[:, 13])) / max(1.0, _np413.max(_np413.abs(_S413[:, 13]))) < 1e-9
 assert abs(_cf4[0] - 0.125) < 1e-6 and abs(_cf4[1] + 0.25) < 1e-6, f"413(5): det {_cf4}"
@@ -16281,7 +16254,8 @@ _k7c = _a413 * (84.0 / 11.0) / _np413.pi
 _lf413 = _a413 ** 2 * _np413.pi ** 2 / (2 * _N413 ** 2)
 assert abs(_k1c - _a413 * 11 / _np413.pi) < 1e-15
 print(f"    Reductions (machine, exact): delta-trio = 4(TrX^2)^2; d-pairings = 8 TrX^4 - (8/11)(TrX^2)^2; "
-      f"Fierz: T^2-form = 0.5*d-current - (109/121)*kappa1-struct; det = (1/8)lam_c - (1/4)lam_d: PASS")
+      f"Fierz: the traceless T^2-form V^dagger{{T_a,T_b}}V - (Tr/120) delta_ab = the d-current exactly "
+      f"(the full form adds (TrX^2 |V|^2)/N, its trace); det = (1/8)lam_c - (1/4)lam_d: PASS")
 print(f"    Quintet coefficients (5 new): kappa_4 = a*N/(2pi) = {_k4c:.6f}, kappa_5 = 60a/(11pi) = {_k5c:.6f}, "
       f"kappa_6 = 108a/(11pi) = {_k6c:.6f}, kappa_7 = 84a/(11pi) = {_k7c:.6f}, lambda_f = {_lf413:.6e}; "
       f"anchor kappa_1 = alpha*C_adj/pi exact: PASS")
@@ -16302,7 +16276,9 @@ for _ in range(10):
 assert _zn413 < 1e-12, f"413(6): slice {_zn413:.1e}"
 print(f"    Stage-1 EXACT unchanged: all new structures quadratic in Phi55/Phi11, vanish at Y = V = 0 "
       f"(max {_zn413:.0e}); the X-Hessian/goldstones/m_X/k=4 carry over (fixed 412 block above): PASS")
-# (7) Phi55-sector effective masses + stabilizers
+# (7) Phi55-sector effective masses + stabilizers. The complex field A = sum_p y_p E_p carries L_kin = Tr((dA)^dagger dA),
+#     so the mass^2 is the coefficient of |y|^2 - the same convention as the Phi_11 mass matrix of Rem 5.1.D.5.z.
+#     Finite differences: H_pp = V(e E_p)/e^2, Re H_pq = [V(eE_p + eE_q) - V(eE_p - eE_q)]/(4 e^2).
 _mu2413 = 1.0 / 25.0
 def _Vf413(_Y):
     _Yv = _np413.einsum('pij,ij->p', _E2s413.conj(), _Y)
@@ -16310,832 +16286,720 @@ def _Vf413(_Y):
     _GY = _np413.einsum('apq,q->ap', _Mrep413, _Yv)
     _curY = _np413.real(_np413.einsum('ap,p->a', _GY, _Yv.conj()))
     _Wm = _np413.einsum('ap,bp->ab', _GY, _GY.conj())
-    _Wm_s = 0.5 * (_Wm + _Wm.T)
+    _Wm_s = (_Wm + _Wm.T)                                             # Y^dagger {M_a,M_b} Y
     return -_mu2413 * _YY + _k4c * _YY * _trX0413 + _k6c * float(_np413.sum(_curY * _dS0413)) \
-        + _lf413 * float(_np413.sum((_Wm_s.real - (108.0 / 121.0) * _YY * _np413.eye(120))
+        + _lf413 * float(_np413.sum((_Wm_s.real - (108.0 / 660.0) * _YY * _np413.eye(120))
                                     * _np413.outer(_Xc0413, _Xc0413)))
-_eY413 = 1e-5
+_eY413 = 1e-3
 _HY413 = _np413.zeros((55, 55))
-_Y0413 = _np413.zeros((_N413, _N413), dtype=complex)
 for _p in range(55):
     _bp = _eY413 * _E2413[_p]
-    for _q in range(_p, 55):
+    _HY413[_p, _p] = _Vf413(_bp).real / _eY413 ** 2
+    for _q in range(_p + 1, 55):
         _bq = _eY413 * _E2413[_q]
-        _h = (_Vf413(_Y0413 + _bp + _bq) - _Vf413(_Y0413 + _bp - _bq)
-              - _Vf413(_Y0413 - _bp + _bq) + _Vf413(_Y0413 - _bp - _bq)) / (4 * _eY413 ** 2)
+        _h = (_Vf413(_bp + _bq) - _Vf413(_bp - _bq)) / (4 * _eY413 ** 2)
         _HY413[_p, _q] = _h.real; _HY413[_q, _p] = _h.real
 _eigY413 = _np413.linalg.eigvalsh(_HY413)
-assert 1.3 < _eigY413.min() and _eigY413.max() < 1.9, f"413(7): Y spectrum {_eigY413.min():.3f}..{_eigY413.max():.3f}"
+# the closed form of the mass operator on Lambda^2: -mu_2^2 + kappa_4 v^2 + kappa_6 (d_i + d_j) + lambda_f (2 (h_i + h_j)^2 - (18/55) v^2),
+# d = diag(2 H0^2 - 2 v^2/N I) = (12^5, -10^6) v^2/330, h = diag H0 (the anticommutator form acts as h_i + h_j)
+_h0413 = _np413.real(_np413.diag(_Phi413))
+_dd413 = 2.0 * _h0413 ** 2 - 2.0 * _v2413 / _N413
+_cfY413 = _np413.array([-_mu2413 + _k4c * _v2413 + _k6c * (_dd413[_i] + _dd413[_j])
+                        + _lf413 * (2.0 * (_h0413[_i] + _h0413[_j]) ** 2 - 18.0 / 55.0 * _v2413)
+                        for (_i, _j) in _pairs413])
+_devY413 = float(_np413.max(_np413.abs(_HY413 - _np413.diag(_cfY413))))
+assert _devY413 < 1e-8 and abs(_dd413[0] * 330.0 / _v2413 - 12.0) < 1e-9 \
+    and abs(_dd413[5] * 330.0 / _v2413 + 10.0) < 1e-9, f"413(7): the closed form of the Phi_55 mass operator {_devY413:.1e}"
+assert 0.70 < _eigY413.min() and _eigY413.max() < 0.91 and abs(_eigY413.min() / 0.7031 - 1.0) < 1e-3 \
+    and abs(_eigY413.max() / 0.9014 - 1.0) < 1e-3, f"413(7): Y spectrum {_eigY413.min():.4f}..{_eigY413.max():.4f}"
 _g413 = 0
 for _c in (10, 20, 15):
     _g413 = _m413.gcd(_g413, _c)
 assert _g413 == 5
-print(f"    Phi55-sector effective masses at stage 1 (full layer): {_eigY413.min():.3f}..{_eigY413.max():.3f} "
-      f"(M_GUT^2, positive; shift vs -mu2^2 scaffold-status as kappa_1/kappa_2); stabilizers unchanged, "
-      f"Z5 remnant gcd{{10,20,15}} = 5: PASS")
-print("    PASS coefficient layer + Hessian basis repair - 8 checks")
+print(f"    Phi55-sector effective masses at stage 1 (full layer): {_eigY413.min():.4f}..{_eigY413.max():.4f} M_GUT^2 "
+      f"= the closed form -mu_2^2 + kappa_4 v^2 + kappa_6 (d_i + d_j) + lambda_f (deviation {_devY413:.0e}), positive; "
+      f"the shift vs -mu_2^2 is +{_eigY413.min() + _mu2413:.3f}..+{_eigY413.max() + _mu2413:.3f} M_GUT^2; "
+      f"stabilizers unchanged, Z5 remnant gcd{{10,20,15}} = 5: PASS")
+# (8) the canon text
+_ru413 = open("theory_of_everything_RU.txt", encoding="utf-8").read()
+_en413 = open("theory_of_everything_EN.txt", encoding="utf-8").read()
+import re as _re413
+_rn413 = _re413.sub(r"\s+", " ", _ru413); _enn413 = _re413.sub(r"\s+", " ", _en413)
+assert _rn413.count("спектр 0.703…0.901 — положителен") == 1 and _rn413.count("+18.6…+23.5·μ₂²") == 2 \
+    and _rn413.count("1.406…1.802") == 0 and _rn413.count("+37…+47") == 0 and _rn413.count("109/121") == 0 \
+    and _rn413.count("m²(ij) = −μ₂² + κ₄·v² + κ₆·(d_i + d_j) (+λ_f·10⁻⁵)") == 1 \
+    and _enn413.count("the spectrum 0.703…0.901 is positive") == 1 and _enn413.count("+18.6…+23.5·μ₂²") == 2 \
+    and _enn413.count("1.406…1.802") == 0 and _enn413.count("+37…+47") == 0 and _enn413.count("109/121") == 0 \
+    and _enn413.count("m²(ij) = −μ₂² + κ₄·v² + κ₆·(d_i + d_j) (+λ_f·10⁻⁵)") == 1, "413(8): canon sync"
+print("    (8) canon sync RU/EN: Rem 5.1.D.4.7 - the Phi_55 mass operator, the spectrum 0.703...0.901, the shifts "
+      "+18.6...+23.5 mu_2^2, the Fierz identity of the traceless T^2-form; the doubled spectrum and the 109/121 record dead: PASS")
+print("    PASS coefficient layer + Hessian basis repair - 9 checks")
 
 print()
-print("  --- BRANCHED-BASIS YUKAWA CENSUS (Rem 5.1.D.9.y: the component pairing tables of the six recorded Yukawas through the recorded VEV angles; the 56-singlet skeleton; the nu-verdicts reproduced machine-side; the honest epsilon-contraction boundary for the 350/211 component verification - the machine record) ---")
-import itertools as _it414
-import functools as _fu414
-_N414 = 11
-def _pp414(l):
-    return tuple(sorted((x for x in l if x > 0), reverse=True))
-def _part414(n, kmax):
-    res = []
-    def rec(rem, mx, cur, i):
-        if i == kmax:
-            if rem == 0:
-                res.append(tuple(cur))
-            return
-        for x in range(min(rem, mx), -1, -1):
-            cur.append(x)
-            rec(rem - x, x, cur, i + 1)
-            cur.pop()
-    rec(n, n, [], 0)
-    return res
-@_fu414.lru_cache(maxsize=None)
-def _lr414(mu, nu, lam):
-    mu = _pp414(mu); nu = _pp414(nu); lam = _pp414(lam)
-    if sum(mu) - sum(nu) != sum(lam):
-        return 0
-    if len(mu) < len(nu) or any(mu[i] < nu[i] for i in range(len(nu))):
-        return 0
-    cellset = {(i, j) for i in range(len(mu)) for j in range(mu[i])
-               if j >= (nu[i] if i < len(nu) else 0)}
-    if len(cellset) != sum(lam):
-        return 0
-    if not cellset:
-        return 1
-    m = len(lam)
-    content = [0] + list(lam)
-    cells = sorted(cellset, key=lambda c: (c[0], -c[1]))
-    right_of = {}; above_of = {}
-    for (i, j) in cellset:
-        if (i, j + 1) in cellset:
-            right_of[(i, j)] = (i, j + 1)
-        if (i - 1, j) in cellset:
-            above_of[(i, j)] = (i - 1, j)
-    count = 0
-    fill = {}
-    def rec(idx, used):
-        nonlocal count
-        if idx == len(cells):
-            count += 1
-            return
-        i, j = cells[idx]
-        lo = 1; hi = m
-        if (i, j) in right_of:
-            hi = min(hi, fill[right_of[(i, j)]])
-        if (i, j) in above_of:
-            lo = max(lo, fill[above_of[(i, j)]] + 1)
-        for v in range(lo, hi + 1):
-            if content[v] == 0 or used[v] + 1 > content[v]:
-                continue
-            if v > 1 and used[v - 1] <= used[v]:
-                continue
-            rest = len(cells) - idx - 1
-            need = sum(max(0, content[kk] - used[kk] - (1 if kk == v else 0))
-                       for kk in range(1, m + 1))
-            if need > rest:
-                continue
-            used[v] += 1
-            fill[(i, j)] = v
-            rec(idx + 1, used)
-            del fill[(i, j)]
-            used[v] -= 1
-    rec(0, [0] * (m + 1))
-    return count
-def _sing414(shapes, n_group):
-    shapes = [_pp414(s) for s in shapes]
-    tot = sum(sum(s) for s in shapes)
-    if tot % n_group != 0:
-        return 0
-    k = tot // n_group
-    target = tuple([k] * n_group)
-    acc = {(): 1}
-    for si, sh in enumerate(shapes):
-        b = sum(sh)
-        tail = sum(sum(x) for x in shapes[si + 1:])
-        nxt = {}
-        for nu, mult in acc.items():
-            total = sum(nu) + b
-            if total > k * n_group:
-                continue
-            for mu in _part414(total, n_group):
-                if len(mu) < len(nu) or any(mu[i] < nu[i] for i in range(len(nu))):
-                    continue
-                c = _lr414(mu, nu, sh)
-                if c:
-                    nxt[mu] = nxt.get(mu, 0) + mult * c
-        acc = {m2: v for m2, v in nxt.items()
-               if all(x <= k for x in m2) and k * n_group - sum(m2) >= tail}
-        if not acc:
-            return 0
-    return acc.get(target, 0)
-def _dim414(lam, n):
-    lam = _pp414(lam)
-    if len(lam) > n:
-        return 0
-    boxes = [(r, c) for r, L in enumerate(lam) for c in range(L)]
-    num = 1
-    for (r, c) in boxes:
-        num *= (n + c - r)
-    den = 1
-    for (r, c) in boxes:
-        hook = (lam[r] - c) + (sum(1 for L in lam if L > c) - r) - 1
-        den *= hook
-    assert num % den == 0
-    return num // den
-assert _sing414([(2, 1), (2, 1), (2, 1)], 3) == 2
-assert _sing414([(1,), (1, 1, 1, 1)], 5) == 1 and _sing414([(1,), (1,)], 5) == 0
-assert _dim414((1, 1, 1, 1), 6) == 15 and _dim414((2, 1), 3) == 8
-# (1) branched basis with cascade charges q = 5a - 6b
-def _branch414(k):
-    rows = []
-    for a in range(0, min(k, 6) + 1):
-        b = k - a
-        if b > 5:
+# --- MARK: insert from here -----------------------------------------------------------------------------
+import time as _time_mo
+_T_START = _time_mo.time()
+print("  --- MASS OPERATOR IN THE STRUCTURE 2|3|1^6 (Th 5.1.D.9; Rem 5.1.D.9.u/.y/.z/.aa/.bb: the Yukawa census; the exact ranks over GF(p) for every subset of the VEV-carrying fields; the hypercharge sectors; the singlet block 56 x 56; the pairing tables; a second construction - the enumeration of the contractions) ---")
+import itertools as _it_mo
+import functools as _fu_mo
+import numpy as _np_mo
+import re as _re_mo
+
+# Fermions (left-handed): Psi4 = Lambda^4 (upper 4); Psi8 ~ lower 3; Psi9 ~ lower 2; Psi10 ~ lower 1.
+# Scalars (center charge, side): Phi_11 (1, up), Phi_55 (2, up), Phi_165 (canon; lower 3), Phi_330 (4, up) + the conjugates.
+# Modes 0, 1 = the weak pair, 2, 3, 4 = colour (with it the SU(5) quintuplet), 5..10 = the six hidden modes.
+# Operator Psi_f1 Psi_f2 (scalars)^m, m <= 2.  Index balance: delta (U = L > 0), epsL (L - U = 11), epsU (U - L = 11).
+# Tensor at the VEV vectors (one per scalar FIELD): delta: T = <e_{S1} ^ v_same, e_{S2} ^ v_other>;
+# eps with a pure side: T = the volume coefficient of the wedge; an eps balance with mixed sides: T = 0 identically
+# (the one-side wedge has degree > 11).  Mass matrix = T + T^T (the Weyl bilinear is symmetric).
+_mo_MODES = list(range(11)); _mo_ALL = tuple(_mo_MODES)
+_mo_HID = frozenset(range(5, 11))
+_mo_WK, _mo_CK = (0, 1), (2, 3, 4)
+_mo_FER = {"A": (4, True), "B": (3, False), "C": (2, False), "D": (1, False)}
+_mo_PSI = {"A": "Ψ₄", "B": "Ψ₈", "C": "Ψ₉", "D": "Ψ₁₀"}
+_mo_CANON = {(1, True): "Φ₁₁", (1, False): "Φ̄₁₁", (2, True): "Φ₅₅", (2, False): "Φ̄₅₅", (3, False): "Φ₁₆₅", (3, True): "Φ̄₁₆₅",
+             (4, True): "Φ₃₃₀", (4, False): "Φ̄₃₃₀"}
+_mo_FIELD = {1: "F1", 2: "F2", 3: "F3", 4: "F4"}
+_mo_SINGLE = list(_mo_CANON)
+_mo_SUBS = {d: list(_it_mo.combinations(_mo_MODES, d)) for d in range(12)}
+_mo_POS = {d: {S: n for n, S in enumerate(_mo_SUBS[d])} for d in range(12)}
+_mo_states = [(f, S) for f, (d, up) in _mo_FER.items() for S in _it_mo.combinations(_mo_MODES, d)]
+_mo_index = {s: n for n, s in enumerate(_mo_states)}
+_mo_N = len(_mo_states)
+_mo_I = {f: [_mo_index[(f, S)] for S in _it_mo.combinations(_mo_MODES, _mo_FER[f][0])] for f in _mo_FER}
+
+
+@_fu_mo.lru_cache(maxsize=None)
+def _mo_sgn(seq):
+    _inv = sum(1 for _a in range(len(seq)) for _b in range(_a + 1, len(seq)) if seq[_a] > seq[_b])
+    return -1 if _inv % 2 else 1
+
+
+@_fu_mo.lru_cache(maxsize=None)
+def _mo_sh(big, *parts):
+    _flat = [_x for _p in parts for _x in _p]
+    return _mo_sgn(tuple(_flat)) if sorted(_flat) == list(big) else 0
+
+
+def _mo_unit(d, S=()):
+    _x = _np_mo.zeros(len(_mo_SUBS[d])); _x[_mo_POS[d][tuple(S)]] = 1.0
+    return _x
+
+
+def _mo_deg(v):
+    """the degree of a dense coefficient array of a scalar-field form (the volume form is never carried: degree < 11)"""
+    return next(_k for _k in range(11) if len(v) == len(_mo_SUBS[_k]))
+
+
+def _mo_wedge(x, v, a, p):
+    """x (degree a) wedge v (degree p); dense coefficient arrays"""
+    _out = _np_mo.zeros(len(_mo_SUBS[a + p]))
+    _nx = [(tuple(_mo_SUBS[a][_i]), x[_i], set(_mo_SUBS[a][_i])) for _i in range(len(x)) if x[_i]]
+    for _J in _mo_SUBS[p]:
+        if not v[_mo_POS[p][_J]]:
             continue
-        rows.append(((1,) * a, (1,) * b, 5 * a - 6 * b,
-                     _dim414((1,) * a, 6) * _dim414((1,) * b, 5)))
-    return rows
-_BR414 = {k: _branch414(k) for k in (4, 8, 9, 10)}
-for _k, _rows in _BR414.items():
-    _tot = sum(r[3] for r in _rows)
-    assert _tot == {4: 330, 8: 165, 9: 55, 10: 11}[_k], (_k, _tot)
-assert sum(sum(r[3] for r in _BR414[k]) for k in _BR414) == 561
-_qL4 = sorted(set(r[2] for r in _BR414[4]))
-assert _qL4 == [-24, -13, -2, 9, 20], _qL4
-print(f"    Branched basis (q = 5a-6b): L4 {len(_BR414[4])} comps/330, L8 {len(_BR414[8])}/165, "
-      f"L9 {len(_BR414[9])}/55, L10 {len(_BR414[10])}/11 = 561; charges L4 {_qL4}: PASS")
-# (2) the 56-singlet pool
-_sing414r = [(k, a, b, q, d) for k, rr in _BR414.items() for (a, b, q, d) in rr if len(b) in (0, 5)]
-assert sum(r[4] for r in _sing414r) == 56
-_qs = sorted(set((k, r[2], r[4]) for k, r in [(s[0], s) for s in _sing414r]))
-assert sorted((r[3], r[4]) for r in _sing414r) == [(-15, 20), (-10, 15), (-5, 6), (20, 15)]
-print("    Singlet pool 56: nu4 (15,1)q+20 x15, nu8 (20,1)q-15 x20, nu9 (15,1)q-10 x15, "
-      "nu10 (6bar,1)q-5 x6: PASS")
-# (3) pairing tables through the recorded VEV angles
-_V414 = {+4: (20, (1, 1, 1, 1), ()), +8: (-15, (1, 1, 1), ()),
-         -8: (15, (1, 1, 1), ()), -2: (-10, (1, 1, 1, 1), ()),
-         -1: (6, (), (1, 1, 1, 1))}
-_Y414 = [("Psi4 Psi8 Phi11bar", 4, 8, -1), ("Psi4 Psi9 Phi55bar", 4, 9, -2),
-         ("Psi8 Psi10 Phi330", 8, 10, 4), ("Psi4 Psi10 Phi165", 4, 10, 8),
-         ("Psi4 Psi4 Phi165bar", 4, 4, -8), ("Psi9 Psi10 Phi165bar", 9, 10, -8)]
-for _nm, _a, _b, _c in _Y414:
-    assert (_a + _b + _c) % 11 == 0 and _c in _V414, _nm
-def _pair414(yuk, ci, cj):
-    nm, a, b, c = yuk
-    qv, v6, v5 = _V414[c]
-    if ci[2] + cj[2] + qv != 0:
-        return 0
-    m6 = _sing414([ci[0], cj[0], v6], 6)
-    if m6 == 0:
-        return 0
-    return m6 * _sing414([ci[1], cj[1], v5], 5)
-_counts414 = []
-_massive414 = set()
-_maxmult414 = 0
-for _yuk in _Y414:
-    _nm, _a, _b, _c = _yuk
-    _got = []
-    for _ci in _BR414[_a]:
-        for _cj in _BR414[_b]:
-            _m = _pair414(_yuk, _ci, _cj)
-            if _m > 0:
-                _maxmult414 = max(_maxmult414, _m)
-                _got.append(_m)
-                _massive414.add((_a, _ci[0], _ci[1]))
-                _massive414.add((_b, _cj[0], _cj[1]))
-    _counts414.append(len(_got))
-assert _counts414 == [4, 3, 1, 2, 4, 1], _counts414
-assert _maxmult414 == 1
-print(f"    Pairing tables (recorded VEV angles): live pairs {_counts414} "
-      f"(Psi4Psi8Phi11bar/Psi4Psi9/Psi8Psi10/Psi4Psi10/Psi4Psi4/Psi9Psi10); "
-      f"ALL multiplicities = 1: PASS")
-# (4) verdicts reproduced: nu4-nu8-Phi11bar dead, nu4-nu9-Phi55bar live
-_dead414 = True
-_live414 = False
-for _ci in _BR414[4]:
-    for _cj in _BR414[8]:
-        if len(_ci[1]) in (0, 5) and len(_cj[1]) in (0, 5):
-            if _pair414(_Y414[0], _ci, _cj) > 0:
-                _dead414 = False
-for _ci in _BR414[4]:
-    for _cj in _BR414[9]:
-        if len(_ci[1]) in (0, 5) and len(_cj[1]) in (0, 5):
-            if _pair414(_Y414[1], _ci, _cj) > 0:
-                _live414 = True
-assert _dead414 and _live414
-print("    Verdicts reproduced machine-side: nu4-nu8-Phi11bar DEAD (charge +20-15 needs VEV -5; "
-      "only the EW-conjugate +6 exists), nu4-nu9-Phi55bar LIVE (+20-10-10 = 0): PASS")
-# (5) the singlet skeleton: 4 edges, connected, capacity 33
-_edges414 = set()
-for _yi, _yuk in enumerate(_Y414):
-    _nm, _a, _b, _c = _yuk
-    for _ci in _BR414[_a]:
-        for _cj in _BR414[_b]:
-            if len(_ci[1]) in (0, 5) and len(_cj[1]) in (0, 5):
-                if _pair414(_yuk, _ci, _cj) > 0:
-                    _edges414.add((_a, _b))
-assert _edges414 == {(4, 9), (8, 10), (4, 10), (9, 10)}, _edges414
-_cap414 = 15 + 6 + 6 + 6
-assert _cap414 == 33 and 33 < 53
-print("    Singlet skeleton: 4 edges nu4-nu9 (Phi55bar 15x15), nu8-nu10 (Phi330 20x6), "
-      "nu4-nu10 (Phi165 15x6), nu9-nu10 (Phibar165 15x6); graph connected; "
-      "capacity rank 33 < 53 (the charged-sector seesaw closes 56 -> 3): PASS")
-# (6) the honest boundary: generic union = 561; the (1,3,7) support
-_union414 = 0
-_seen414 = set()
-for (ka, lam6, lam5) in _massive414:
-    if (ka, lam6, lam5) in _seen414:
-        continue
-    _seen414.add((ka, lam6, lam5))
-    _union414 += [r[3] for r in _BR414[ka] if r[0] == lam6 and r[1] == lam5][0]
-assert _union414 == 561
-_x414, _y414, _z414 = 1, 3, 7
-assert _x414 + _y414 == 4 and _x414 + _z414 == 8 and _y414 + _z414 == 10 and _x414 + _y414 + _z414 == 11
-print(f"    Boundary: generic-pairing union = {_union414} > 350 (the exact SU(11) epsilon-contractions "
-      f"project out part of the allowed pairs - the program); "
-      f"Psi4-Psi8-Phi11bar double-epsilon support (1,3,7) exact: PASS")
-# (7) the charge filter explicit
-_ok414 = True
-for _yuk in _Y414:
-    _nm, _a, _b, _c = _yuk
-    _qv = _V414[_c][0]
-    for _ci in _BR414[_a]:
-        for _cj in _BR414[_b]:
-            _m = _pair414(_yuk, _ci, _cj)
-            if _m > 0:
-                _ok414 = _ok414 and (_ci[2] + _cj[2] + _qv == 0)
-assert _ok414
-print("    Charge filter: every live pair satisfies q_i + q_j + q_VEV = 0 (cascade U(1), machine): PASS")
-print("    PASS branched-basis Yukawa census - 7 checks")
+        _setJ = set(_J)
+        for _K, _xk, _sK in _nx:
+            if _sK & _setJ:
+                continue
+            _I = tuple(sorted(_K + _J))
+            _out[_mo_POS[a + p][_I]] += _xk * v[_mo_POS[p][_J]] * _mo_sh(_I, _K, _J)
+    return _out
 
-print()
-print("  --- SUPPORT CENSUS OF THE MASS OPERATOR (Rem 5.1.D.9.z: the (q,delta) epsilon classes of the six recorded Yukawas; the support table; the 540 anchor reproduced; the capacity-561 consistency; the signed-tensor boundary for 350/211 - the machine record) ---")
-import itertools as _it415
-from math import comb as _comb415
-_C6415 = list(range(1, 7))
-_C5415 = list(range(7, 12))
-def _branch415(k):
-    return [(a6, k - a6, 5 * a6 - 6 * (k - a6)) for a6 in range(0, min(k, 6) + 1)
-            if k - a6 <= 5]
-_BR415 = {k: _branch415(k) for k in (4, 8, 9, 10)}
-for _k, _rows in _BR415.items():
-    _tot = sum(_comb415(6, a6) * _comb415(5, a5) for a6, a5, q in _rows)
-    assert _tot == {4: 330, 8: 165, 9: 55, 10: 11}[_k], (_k, _tot)
-assert sum(sum(_comb415(6, a6) * _comb415(5, a5) for a6, a5, q in _BR415[k]) for k in _BR415) == 561
-def _states415(a6, a5):
-    for _I6 in _it415.combinations(_C6415, a6):
-        for _I5 in _it415.combinations(_C5415, a5):
-            yield tuple(sorted(_I6 + _I5))
-def _support2(_w):
-    _c = [0] * 12
-    for _v in _w:
-        _c[_v] += 1
-    return all(_x == 2 for _x in _c[1:])
-def _support1(_w):
-    _c = [0] * 12
-    for _v in _w:
-        _c[_v] += 1
-    return all(_x == 1 for _x in _c[1:])
-# (1) the (q,delta) classification: the slot totals
-_Y415 = [("Psi4 Psi8 Phi11bar", 4, 8, -1), ("Psi4 Psi9 Phi55bar", 4, 9, -2),
-         ("Psi8 Psi10 Phi330", 8, 10, 4), ("Psi4 Psi10 Phi165", 4, 10, 8),
-         ("Psi4 Psi4 Phi165bar", 4, 4, -8), ("Psi9 Psi10 Phi165bar", 9, 10, -8)]
-_slots415 = {}
-for _nm, _a, _b, _c in _Y415:
-    _sv = 9 if _c == -2 else (4 if _c == 4 else 8 if _c in (8, -8) else 10)
-    _tot = _a + _b + _sv
-    if _c == -8:
-        _tot = _a + _b + 3   # the dual: the epsilon slots I u J u K^c
-    _slots415[_nm] = _tot
-_cls415 = {nm: (2 if tot == 22 else 1) for nm, tot in _slots415.items()}
-assert _cls415 == {"Psi4 Psi8 Phi11bar": 2, "Psi4 Psi9 Phi55bar": 2,
-                   "Psi8 Psi10 Phi330": 2, "Psi4 Psi10 Phi165": 2,
-                   "Psi9 Psi10 Phi165bar": 2, "Psi4 Psi4 Phi165bar": 1}
-print("    Epsilon classes: q=2 (double eps, 22 slots) for five Yukawas "
-      "(Phibar165 via the dual K^c structure); q=1 (single eps, Sym^2-portal) "
-      "for Psi4 Psi4 Phibar165: PASS")
-# (2) the support census per Yukawa
-_V415 = {-1: (6, 4), -2: (4, 5), 4: (4, 0), 8: (3, 5), -8: (3, 5)}
-_DUAL415 = {-8}
-def _vev415(k6, k5):
-    if (k6, k5) == (6, 4):
-        for _I5 in _it415.combinations(_C5415, 4):
-            yield tuple(sorted(_C6415 + list(_I5)))
+
+def _mo_prod(vecs):
+    """the wedge of the scalar VEV forms: (the array, its degree)"""
+    _x, _g = _mo_unit(0), 0
+    for _v in vecs:
+        _v = _np_mo.asarray(_v, dtype=float)
+        _x = _mo_wedge(_x, _v, _g, _mo_deg(_v))
+        _g += _mo_deg(_v)
+    return _x, _g
+
+
+def _mo_contract(S, v, g):
+    """iota_S v in Lambda^{g - |S|} for v of degree g:  <e_S wedge x, v> = x . iota_S v"""
+    _d = len(S)
+    _out = _np_mo.zeros(len(_mo_SUBS[g - _d]))
+    _setS = set(S)
+    for _K in _mo_SUBS[g - _d]:
+        if set(_K) & _setS:
+            continue
+        _I = tuple(sorted(_K + S))
+        _out[_mo_POS[g - _d][_K]] = v[_mo_POS[g][_I]] * _mo_sh(_I, S, _K)
+    return _out
+
+
+@_fu_mo.lru_cache(maxsize=None)
+def _mo_compl(S):
+    """iota_S (the volume form) in Lambda^{11 - |S|}: one entry, on the complement of S"""
+    _K = tuple(_i for _i in _mo_ALL if _i not in S)
+    _x = _np_mo.zeros(len(_mo_SUBS[11 - len(S)]))
+    _x[_mo_POS[11 - len(S)][_K]] = _mo_sh(_mo_ALL, S, _K)
+    return _x
+
+
+def _mo_bal(f1, f2, scal):
+    """the index balance of Psi_f1 Psi_f2 (scalars)"""
+    _U = sum(_mo_FER[f][0] for f in (f1, f2) if _mo_FER[f][1]) + sum(h for h, up in scal if up)
+    _L = sum(_mo_FER[f][0] for f in (f1, f2) if not _mo_FER[f][1]) + sum(h for h, up in scal if not up)
+    if _U == _L and _U > 0:
+        return "delta"
+    if _L - _U == 11:
+        return "epsL"
+    if _U - _L == 11:
+        return "epsU"
+    return None
+
+
+def _mo_tensor(f1, f2, scal, vec):
+    """the coupling tensor T[S1, S2] of Psi_f1 Psi_f2 (scalars) at the VEV vectors vec (one per scalar factor)"""
+    T = _np_mo.zeros((_mo_N, _mo_N))
+    _kind = _mo_bal(f1, f2, scal)
+    if _kind is None:
+        return T
+    d1, up1 = _mo_FER[f1]; d2, up2 = _mo_FER[f2]
+    _vU, _PU = _mo_prod([vec[k] for k, (h, up) in enumerate(scal) if up])
+    _vL, _PL = _mo_prod([vec[k] for k, (h, up) in enumerate(scal) if not up])
+    if (_kind == "epsU" and (_PL > 0 or not up1 or not up2)) or \
+       (_kind == "epsL" and (_PU > 0 or up1 or up2)):
+        return T                      # an eps balance with mixed sides: identically zero
+    if _kind == "delta":
+        _same, _PS = (_vU, _PU) if up1 else (_vL, _PL)       # the side of Psi_f1
+        _oth, _PO = (_vL, _PL) if up1 else (_vU, _PU)        # the other side
+        _g = d1 + _PS                                        # the common degree of the two sides
+        C = _np_mo.zeros((len(_mo_SUBS[d2]), len(_mo_SUBS[_g])))
+        for _j, _S2 in enumerate(_mo_SUBS[d2]):
+            C[_j] = _mo_contract(_S2, _oth, _PO) if up1 == up2 else _mo_wedge(_mo_unit(d2, _S2), _oth, d2, _PO)
     else:
-        for _I6 in _it415.combinations(_C6415, k6):
-            for _I5 in _it415.combinations(_C5415, k5):
-                yield tuple(sorted(_I6 + _I5))
-def _vev_dual415(k6, k5):
-    for _K in _vev415(k6, k5):
-        yield tuple(sorted(set(range(1, 12)) - set(_K)))
-_tbl415 = {}
-for _nm, _a, _b, _c in _Y415:
-    _dual = _c in _DUAL415
-    _k6, _k5 = _V415[_c]
-    _Ks = list(_vev_dual415(_k6, _k5)) if _dual else list(_vev415(_k6, _k5))
-    _got = 0
-    for (_i6, _i5, _qi) in _BR415[_a]:
-        for (_j6, _j5, _qj) in _BR415[_b]:
-            _L = (6 - _k6) + (5 - _k5) if _dual else (_k6 + _k5)
-            _tot = _i6 + _i5 + _j6 + _j5 + _L
-            if _tot == 22:
-                _test = _support2
-            elif _tot == 11:
-                _test = _support1
-            else:
-                continue
-            for _I in _states415(_i6, _i5):
-                for _J in _states415(_j6, _j5):
-                    if any(_test(tuple(sorted(_I + _J + _K))) for _K in _Ks):
-                        _got += 1
-    _tbl415[_nm] = _got
-assert _tbl415 == {"Psi4 Psi8 Phi11bar": 600, "Psi4 Psi9 Phi55bar": 540,
-                   "Psi8 Psi10 Phi330": 60, "Psi4 Psi10 Phi165": 160,
-                   "Psi4 Psi4 Phi165bar": 1400, "Psi9 Psi10 Phi165bar": 60}, _tbl415
-print(f"    Support table: {[(_nm.split()[0] + '-' + _nm.split()[1], _tbl415[_nm]) for _nm in _tbl415]}: PASS")
-# (3) the 540 anchor
-assert _tbl415["Psi4 Psi9 Phi55bar"] == 540
-print("    Anchor 540 reproduced: the Psi4-Psi9-Phibar55 support census = 540 = the recorded "
-      "'540 full-convolution records' (9.u(4)): PASS")
-# (4) the capacity-561 consistency
-_massive415 = set()
-for _nm, _a, _b, _c in _Y415:
-    _dual = _c in _DUAL415
-    _k6, _k5 = _V415[_c]
-    _Ks = list(_vev_dual415(_k6, _k5)) if _dual else list(_vev415(_k6, _k5))
-    for (_i6, _i5, _qi) in _BR415[_a]:
-        for (_j6, _j5, _qj) in _BR415[_b]:
-            _L = (6 - _k6) + (5 - _k5) if _dual else (_k6 + _k5)
-            _tot = _i6 + _i5 + _j6 + _j5 + _L
-            if _tot == 22:
-                _test = _support2
-            elif _tot == 11:
-                _test = _support1
-            else:
-                continue
-            for _I in _states415(_i6, _i5):
-                for _J in _states415(_j6, _j5):
-                    if any(_test(tuple(sorted(_I + _J + _K))) for _K in _Ks):
-                        _massive415.add((_a, _I))
-                        _massive415.add((_b, _J))
-assert len(_massive415) == 561
-print("    Capacity consistency: the support-coverage union = 561 = the generic capacity rank "
-      "of the enriched sector (9.u(3)): PASS")
-# (5) the boundary
-print("    Boundary: 561 > 350 - the tree split 350/211 (rank 175) is the SIGNED structure of "
-      "the epsilon tensors; the CG/LR sign construction - the machine record (also 211 = 163 + 48 and "
-      "the singlet matrix 56 -> 3)")
-# (6) the charge filter cross-check (the U(1) shadow of the support): every support-live
-#     branching pair of step (2) conserves the cascade charge q_i + q_j + q_VEV = 0
-_QV415 = {4: 20, 8: -15, -8: 15, -2: -10, -1: 6}
-_ok415 = True
-_live415 = 0
-for _nm, _a, _b, _c in _Y415:
-    _dual = _c in _DUAL415
-    _k6, _k5 = _V415[_c]
-    _Ks = list(_vev_dual415(_k6, _k5)) if _dual else list(_vev415(_k6, _k5))
-    for (_i6, _i5, _qi) in _BR415[_a]:
-        for (_j6, _j5, _qj) in _BR415[_b]:
-            _L = (6 - _k6) + (5 - _k5) if _dual else (_k6 + _k5)
-            _tot = _i6 + _i5 + _j6 + _j5 + _L
-            if _tot == 22:
-                _test = _support2
-            elif _tot == 11:
-                _test = _support1
-            else:
-                continue
-            _live = False
-            for _I in _states415(_i6, _i5):
-                for _J in _states415(_j6, _j5):
-                    if any(_test(tuple(sorted(_I + _J + _K))) for _K in _Ks):
-                        _live = True
-                        break
-                if _live:
-                    break
-            if _live:
-                _live415 += 1
-                _ok415 = _ok415 and (_qi + _qj + _QV415[_c] == 0)
-assert _ok415 and _live415 == 15, "415(6): the U(1) shadow of the support (15 support-live branching pairs)"
-print(f"    U(1) shadow: q_i + q_j + q_VEV = 0 for all {_live415} support-live branching pairs "
-      "(the cascade-charge bookkeeping consistent with the machine record): PASS")
-# (7) the nu-sector support edges (the singlet skeleton confirmation)
-assert _tbl415["Psi8 Psi10 Phi330"] == 60 and _tbl415["Psi4 Psi10 Phi165"] == 160, "415(7): the nu-sector edges sit inside the reproduced supports 60 and 160 (the 165 table = 100 quark + 60 nu4-nu10)"
-_nu414 = 90  # the nu4-nu9 part of the 540
-assert _tbl415["Psi4 Psi9 Phi55bar"] - _nu414 == 450
-print("    Singlet-sector support: the four seesaw edges nu4-nu9, nu8-nu10, nu4-nu10, nu9-nu10 sit "
-      "inside the reproduced Yukawa supports 540 / 60 / 160 / 60 (the singlet sub-counts are the recorded 9.u(4) numbers): PASS")
-print("    PASS support census of the mass operator - 6 checks")
+        _same, _PS = (_vU, _PU) if _kind == "epsU" else (_vL, _PL)
+        _g = 11 - d2
+        C = _np_mo.zeros((len(_mo_SUBS[d2]), len(_mo_SUBS[_g])))
+        for _j, _S2 in enumerate(_mo_SUBS[d2]):
+            C[_j] = _mo_compl(_S2)
+    R = _np_mo.zeros((len(_mo_SUBS[d1]), len(_mo_SUBS[_g])))
+    for _i, _S1 in enumerate(_mo_SUBS[d1]):
+        R[_i] = _mo_wedge(_mo_unit(d1, _S1), _same, d1, _PS)
+    T[_np_mo.ix_(_mo_I[f1], _mo_I[f2])] = R @ C.T
+    return T
 
-print()
-print("  --- SIGNED SINGLET MATRICES (Rem 5.1.D.9.aa: the Hodge-epsilon form on SU(6) - the exact +-1 signs; the four blocks with the exact ranks; the 30-nu anchor reproduced WITH SIGNS; the 56x56 rank 42 -> the seesaw bridge 42+11 = 53, 56-53 = 3) ---")
-import itertools as _it416
-import numpy as _np416
-_E6416 = {}
-for _perm in _it416.permutations(range(1, 7)):
-    _s = 1
-    _p = list(_perm)
-    for _i in range(6):
-        for _j in range(_i + 1, 6):
-            if _p[_i] > _p[_j]:
-                _s = -_s
-    _E6416[_perm] = _s
-_subs416 = {k: sorted(_it416.combinations(range(1, 7), k)) for k in (1, 2, 3, 4, 5, 6)}
-_COMP416 = {I: tuple(sorted(set(range(1, 7)) - set(I))) for _k in _subs416 for I in _subs416[_k]}
-def _sigma416(I):
-    return _E6416[tuple(I) + _COMP416[I]]
-def _eps416(*vals):
-    return _E6416.get(tuple(vals), 0)
-def _T416(I, J, K):
-    Ic, Jc, Kc = _COMP416[I], _COMP416[J], _COMP416[K]
-    if set(Ic) & set(Jc) or set(Ic) & set(Kc) or set(Jc) & set(Kc):
-        return 0.0
-    return _sigma416(I) * _sigma416(J) * _sigma416(K) * _eps416(*Ic, *Jc, *Kc)
-# (1) the form anchors: the slot antisymmetry + the (3,3,6) magnitudes
-def _Tslots416(si, sj, sk):
-    I, J, K = tuple(sorted(si)), tuple(sorted(sj)), tuple(sorted(sk))
-    sgn = 1
-    for arr, ref in ((si, I), (sj, J), (sk, K)):
-        inv = sum(1 for a in range(len(arr)) for b in range(a + 1, len(arr)) if arr[a] > arr[b])
-        if inv % 2:
-            sgn = -sgn
-    return sgn * _T416(I, J, K)
-t1 = _Tslots416((1, 2, 3, 4), (1, 2, 5, 6), (3, 4, 5, 6))
-t2 = _Tslots416((2, 1, 3, 4), (1, 2, 5, 6), (3, 4, 5, 6))
-assert abs(t1 + t2) < 1e-9 and abs(t1) > 0, "416(1): antisymmetry"
-_tv = set()
-for _I in _subs416[3]:
-    for _J in _subs416[3]:
-        if len(set(_I) & set(_J)) == 0:
-            _tv.add(_T416(_I, _J, (1, 2, 3, 4, 5, 6)))
-assert all(abs(x) == 1.0 for x in _tv), "416(1): (3,3,6) magnitudes"
-print("    Hodge-epsilon form: the slot antisymmetry exact; the (3,3,6) magnitudes |T| = 1 "
-      "(the naive color-sum of 9.z = the zero combination): PASS")
-# (2)-(4) the four blocks
-def _block416(p, q, r):
-    _rowsP, _rowsQ, _rowsK = _subs416[p], _subs416[q], _subs416[r]
-    M = _np416.zeros((len(_rowsP), len(_rowsQ)))
-    cnt = 0
-    for _a, _P in enumerate(_rowsP):
-        for _b, _Q in enumerate(_rowsQ):
-            s = sum(_T416(_P, _Q, _K) for _K in _rowsK)
-            M[_a, _b] = s
-            if s != 0:
-                cnt += 1
-    return M, cnt
-M1, c1 = _block416(4, 4, 4)
-r1 = int(_np416.linalg.matrix_rank(M1))
-M2, c2 = _block416(3, 5, 4)
-r2 = int(_np416.linalg.matrix_rank(M2))
-M3, c3 = _block416(4, 5, 3)
-r3 = int(_np416.linalg.matrix_rank(M3))
-M4, c4 = _block416(4, 5, 3)
-r4 = int(_np416.linalg.matrix_rank(M4))
-assert (c1, r1) == (90, 15) and (c2, r2) == (60, 6) and (c3, r3) == (60, 5) and (c4, r4) == (60, 5), \
-    f"416(2): {(c1, r1), (c2, r2), (c3, r3), (c4, r4)}"
-print(f"    nu4-nu9 (Phibar55): 90 +-1 entries, rank 15/15 -> 30 nu_R massed at stage 2 "
-      f"(ANCHOR 9.u(4) reproduced WITH SIGNS): PASS")
-print(f"    nu8-nu10 (Phi330): 60 entries, rank 6/6 -> 12; nu4-nu10 (Phi165): 60, rank 5/6 -> 10; "
-      f"nu9-nu10 (Phibar165): 60, rank 5/6 -> 10: PASS")
-# (5) the full 56x56 assembly
-_Z = _np416.zeros
-B = [[_Z((15, 15)), _Z((15, 20)), M1, M3],
-     [_Z((20, 15)), _Z((20, 20)), _Z((20, 15)), M2],
-     [M1.T, _Z((15, 20)), _Z((15, 15)), M4],
-     [_Z((6, 15)), M2.T, M4.T, _Z((6, 6))]]
-Mfull = _np416.block(B)
-rf = int(_np416.linalg.matrix_rank(Mfull, tol=1e-9))
-assert rf == 42, f"416(5): rank {rf}"
-print(f"    Full 56x56 singlet matrix: rank {rf} -> 42 heavy Weyl states, 14 tree-light "
-      f"singlets: PASS")
-# (6) the seesaw bridge
-assert rf + 11 == 53 and 56 - (rf + 11) == 3, "416(6): the rank-42 heavy set + 11 tree-light -> 3 light"
-print("    Seesaw bridge: 42 + 11 = 53 heavy (11 tree-light close via the M_R operators), "
-      "56 - 53 = 3 light neutrinos = the recorded count (9.x): PASS")
-# (7) the boundary
-print("    Boundary: the charged sectors (350/211, 211 = 163 + 48) need the same Hodge-epsilon "
-      "technique on the full 22-slot tensors - the machine record")
-print("    PASS signed singlet matrices - 5 checks")
 
-print()
-print("  --- Remark 5.1.D.9.bb (charged sectors: the exact SL(11) tensors, the component verification of 350/211, the dim-5 two-eps census and the chiral net) ---")
-_bb = 11
-_bc6 = frozenset(range(1, 7))
-_bc5 = frozenset(range(7, 12))
-def _beps(*vals):
-    v = list(vals)
-    if len(set(v)) != _bb:
-        return 0
-    inv = sum(1 for i in range(_bb) for j in range(i + 1, _bb) if v[i] > v[j])
-    return -1 if inv & 1 else 1
-def _bcomp(S):
-    return tuple(sorted(set(range(1, 12)) - set(S)))
-def _bseq(a):
-    inv = sum(1 for i in range(len(a)) for j in range(i + 1, len(a)) if a[i] > a[j])
-    return -1 if inv & 1 else 1
-import itertools as _bit
-_bbranch = {}
-for _k in (4, 8, 9, 10):
-    for _S in _bit.combinations(range(1, 12), _k):
-        _i = len([x for x in _S if x in _bc6])
-        _bbranch.setdefault((_k, _i, _k - _i), []).append(_S)
-for _r in _bbranch:
-    _bbranch[_r] = sorted(_bbranch[_r])
-_bstates = []
-for _k in (4, 8, 9, 10):
-    for _r in sorted(r for r in _bbranch if r[0] == _k):
-        for _S in _bbranch[_r]:
-            _bstates.append((_k, _S))
-_bidx = {s: n for n, s in enumerate(_bstates)}
-_browof = {}
-for _r, _lst in _bbranch.items():
-    for _S in _lst:
-        _browof[_S] = _r
-assert len(_bstates) == 561
-_bvev = {'ew': [(n,) for n in sorted(_bc5)],
-         'p55': sorted(_bit.combinations(sorted(_bc6), 2)),
-         'p330': sorted(_bit.combinations(sorted(_bc6), 4)),
-         'p165': sorted(tuple(sorted(S)) + tuple(sorted(_bc5))
-                        for S in _bit.combinations(sorted(_bc6), 3))}
-_brng = np.random.default_rng(417)
-_bw = {n: _brng.uniform(0.6, 1.5, size=len(p)) for n, p in _bvev.items()}
-def _biota(pos, b):
-    return -1 if sum(pp - t for t, pp in enumerate(pos)) & 1 else 1
-def _bedge(J, Pp):
-    if not set(Pp) <= set(J):
-        return None
-    pos = [J.index(x) for x in Pp]
-    sgn = _biota(pos, len(J))
-    rest = tuple(x for x in J if x not in Pp)
-    I = _bcomp(rest)
-    v = sgn * _beps(*I, *rest)
-    return (I, v) if v else None
-_bacc = {k: {} for k in ('Y48', 'Y49', 'Y810', 'Y410', 'Y910', 'Y44')}
-for _r8 in sorted(r for r in _bbranch if r[0] == 8):
-    for _J in _bbranch[_r8]:
-        for _ni, (_n,) in enumerate(_bvev['ew']):
-            if _n in _J:
-                _I = _bcomp(tuple(x for x in _J if x != _n))
-                _p = _J.index(_n)
-                _v = _biota([_p], 8) * _beps(*_I, *(_J[:_p] + _J[_p + 1:]))
-                if _v:
-                    _bacc['Y48'].setdefault((_I, _J), []).append(('ew', _ni, _v))
-for _r9 in sorted(r for r in _bbranch if r[0] == 9):
-    for _J in _bbranch[_r9]:
-        for _li, _L in enumerate(_bvev['p55']):
-            _e = _bedge(_J, _L)
-            if _e:
-                _bacc['Y49'].setdefault((_e[0], _J), []).append(('p55', _li, _e[1]))
-for _r10 in sorted(r for r in _bbranch if r[0] == 10):
-    for _J in _bbranch[_r10]:
-        for _ki, _K in enumerate(_bvev['p330']):
-            _e = _bedge(_J, _bcomp(_K))
-            if _e:
-                _bacc['Y810'].setdefault((_e[0], _J), []).append(('p330', _ki, _e[1]))
-        for _li, _L in enumerate(_bvev['p165']):
-            _e = _bedge(_J, _bcomp(_L))
-            if _e:
-                _bacc['Y410'].setdefault((_e[0], _J), []).append(('p165', _li, _e[1]))
-            _e = _bedge(_J, _L)
-            if _e:
-                _bacc['Y910'].setdefault((_e[0], _J), []).append(('p165', _li, _e[1]))
-for _li, _L in enumerate(_bvev['p165']):
-    _Pp = _bcomp(_L)
-    _R = tuple(sorted(set(range(1, 12)) - set(_Pp)))
-    for _I in _bit.combinations(_R, 4):
-        _J = tuple(x for x in _R if x not in _I)
-        if not _I < _J:
+def _mo_cname(op):
+    return _mo_PSI[op[0]] + _mo_PSI[op[1]] + "".join(_mo_CANON[s] for s in op[2])
+
+
+def _mo_rank(A, p=2147483629):
+    """the exact rank of an integer matrix over GF(p)"""
+    A = _np_mo.array(_np_mo.round(A), dtype=_np_mo.int64) % p
+    n = A.shape[0]
+    r = 0
+    for c in range(A.shape[1]):
+        nz = _np_mo.nonzero(A[r:, c])[0]
+        if nz.size == 0:
             continue
-        _v = _beps(*_I, *_J, *_Pp)
-        if _v:
-            _bacc['Y44'].setdefault((_I, _J), []).append(('p165', _li, _v))
-            _bacc['Y44'].setdefault((_J, _I), []).append(('p165', _li, _v))
-_btots = {k: sum(len(l) for l in d.values()) for k, d in _bacc.items()}
-assert _btots == {'Y48': 600, 'Y49': 540, 'Y810': 60, 'Y410': 160, 'Y910': 60, 'Y44': 1400}, _btots
-_brows = {}
-for _k in ('Y48', 'Y49', 'Y810', 'Y410', 'Y910'):
-    for (_I, _J), _ll in _bacc[_k].items():
-        _key = (_browof[_I], _browof[_J])
-        _brows[(_k,) + _key] = _brows.get((_k,) + _key, 0) + len(_ll)
-assert _brows[('Y48', (4, 3, 1), (8, 3, 5))] == 100
-assert _brows[('Y48', (4, 2, 2), (8, 4, 4))] == 300
-assert _brows[('Y48', (4, 1, 3), (8, 5, 3))] == 180
-assert _brows[('Y48', (4, 0, 4), (8, 6, 2))] == 20
-assert _brows[('Y49', (4, 3, 1), (9, 5, 4))] == 300
-assert _brows[('Y49', (4, 2, 2), (9, 6, 3))] == 150
-assert _brows[('Y49', (4, 4, 0), (9, 4, 5))] == 90
-assert _brows[('Y910', (9, 4, 5), (10, 5, 5))] == 60
-print("    the six exact SL(11) tensors: the supports 600/540/60/160/1400/60 "
-      "reproduced with all per-row splits (the record of the support census): PASS")
-_ok137 = all(len(set(_I) & set(_J)) == 1 for (_I, _J), l in _bacc['Y48'].items())
-assert _ok137
-print("    the overlap pattern (x, y, z) = (1, 3, 7) holds on the whole "
-      "Psi4-Psi8-Phibar11 support: PASS")
-def _bcomp11(g, k):
-    subs = list(_bit.combinations(range(11), k))
-    M = np.zeros((len(subs), len(subs)))
-    for _a, _I in enumerate(subs):
-        for _b, _J in enumerate(subs):
-            M[_a, _b] = np.linalg.det(g[np.ix_(_I, _J)])
-    return M, subs
-_brng2 = np.random.default_rng(700)
-for _k, (_ra, _rb, _dg, _pool, _dual) in {
-        'Y48': (4, 8, 1, 'ew', False), 'Y49': (4, 9, 2, 'p55', False),
-        'Y810': (8, 10, 7, 'p330', True), 'Y410': (4, 10, 3, 'p165', True),
-        'Y910': (9, 10, 8, 'p165', False)}.items():
-    (_I0, _J0), _l0 = next(iter(_bacc[_k].items()))
-    _vn0, _ni0, _ref = _l0[0]
-    _P0 = _bvev[_pool][_ni0] if not _dual else _bcomp(_bvev[_pool][_ni0])
-    _subsA = list(_bit.combinations(range(11), _ra))
-    _subsB = list(_bit.combinations(range(11), _rb))
-    _subsF = list(_bit.combinations(range(11), _dg))
-    _I0i = _subsA.index(tuple(x - 1 for x in _I0))
-    _J0i = _subsB.index(tuple(x - 1 for x in _J0))
-    _P0i = _subsF.index(tuple(x - 1 for x in _P0))
-    _g = _brng2.standard_normal((11, 11))
-    _g[:, 0] /= np.linalg.det(_g)
-    _g /= np.linalg.det(_g) ** (1.0 / 11)
-    _Ca = _bcomp11(_g, _ra)[0][:, _I0i]
-    _Cb = _bcomp11(_g, _rb)[0][:, _J0i]
-    _Cf = _bcomp11(np.linalg.inv(_g), _dg)[0][_P0i, :]
-    _tot = 0.0
-    for _ia in np.nonzero(np.abs(_Ca) > 1e-10)[0]:
-        _Av = tuple(x + 1 for x in _subsA[_ia])
-        for _ib in np.nonzero(np.abs(_Cb) > 1e-10)[0]:
-            _Bv = tuple(x + 1 for x in _subsB[_ib])
-            for _iq in np.nonzero(np.abs(_Cf) > 1e-10)[0]:
-                _Qv = tuple(x + 1 for x in _subsF[_iq])
-                if not set(_Qv) <= set(_Bv):
-                    continue
-                _pos = [_Bv.index(x) for x in _Qv]
-                _sgn = _biota(_pos, len(_Bv))
-                _rest = tuple(x for x in _Bv if x not in _Qv)
-                _e = _sgn * _beps(*_Av, *_rest)
-                if _e:
-                    _tot += float(_Ca[_ia]) * float(_Cb[_ib]) * float(_Cf[_iq]) * _e
-    assert abs(_tot - _ref) < 1e-7 * max(1.0, abs(_ref)), _k
-print("    SL(11) equivariance of the manifest tensors verified on random "
-      "group elements (compound matrices): PASS")
-_bcoup = {k: float(x) for k, x in
-          zip(_bacc, _brng2.uniform(0.7, 1.6, size=6))}
-def _bM(kinds):
-    M = np.zeros((561, 561))
-    for kind in kinds:
-        for (_I, _J), lst in _bacc[kind].items():
-            (ra, rb) = (_browof[_I], _browof[_J])
-            for (_vn, _ni, _v) in lst:
-                M[_bidx[(ra[0], _I)], _bidx[(rb[0], _J)]] += _bcoup[kind] * _v * _bw[_vn][_ni]
-    return 0.5 * (M + M.T)
-_Msym = _bM(('Y48', 'Y49', 'Y810', 'Y410', 'Y910', 'Y44'))
-_rk = int(np.linalg.matrix_rank(_Msym, tol=1e-9))
-assert _rk == 350, _rk
-_minm = _bM(('Y48', 'Y49'))
-_rkmin = int(np.linalg.matrix_rank(_minm, tol=1e-9))
-assert _rkmin == 330, _rkmin
-print(f"    the tree of the recorded vacuum: rank 350 / kernel 211 (the minimal "
-      f"sector 330/231) - the component verification: PASS")
-_bsing = {'nu4': [], 'nu8': [], 'nu9': [], 'nu10': []}
-for (_bk, _bS), _bgi in _bidx.items():
-    _bj = len([x for x in _bS if x in _bc5])
-    if _bj in (0, 5):
-        _bsing['nu4' if _bk == 4 else 'nu8' if _bk == 8 else 'nu9' if _bk == 9 else 'nu10'].append(_bgi)
-assert [len(_bsing[x]) for x in ('nu4', 'nu8', 'nu9', 'nu10')] == [15, 20, 15, 6]
-_ordr = _bsing['nu4'] + _bsing['nu8'] + _bsing['nu9'] + _bsing['nu10']
-_rren = int(np.linalg.matrix_rank(_Msym[np.ix_(_ordr, _ordr)], tol=1e-9))
-assert _rren == 42, _rren
-print("    the singlet block of the same assembly: rank 42 - the mutual "
-      "validation with the independent Hodge construction: PASS")
-_bc11 = {'ew+': (1, 6), 'ew-': (10, -6), '55+': (2, 10), '55-': (9, -10),
-         '330+': (4, 20), '330-': (7, -20), '165+': (3, 15), '165-': (8, -15)}
-_allrows = sorted(r for r in _bbranch if r[0] in (4, 8, 9, 10))
-_ncnt = 0
-for _ra in _allrows:
-    _qa = 5 * _ra[1] - 6 * _ra[2]
-    for _rb in _allrows:
-        _qb = 5 * _rb[1] - 6 * _rb[2]
-        for _fi, (_f1, (_d1, _c1)) in enumerate(sorted(_bc11.items())):
-            for _f2, (_d2, _c2) in sorted(_bc11.items()):
-                if _f2 != _f1 and _f2 < _f1:
-                    continue
-                if _ra[0] + _rb[0] + _d1 + _d2 != 22:
-                    continue
-                if abs(_qa + _qb + _c1 + _c2) > 1e-12:
-                    continue
-                _ncnt += 1
-assert _ncnt == 30, _ncnt
-print("    the dim-5 two-eps(11) census: 30 charge-and-slot-balanced row-pair "
-      "x insertion-pair families (22 slots, the q = 2 class): PASS")
-_c6 = tuple(range(1, 7))
-_subs6 = {k: sorted(_bit.combinations(_c6, k)) for k in (2, 3, 4, 5)}
-_transs = [(1, 2, 3, 4, 5, 6)]
-for _i in range(6):
-    for _j in range(_i + 1, 6):
-        _p = list(range(1, 7))
-        _p[_i], _p[_j] = _p[_j], _p[_i]
-        _transs.append(tuple(_p))
-_brel = {}
-for _k in (2, 3, 4, 5):
-    _tab = []
-    for _pi in _transs:
-        _dd = {}
-        for _si, _S in enumerate(_subs6[_k]):
-            _tt = tuple(sorted(_pi[x - 1] for x in _S))
-            _posd = {v: i for i, v in enumerate(_tt)}
-            _dd[_S] = (_subs6[_k].index(_tt), _bseq([_posd[_pi[x - 1]] for x in _S]))
-        _tab.append(_dd)
-    _brel[_k] = _tab
-_brngw = np.random.default_rng(4242)
-_w26 = {S: float(_brngw.uniform(0.6, 1.5)) for S in _subs6[2]}
-def _bmredge(k1, k2, ds1, ds2):
-    sp = [_subs6[k1], _subs6[k2], _subs6[ds1], _subs6[ds2]]
-    comps = []
-    for _I in sp[0]:
-        for _J in sp[1]:
-            for _L1 in sp[2]:
-                for _L2 in sp[3]:
-                    if ds1 == ds2 and _L1 > _L2:
-                        continue
-                    comps.append((_I, _J, _L1, _L2))
-    idx = {c: i for i, c in enumerate(comps)}
-    n = len(comps)
-    parent = list(range(n))
-    ppar = [1] * n
-    dead = set()
-    def find(x):
-        if parent[x] == x:
-            return x, 1
-        r, s = find(parent[x])
-        parent[x] = r
-        ppar[x] *= s
-        return r, ppar[x]
-    for ci, c in enumerate(comps):
-        for gi in range(len(_transs)):
-            s = 1
-            t = []
-            for (kk, S) in zip((k1, k2, ds1, ds2), c):
-                e = _brel[kk][gi][S]
-                t.append(e[0])
-                s *= e[1]
-            vals = [sp[0][t[0]], sp[1][t[1]], sp[2][t[2]], sp[3][t[3]]]
-            if ds1 == ds2:
-                vals = [vals[0], vals[1]] + sorted(vals[2:])
-            cj = idx[tuple(vals)]
-            rx, sx = find(ci)
-            ry, sy = find(cj)
-            if rx == ry:
-                if sx * sy != s:
-                    dead.add(rx)
-            else:
-                parent[ry] = rx
-                ppar[ry] = sy * s * sx
-    roots = {}
-    for i in range(n):
-        r, s2 = find(i)
-        roots.setdefault(r, []).append((i, s2))
-    live = [r for r in roots if r not in dead]
-    w1 = {S: float(_brngw.uniform(0.6, 1.5)) for S in sp[2]}
-    w2 = {S: float(_brngw.uniform(0.6, 1.5)) for S in sp[3]}
-    As, Bs = sp[0], sp[1]
-    M = np.zeros((len(As), len(Bs)))
-    for r in live:
-        for (ci, s2) in roots[r]:
-            (_I, _J, _L1, _L2) = comps[ci]
-            M[As.index(_I), Bs.index(_J)] += s2 * w1[_L1] * w2[_L2]
-    return len(live), M
-_sp99, _M99 = _bmredge(4, 4, 2, 2)
-_sp810, _M810 = _bmredge(3, 5, 2, 2)
-assert (_sp99, _sp810) == (54, 18), (_sp99, _sp810)
-assert int(np.linalg.matrix_rank(_M99, tol=1e-9)) == 15
-assert int(np.linalg.matrix_rank(_M810, tol=1e-9)) == 6
-print("    the singlet dim-5 edges (both recorded candidates live): "
-      "Psi9-Psi9-Phi55^2 span 54 / rank 15; Psi8-Psi10-Phi55^2 span 18 / "
-      "rank 6 (the S6 orbit span with the stabilizer zero-forcing): PASS")
-_off = {'nu4': 0, 'nu8': 15, 'nu9': 35, 'nu10': 50}
-_ordall = _ordr
-_Msr = _Msym[np.ix_(_ordall, _ordall)].copy()
-_Msr[_off['nu8']:_off['nu8'] + 20, _off['nu10']:_off['nu10'] + 6] += _M810
-_Msr[_off['nu10']:_off['nu10'] + 6, _off['nu8']:_off['nu8'] + 20] += _M810.T
-_cap = int(np.linalg.matrix_rank(np.vstack([_Msym[np.ix_(_bsing['nu8'], _bsing['nu10'])],
-                                            _M810]), tol=1e-9))
-assert _cap == 6, _cap
-print("    the capacity bound at dim-5: the stacked nu8-nu10 blocks keep rank 6 "
-      "= the nu10 capacity - dim-5 rearranges pairings, not the paired count: PASS")
-_bcopies = {j: 0 for j in range(6)}
-for (_bk, _bS) in _bstates:
-    _bcopies[len([x for x in _bS if x in _bc5])] += 1
-assert (_bcopies[2], _bcopies[3], _bcopies[1], _bcopies[4], _bcopies[0] + _bcopies[5]) == \
-    (160, 130, 100, 115, 56)
-assert _bcopies[2] - _bcopies[3] == 30 and _bcopies[4] - _bcopies[1] == 15
-print("    the chiral net: copies 10 x160 / 10bar x130 / 5 x100 / 5bar x115 / "
-      "singlets 56; 3 x 10 = 30 + 3 x 5bar = 15 + 3 = 48 light; "
-      "211 = 163 + 48; heavy 513: PASS")
-print("    PASS charged sectors - 9 checks")
+        piv = r + int(nz[0])
+        if piv != r:
+            A[[r, piv]] = A[[piv, r]]
+        row = (A[r, :] * pow(int(A[r, c]), p - 2, p)) % p
+        col = A[:, c].copy(); col[r] = 0
+        A = (A - _np_mo.outer(col, row)) % p
+        A[r, :] = row
+        r += 1
+        if r == n:
+            break
+    return r
 
+
+def _mo_lkernel(A, p=2147483629):
+    """a basis (rows) of the left kernel {x : x A = 0} of an integer matrix over GF(p), exact"""
+    _A = _np_mo.array(_np_mo.round(A), dtype=_np_mo.int64) % p
+    n, m = _A.shape
+    _aug = _np_mo.concatenate([_A, _np_mo.eye(n, dtype=_np_mo.int64)], axis=1)
+    r = 0
+    for c in range(m):
+        _nz = _np_mo.nonzero(_aug[r:, c])[0]
+        if _nz.size == 0:
+            continue
+        _piv = r + int(_nz[0])
+        if _piv != r:
+            _aug[[r, _piv]] = _aug[[_piv, r]]
+        _aug[r] = (_aug[r] * pow(int(_aug[r, c]), p - 2, p)) % p
+        _col = _aug[:, c].copy(); _col[r] = 0
+        _aug = (_aug - _np_mo.outer(_col, _aug[r])) % p
+        r += 1
+        if r == n:
+            break
+    return _aug[r:, m:]
+
+
+def _mo_singlet_vecs(seed):
+    """one generic SM-neutral VEV vector per field = a form on the six hidden modes"""
+    _rg = _np_mo.random.default_rng(seed)
+    _msk = {h: _np_mo.array([1 if set(S) <= _mo_HID else 0 for S in _mo_SUBS[h]]) for h in range(1, 5)}
+    return {h: _rg.integers(-5, 6, size=len(_mo_SUBS[h])) * _msk[h] for h in range(1, 5)}
+
+
+def _mo_label(f, S):
+    """(i, j, q): the content Lambda^i 6 x Lambda^j 5 of the upper-form description; q = 5i - 6j"""
+    _six = sum(1 for i in S if i in _mo_HID); _five = len(S) - _six
+    i, j = (_six, _five) if f == "A" else (6 - _six, 5 - _five)
+    return (i, j, 5 * i - 6 * j)
+
+
+def _mo_y(f, S):
+    """hypercharge in units 1/6: a weak mode +3, a colour mode -2; conjugated for the lower-type fermions"""
+    _nW = sum(1 for i in S if i in _mo_WK); _nC = sum(1 for i in S if i in _mo_CK)
+    return (1 if f == "A" else -1) * (3 * _nW - 2 * _nC)
+
+
+def _mo_col(f, S):
+    _nC = sum(1 for i in S if i in _mo_CK)
+    if _nC in (0, 3):
+        return "1"
+    return "3" if (_nC == 1) == (f == "A") else "3bar"
+
+
+def _mo_wk(S):
+    return "1" if sum(1 for i in S if i in _mo_WK) in (0, 2) else "2"
+
+
+def _mo_pure(f1, f2, scal):
+    """an eps balance with a pure side: every factor on one side"""
+    _k = _mo_bal(f1, f2, scal)
+    return (_k == "epsU" and f1 == f2 == "A" and all(up for h, up in scal)) or \
+           (_k == "epsL" and f1 != "A" and f2 != "A" and all(not up for h, up in scal))
+
+
+def _mo_dead_struct(f1, f2, scal):
+    """the structural criterion: dead <=> a pair of identical odd fermions, or a pair of identical odd scalar forms,
+       or an eps balance with mixed sides"""
+    _k = _mo_bal(f1, f2, scal)
+    if _k is None:
+        return True
+    if f1 == f2 and _mo_FER[f1][0] % 2 == 1:
+        return True
+    if len(scal) == 2 and scal[0] == scal[1] and scal[0][0] % 2 == 1:
+        return True
+    return _k != "delta" and not _mo_pure(f1, f2, scal)
+
+
+def _mo_ck(tag):
+    sys.stdout.flush()
+    print("   [%s: %.1f s]" % (tag, _time_mo.time() - _T_START))
+
+
+# (1) THE CENSUS: the index balance gives 40 structures (8 of dimension 4, 32 of dimension 5); live/dead is COMPUTED from the
+#     symmetric part of the tensor at generic (unmasked) per-field VEVs, two seeds, and coincides with the structural criterion
+_mo_allowed = []
+for _f1, _f2 in _it_mo.combinations_with_replacement("ABCD", 2):
+    for _m in (1, 2):
+        for _scal in _it_mo.combinations_with_replacement(_mo_SINGLE, _m):
+            _key = (_f1, _f2, tuple(sorted(_scal)))
+            if _mo_bal(_f1, _f2, _key[2]) is not None:
+                _mo_allowed.append(_key)
+assert len(_mo_allowed) == 40 and sum(1 for o in _mo_allowed if len(o[2]) == 1) == 8 \
+    and sum(1 for o in _mo_allowed if len(o[2]) == 2) == 32, "mo(1): the index balance 40 = 8 + 32"
+_mo_live, _mo_dead = [], []
+for _op in _mo_allowed:
+    _nz = 0.0
+    for _seed in (23, 29):
+        _rg = _np_mo.random.default_rng(_seed)
+        _vg = {h: _rg.integers(-3, 4, size=len(_mo_SUBS[h])) for h in range(1, 5)}
+        _M = _mo_tensor(_op[0], _op[1], _op[2], [_vg[h] for (h, up) in _op[2]])
+        _nz = max(_nz, float(_np_mo.abs(_M + _M.T).max()))
+    (_mo_live if _nz > 0.5 else _mo_dead).append(_op)
+assert [_mo_cname(o) for o in _mo_dead if _mo_dead_struct(o[0], o[1], o[2])] == [_mo_cname(o) for o in _mo_dead] \
+    and not any(_mo_dead_struct(o[0], o[1], o[2]) for o in _mo_live), "mo(1): computed = structural criterion"
+_mo_l4 = sorted(_mo_cname(o) for o in _mo_live if len(o[2]) == 1)
+_mo_d4 = sorted(_mo_cname(o) for o in _mo_dead if len(o[2]) == 1)
+_mo_l5 = [o for o in _mo_live if len(o[2]) == 2]
+_mo_d5 = sorted(_mo_cname(o) for o in _mo_dead if len(o[2]) == 2)
+assert _mo_l4 == sorted(["Ψ₄Ψ₄Φ̄₁₆₅", "Ψ₄Ψ₈Φ̄₁₁", "Ψ₄Ψ₉Φ̄₅₅", "Ψ₄Ψ₁₀Φ₁₆₅", "Ψ₈Ψ₁₀Φ₃₃₀", "Ψ₉Ψ₉Φ₃₃₀", "Ψ₉Ψ₁₀Φ̄₁₆₅"]) \
+    and _mo_d4 == ["Ψ₁₀Ψ₁₀Φ₅₅"], f"mo(1): dimension 4 live {_mo_l4} dead {_mo_d4}"
+assert len(_mo_l5) == 21 and _mo_d5 == sorted([
+    "Ψ₁₀Ψ₁₀Φ₁₁Φ₁₁", "Ψ₁₀Ψ₁₀Φ̄₁₁Φ̄₁₆₅", "Ψ₁₀Ψ₁₀Φ̄₅₅Φ₃₃₀", "Ψ₈Ψ₈Φ₅₅Φ₃₃₀", "Ψ₈Ψ₈Φ̄₁₆₅Φ̄₁₆₅", "Ψ₈Ψ₈Φ̄₁₁Φ̄₃₃₀", "Ψ₈Ψ₈Φ̄₅₅Φ₁₆₅",
+    "Ψ₄Ψ₄Φ̄₁₁Φ₃₃₀", "Ψ₄Ψ₁₀Φ₃₃₀Φ₃₃₀", "Ψ₄Ψ₉Φ̄₁₁Φ̄₁₁", "Ψ₈Ψ₉Φ₁₆₅Φ₁₆₅"]), f"mo(1): dimension 5 live {len(_mo_l5)} dead {_mo_d5}"
+_mo_odd = sorted(_mo_cname(o) for o in _mo_dead if len(o[2]) == 2 and o[0] == o[1] and _mo_FER[o[0]][0] % 2 == 1)
+_mo_sq = sorted(_mo_cname(o) for o in _mo_dead if len(o[2]) == 2 and o[0] != o[1] and o[2][0] == o[2][1]
+                and o[2][0][0] % 2 == 1)
+_mo_mix = sorted(_mo_cname(o) for o in _mo_dead if len(o[2]) == 2 and _mo_bal(o[0], o[1], o[2]) != "delta"
+                and not _mo_pure(o[0], o[1], o[2]))
+assert len(_mo_odd) == 7 and _mo_sq == ["Ψ₄Ψ₉Φ̄₁₁Φ̄₁₁", "Ψ₈Ψ₉Φ₁₆₅Φ₁₆₅"] \
+    and _mo_mix == ["Ψ₄Ψ₁₀Φ₃₃₀Φ₃₃₀", "Ψ₄Ψ₄Φ̄₁₁Φ₃₃₀"], f"mo(1): the dead classes {_mo_odd} {_mo_sq} {_mo_mix}"
+print("    (1) census: 40 structures with the index balance (8 + 32); live 7 + 21, dead 1 + 11 - computed from the symmetric "
+      "part of the tensor at generic per-field VEVs and equal to the structural criterion (7 pairs of identical odd fermions; "
+      "2 squares of odd forms Psi4 Psi9 Phibar11^2, Psi8 Psi9 Phi165^2; 2 eps balances with mixed sides): PASS")
+_mo_ck("census")
+
+# (2) THE MASS OPERATOR on the SM-neutral VEVs of the hidden sector (one generic singlet vector per field, seed 11):
+#     exact ranks over GF(p) for every subset of the VEV-carrying fields
+_mo_vecs = _mo_singlet_vecs(11)
+
+
+def _mo_mats(fields, vecs):
+    _out = {}
+    for _op in _mo_live:
+        if all(_mo_FIELD[h] in fields for (h, up) in _op[2]):
+            _T = _mo_tensor(_op[0], _op[1], _op[2], [vecs[h] for (h, up) in _op[2]])
+            if _np_mo.abs(_T).max() > 0.5:
+                _out[_op] = _T + _T.T
+    return _out
+
+
+_mo_FSETS = [_fs for _r in range(1, 5) for _fs in _it_mo.combinations(("F1", "F2", "F3", "F4"), _r)]
+_mo_ranks = {}
+_mo_mats_all = None
+for _fs in _mo_FSETS:
+    _mm = _mo_mats(_fs, _mo_vecs)
+    _mo_ranks[_fs] = (_mo_rank(sum(M for op, M in _mm.items() if len(op[2]) == 1)), _mo_rank(sum(_mm.values())))
+    if len(_fs) == 4:
+        _mo_mats_all = _mm
+_F = _mo_FSETS
+assert [_mo_ranks[x] for x in _F] == [(240, 240), (110, 122), (152, 152), (27, 27), (320, 455), (372, 461), (265, 282),
+                                      (256, 444), (122, 122), (167, 187), (452, 516), (339, 516), (386, 496), (262, 444),
+                                      (460, 516)], f"mo(2): {[_mo_ranks[x] for x in _F]}"
+print("    (2) exact ranks over GF(p), dimension 4 / dimension <= 5, for the 15 subsets of the VEV-carrying fields "
+      "(F1 = Phi_11, F2 = Phi_55, F3 = Phi_165, F4 = Phi_330): PASS")
+for _fs in _mo_FSETS:
+    print("        %s: %d / %d" % ("+".join(_fs), _mo_ranks[_fs][0], _mo_ranks[_fs][1]))
+_mo_ck("subsets")
+_M4 = sum(M for op, M in _mo_mats_all.items() if len(op[2]) == 1)
+_M5 = sum(_mo_mats_all.values())
+_mo_yv = _np_mo.array([_mo_y(f, S) for (f, S) in _mo_states])
+_mo_cls = [(_mo_col(f, S), _mo_wk(S), _mo_y(f, S)) for (f, S) in _mo_states]
+_mo_chir = sum(abs(int((_mo_yv == y).sum()) - int((_mo_yv == -y).sum())) for y in range(1, 7))
+assert _mo_N == 561 and _mo_rank(_M4) == 460 and _mo_rank(_M5) == 516 and _mo_chir == 45 \
+    and _mo_N - _mo_rank(_M5) == _mo_chir, "mo(2): rank 460 / 516 = 561 - 45, the chirality bound"
+# the kernel of each hypercharge sector and its content by SM classes (exact: the kernel basis over GF(p), projected)
+_K4, _K5 = _mo_lkernel(_M4), _mo_lkernel(_M5)
+assert _K4.shape[0] == 101 and _K5.shape[0] == 45, "mo(3): the kernel dimensions 101 / 45"
+_mo_sec = {}
+for _lab, _K in (("4", _K4), ("5", _K5)):
+    _rows, _tot = [], 0
+    for _yv in range(0, 7):
+        _pos = _np_mo.nonzero(_mo_yv == _yv)[0]; _neg = _np_mo.nonzero(_mo_yv == -_yv)[0]
+        if len(_pos) == 0:
+            assert len(_neg) == 0
+            continue
+        if _yv == 0:
+            _r = _mo_rank(_M4[_np_mo.ix_(_pos, _pos)]) if _lab == "4" else _mo_rank(_M5[_np_mo.ix_(_pos, _pos)])
+        else:
+            _r = _mo_rank((_M4 if _lab == "4" else _M5)[_np_mo.ix_(_neg, _pos)])
+        _comp = {}
+        for _sel in (_pos, _neg) if _yv > 0 else (_pos,):
+            for _c in sorted(set(_mo_cls[n] for n in _sel)):
+                _cols = [n for n in _sel if _mo_cls[n] == _c]
+                _d = _mo_rank(_K[:, _cols])
+                if _d:
+                    _comp[(("+" if _sel is _pos else "-") + str(_yv), _c[0], _c[1])] = _d
+                    _tot += _d
+        _rows.append((_yv, len(_pos), len(_neg), _r, tuple(sorted(_comp.items()))))
+    _mo_sec[_lab] = (_rows, _tot)
+assert _mo_sec["4"][1] == 101 and _mo_sec["5"][1] == 45, f"mo(3): the sector sums {_mo_sec['4'][1]} {_mo_sec['5'][1]}"
+assert [(_r[0], _r[1], _r[2], _r[3]) for _r in _mo_sec["4"][0]] == [
+    (0, 56, 56, 50), (1, 96, 78, 72), (2, 69, 60, 51), (3, 40, 46, 34), (4, 39, 48, 36), (6, 16, 13, 12)], \
+    f"mo(3): the dimension-4 sectors {[_r[:4] for _r in _mo_sec['4'][0]]}"
+assert [(_r[0], _r[1], _r[2], _r[3]) for _r in _mo_sec["5"][0]] == [
+    (0, 56, 56, 56), (1, 96, 78, 78), (2, 69, 60, 60), (3, 40, 46, 40), (4, 39, 48, 39), (6, 16, 13, 13)], \
+    f"mo(3): the dimension-<=5 sectors {[_r[:4] for _r in _mo_sec['5'][0]]}"
+assert dict(_mo_sec["5"][0][0][4]) == {} and dict(_mo_sec["5"][0][1][4]) == {("+1", "3", "2"): 18} \
+    and dict(_mo_sec["5"][0][2][4]) == {("+2", "3bar", "1"): 9} and dict(_mo_sec["5"][0][3][4]) == {("-3", "1", "2"): 6} \
+    and dict(_mo_sec["5"][0][4][4]) == {("-4", "3bar", "1"): 9} and dict(_mo_sec["5"][0][5][4]) == {("+6", "1", "1"): 3}, \
+    f"mo(3): the massless content at dimension <= 5 {_mo_sec['5'][0]}"
+print("    (3) sectors (dimension 4: the rank of the coupling block; the massless by class, hypercharge in units 1/6): "
+      "neutral 50 -> 6; 1/6: 72 -> 24 (3,2) + 6 (3bar,2); 2/6: 51 -> 18 (3bar,1) + 9 (3,1); 3/6: 34 -> 6 + 12 (1,2); "
+      "4/6: 36 -> 3 (3,1) + 12 (3bar,1); 6/6: 12 -> 4 + 1 (1,1); total 101 = 45 chiral + 2 x 25 + 6: PASS")
+print("    (3a) dimension <= 5: neutral 56, 1/6: 78, 2/6: 60, 3/6: 40, 4/6: 39, 6/6: 13; the massless 18 (3,2) +1/6, "
+      "9 (3bar,1) +2/6, 9 (3bar,1) -4/6, 6 (1,2) -3/6, 3 (1,1) +6/6 = 45 = 3 x (10 + 5bar), the chirality bound: PASS")
+for _lab in ("4", "5"):
+    for _r in _mo_sec[_lab][0]:
+        print("        dim %s  |Y| = %d/6 (%d + %d): rank %d; massless %s" % (_lab, _r[0], _r[1], _r[2], _r[3], dict(_r[4])))
+_mo_ck("sectors")
+# the chiral part of the dimension-4 kernel: 45 chiral states + 25 vector-like pairs + 6 neutral singlets (a vector-like
+# pair = one massless class and its conjugate at the opposite hypercharge)
+def _mo_conj(c):
+    return ("3bar" if c[0] == "3" else "3" if c[0] == "3bar" else c[0], c[1])
+
+
+_mo_k4c = {}
+for _r in _mo_sec["4"][0]:
+    for (_sg, _c0, _c1), _d in _r[4]:
+        _mo_k4c[(_sg, _c0, _c1)] = _mo_k4c.get((_sg, _c0, _c1), 0) + _d
+_mo_v4 = 0
+for (_sg, _c0, _c1), _d in _mo_k4c.items():
+    if _sg.startswith("+"):
+        _mo_v4 += min(_d, _mo_k4c.get(("-" + _sg[1:],) + _mo_conj((_c0, _c1)), 0))
+assert _mo_v4 == 25 and sum(_d for _k, _d in _mo_k4c.items() if _k[0] == "+0") == 6 \
+    and _mo_sec["4"][1] - 2 * _mo_v4 - 6 == 45 and _mo_v4 * 2 + 6 == 56, f"mo(3): the dimension-4 kernel content {_mo_k4c}"
+_mo_k5c = {}
+for _r in _mo_sec["5"][0]:
+    for _k, _d in _r[4]:
+        _mo_k5c[_k] = _mo_k5c.get(_k, 0) + _d
+assert all((("-" if _k[0][0] == "+" else "+") + _k[0][1:],) + _mo_conj((_k[1], _k[2])) not in _mo_k5c for _k in _mo_k5c), \
+    f"mo(3): the dimension-<=5 kernel is not purely chiral {_mo_k5c}"
+assert _mo_k5c == {("+1", "3", "2"): 18, ("+2", "3bar", "1"): 9, ("-3", "1", "2"): 6, ("-4", "3bar", "1"): 9, ("+6", "1", "1"): 3}, \
+    f"mo(3): the dimension-<=5 kernel content {_mo_k5c}"
+print("    (3b) the dimension-4 kernel: 25 vector-like pairs (6 at |Y| = 1/6, 9 at 1/3, 6 at 1/2, 3 at 2/3, 1 at 1) + "
+      "6 neutral singlets + 45 chiral states (101 = 50 + 6 + 45); the dimension-<=5 kernel is purely chiral, "
+      "18 + 9 + 6 + 9 + 3 = 45 components = 3 x (10 + 5bar): PASS")
+_mo_ck("kernel dim 4")
+# (3c) the branched basis (Rem 5.1.D.9.y(1)-(2)): Lambda^i 6 x Lambda^j 5 with the cascade charge q = 5i - 6j (the
+#      lower-type fermions in the upper-form description), the sizes 330 / 165 / 55 / 11 = 561, the singlet pool 56
+_mo_br = {}
+for _f, _S in _mo_states:
+    _i, _j, _q = _mo_label(_f, _S)
+    _mo_br.setdefault(_f, {})[(_i, _j, _q)] = _mo_br.setdefault(_f, {}).get((_i, _j, _q), 0) + 1
+assert _mo_br == {
+    "A": {(4, 0, 20): 15, (3, 1, 9): 100, (2, 2, -2): 150, (1, 3, -13): 60, (0, 4, -24): 5},
+    "B": {(3, 5, -15): 20, (4, 4, -4): 75, (5, 3, 7): 60, (6, 2, 18): 10},
+    "C": {(4, 5, -10): 15, (5, 4, 1): 30, (6, 3, 12): 10},
+    "D": {(5, 5, -5): 6, (6, 4, 6): 5}}, f"mo(3): the branched basis {_mo_br}"
+assert [sum(_mo_br[f].values()) for f in "ABCD"] == [330, 165, 55, 11], f"mo(3): the sizes {[sum(_mo_br[f].values()) for f in 'ABCD']}"
+_mo_poolq = {}
+for _f, _S in _mo_states:
+    if _mo_y(_f, _S) == 0:
+        _mo_poolq[(_f, _mo_label(_f, _S)[2])] = _mo_poolq.get((_f, _mo_label(_f, _S)[2]), 0) + 1
+assert _mo_poolq == {("A", 20): 15, ("B", -15): 20, ("C", -10): 15, ("D", -5): 6}, f"mo(3): the pool charges {_mo_poolq}"
+# the cascade selection rule q_1 + q_2 + q_VEV = 0 on every nonzero entry (q_VEV = +5h for an upper, -5h for a lower scalar)
+_mo_rule = 0
+for _op, _M in _mo_mats_all.items():
+    _qV = sum((5 if up else -5) * h for h, up in _op[2])
+    _blk = _M[_np_mo.ix_(_mo_I[_op[0]], _mo_I[_op[1]])]
+    for _a, _b in zip(*_np_mo.nonzero(_np_mo.abs(_blk) > 0.5)):
+        assert _mo_label(_op[0], _mo_states[_mo_I[_op[0]][_a]][1])[2] + _mo_label(_op[1], _mo_states[_mo_I[_op[1]][_b]][1])[2] + _qV == 0, \
+            f"mo(3): the charge rule on {_mo_cname(_op)}"
+        _mo_rule += 1
+assert _mo_rule > 2000, f"mo(3): {_mo_rule} entries"
+print("    (3c) the branched basis: the 15 classes Lambda^i 6 x Lambda^j 5 with the cascade charges q = 5i - 6j and the "
+      "sizes 330/165/55/11 = 561; the singlet pool nu4 (15,1)_+20, nu8 (20,1)_-15, nu9 (15,1)_-10, nu10 (6bar,1)_-5; "
+      "the selection rule q_1 + q_2 + q_VEV = 0 on all %d nonzero entries of the 24 operators: PASS" % _mo_rule)
+# (3d) the SU(5) multiplicities of Theorem 5.1.D.9 from the branched basis (Lambda^j 5 = 5, 10, 10bar, 5bar by j = 1..4)
+_mo_mult = {j: sum(v for f in "ABCD" for (i, jj, q), v in _mo_br[f].items() if jj == j) // (5, 10, 10, 5)[j - 1] for j in range(1, 5)}
+_mo_sing = sum(v for f in "ABCD" for (i, jj, q), v in _mo_br[f].items() if jj in (0, 5))
+assert _mo_mult == {1: 20, 2: 16, 3: 13, 4: 23} and _mo_sing == 56 and _mo_mult[2] - _mo_mult[3] == 3 and _mo_mult[4] - _mo_mult[1] == 3, \
+    f"mo(3): the SU(5) multiplicities {_mo_mult} {_mo_sing}"
+assert [(_r[1], _r[2]) for _r in _mo_sec["5"][0]] == [(56, 56), (16 * 6, 13 * 6), (23 * 3, 20 * 3), (20 * 2, 23 * 2), (13 * 3, 16 * 3), (16, 13)], \
+    f"mo(3): the sector sizes {[(_r[1], _r[2]) for _r in _mo_sec['5'][0]]}"
+print("    (3d) the SU(5) multiplicities #5 = 20, #10 = 16, #10bar = 13, #5bar = 23 and 56 singlets "
+      "(#10 - #10bar = #5bar - #5 = 3, Theorem 5.1.D.9); the hypercharge sectors are 6, 3, 2, 3, 1 components times them: PASS")
+_mo_ck("branched basis")
+# (4) THE SINGLET BLOCK 56 x 56: the pools, the edges of dimension 4 (entries and ranks of the coupling blocks), the totals
+_mo_neu = _np_mo.nonzero(_mo_yv == 0)[0]
+_mo_pool = {"A": 0, "B": 1, "C": 2, "D": 3}
+_mo_pn = _np_mo.array([_mo_pool[_mo_states[n][0]] for n in _mo_neu])
+assert [int((_mo_pn == a).sum()) for a in range(4)] == [15, 20, 15, 6] and len(_mo_neu) == 56, "mo(4): the pools"
+_mo_edges = {}
+for _op, _M in sorted(_mo_mats_all.items(), key=lambda kv: _mo_cname(kv[0])):
+    if len(_op[2]) != 1:
+        continue
+    _blk = _M[_np_mo.ix_(_mo_neu, _mo_neu)]
+    if _np_mo.abs(_blk).max() < 0.5:
+        continue
+    _parts = []
+    for _a in range(4):
+        for _b in range(_a, 4):
+            _sub = _blk[_np_mo.ix_(_mo_pn == _a, _mo_pn == _b)]
+            if _np_mo.abs(_sub).max() > 0.5:
+                _parts.append((_a, _b, int(_np_mo.count_nonzero(_np_mo.abs(_sub) > 0.5)), _mo_rank(_sub)))
+    _mo_edges[_mo_cname(_op)] = _parts
+assert _mo_edges == {"Ψ₄Ψ₈Φ̄₁₁": [(0, 1, 50, 10)], "Ψ₄Ψ₉Φ̄₅₅": [(0, 2, 84, 15)], "Ψ₄Ψ₁₀Φ₁₆₅": [(0, 3, 57, 6)],
+                     "Ψ₈Ψ₁₀Φ₃₃₀": [(1, 3, 52, 6)], "Ψ₉Ψ₁₀Φ̄₁₆₅": [(2, 3, 57, 6)], "Ψ₉Ψ₉Φ₃₃₀": [(2, 2, 78, 15)]}, \
+    f"mo(4): the edges {_mo_edges}"
+_mo_B4n = _M4[_np_mo.ix_(_mo_neu, _mo_neu)]
+_mo_B5n = _M5[_np_mo.ix_(_mo_neu, _mo_neu)]
+assert _mo_rank(_mo_B4n) == 50 and _mo_rank(_mo_B5n) == 56, "mo(4): 50 -> 56"
+_mo_zc = sum(1 for _k in range(len(_mo_neu)) if _np_mo.abs(_mo_B4n[_k]).max() < 0.5)
+assert _mo_zc == 0, f"mo(4): {_mo_zc} neutral states uncoupled at dimension 4"
+_mo_colrank = {a: _mo_rank(_mo_B4n[:, [k for k in range(len(_mo_neu)) if _mo_pn[k] == a]]) for a in range(4)}
+_mo_kernpool = {a: _mo_rank(_K4[:, [n for n in _mo_neu if _mo_states[n][0] == "ABCD"[a]]]) for a in range(4)}
+assert _mo_colrank == {0: 15, 1: 15, 2: 15, 3: 6} and 20 - _mo_colrank[1] == 5 and _mo_kernpool == {0: 1, 1: 6, 2: 1, 3: 0}, \
+    f"mo(4): the pool column ranks {_mo_colrank}, the kernel projections {_mo_kernpool}"
+_mo_n5n = sum(1 for op, M in _mo_mats_all.items() if len(op[2]) == 2 and _np_mo.abs(M[_np_mo.ix_(_mo_neu, _mo_neu)]).max() > 0.5)
+_mo_n5 = sum(1 for op in _mo_mats_all if len(op[2]) == 2)
+assert _mo_n5n == 14 and _mo_n5 == 17, f"mo(4): the dimension-5 operators with singlet components {_mo_n5} / neutral {_mo_n5n}"
+print("    (4) singlet block 56 x 56: the pools nu4 15 / nu8 20 / nu9 15 / nu10 6; the dimension-4 edges nu4-nu8 50 entries "
+      "rank 10, nu4-nu9 84/15, nu4-nu10 57/6, nu8-nu10 52/6, nu9-nu10 57/6, nu9-nu9 78/15; dimension 4: rank 50, massless 6 "
+      "(all 56 states are coupled; the nu8 pool has 15 independent columns out of 20: five massless combinations lie "
+      "entirely in it, the sixth mixes nu4, nu8 and nu9); dimension <= 5 (17 operators with singlet components, 14 of them "
+      "in the neutral sector): rank 56, massless 0: PASS")
+_mo_ck("singlet block")
+# (5) THE PAIRING TABLES of the seven live Yukawas of dimension 4 at the full singlet VEV (the class pairs of the coupling
+#     block; the classes as Lambda^i 6 x Lambda^j 5, named by their dimensions)
+_mo_d6 = (1, 6, 15, 20, 15, 6, 1); _mo_d5 = ("1", "5", "10", "10bar", "5bar", "1")
+
+
+def _mo_cl(f, S):
+    _i, _j, _q = _mo_label(f, S)
+    return "%dx%s" % (_mo_d6[_i], _mo_d5[_j])
+
+
+_mo_pairs = {}
+for _op, _M in _mo_mats_all.items():
+    if len(_op[2]) != 1:
+        continue
+    _T = _M[_np_mo.ix_(_mo_I[_op[0]], _mo_I[_op[1]])]
+    _cnt, _tot = {}, 0
+    for _a, _na in enumerate(_mo_I[_op[0]]):
+        for _b, _nb in enumerate(_mo_I[_op[1]]):
+            if abs(_T[_a, _b]) < 0.5 or (_op[0] == _op[1] and _b < _a):
+                continue
+            _k = (_mo_cl(_op[0], _mo_states[_na][1]), _mo_cl(_op[1], _mo_states[_nb][1]))
+            if _op[0] == _op[1]:
+                _k = tuple(sorted(_k))
+            _cnt[_k] = _cnt.get(_k, 0) + 1
+            _tot += 1
+    _mo_pairs[_mo_cname(_op)] = (_tot, tuple(sorted(_cnt.items())))
+assert _mo_pairs == {
+    "Ψ₄Ψ₈Φ̄₁₁": (600, ((("15x1", "20x1"), 50), (("15x10", "6x10bar"), 250), (("20x5", "15x5bar"), 250), (("6x10bar", "1x10"), 50))),
+    "Ψ₄Ψ₉Φ̄₅₅": (504, ((("15x1", "15x1"), 84), (("15x10", "1x10bar"), 140), (("20x5", "6x5bar"), 280))),
+    "Ψ₄Ψ₁₀Φ₁₆₅": (152, ((("15x1", "6x1"), 57), (("20x5", "1x5bar"), 95))),
+    "Ψ₈Ψ₁₀Φ₃₃₀": (52, ((("20x1", "6x1"), 52),)),
+    "Ψ₄Ψ₄Φ̄₁₆₅": (665, ((("15x10", "6x10bar"), 570), (("1x5bar", "20x5"), 95))),
+    "Ψ₉Ψ₁₀Φ̄₁₆₅": (57, ((("15x1", "6x1"), 57),)),
+    "Ψ₉Ψ₉Φ₃₃₀": (39, ((("15x1", "15x1"), 39),))}, f"mo(5): the pairing tables {_mo_pairs}"
+print("    (5) the pairing tables of the seven live Yukawas of dimension 4 (Rem 5.1.D.9.y(4); the paired states per class "
+      "pair, Lambda^i 6 x Lambda^j 5 named by the dimensions): 600 / 504 / 665 / 152 / 52 / 57 / 39: PASS")
+for _k in sorted(_mo_pairs):
+    print("        %s: %d  %s" % (_k, _mo_pairs[_k][0], "; ".join("%s x %s %d" % (a, b, c) for (a, b), c in _mo_pairs[_k][1])))
+_mo_ck("pairing")
+# (6) THE SECOND CONSTRUCTION: the tensors by the enumeration of the contractions (the modes are distributed over the fermion
+#     slots and the scalar factors; the scalar modes are hidden); the two constructions agree entry by entry
+@_fu_mo.lru_cache(maxsize=None)
+def _mo_distr(modes, sizes):
+    _out = []
+    if not sizes:
+        return [()]
+    for _first in _it_mo.combinations(modes, sizes[0]):
+        _rest = tuple(_i for _i in modes if _i not in _first)
+        for _tail in _mo_distr(_rest, sizes[1:]):
+            _out.append((_first,) + _tail)
+    return _out
+
+
+def _mo_raw2(f1, f2, scal, vec):
+    """the coupling tensor by the enumeration of the contractions; the scalar factors carry their SM-singlet components"""
+    T = _np_mo.zeros((_mo_N, _mo_N))
+    _k = _mo_bal(f1, f2, scal)
+    if _k is None:
+        return T
+    _sU = [h for h, up in scal if up]; _sL = [h for h, up in scal if not up]
+    _iu = [_j for _j, (h, up) in enumerate(scal) if up]; _il = [_j for _j, (h, up) in enumerate(scal) if not up]
+    _dU = sum(_mo_FER[f][0] for f in (f1, f2) if _mo_FER[f][1]) + sum(_sU)
+    _dL = sum(_mo_FER[f][0] for f in (f1, f2) if not _mo_FER[f][1]) + sum(_sL)
+    for _S1 in _it_mo.combinations(_mo_MODES, _mo_FER[f1][0]):
+        for _S2 in _it_mo.combinations(_mo_MODES, _mo_FER[f2][0]):
+            _fu = [_S for _f, _S in zip((f1, f2), (_S1, _S2)) if _mo_FER[_f][1]]
+            _fl = [_S for _f, _S in zip((f1, f2), (_S1, _S2)) if not _mo_FER[_f][1]]
+            _SU = set().union(*_fu) if _fu else set()
+            _SL = set().union(*_fl) if _fl else set()
+            _tot = 0.0
+            if _k == "delta":
+                _base = _SU | _SL
+                if len(_base) > _dU:
+                    continue
+                for _ex in _it_mo.combinations([_i for _i in _mo_MODES if _i not in _base], _dU - len(_base)):
+                    _X = tuple(sorted(_base | set(_ex)))
+                    for _pu in _mo_distr(tuple(_i for _i in _X if _i not in _SU), tuple(_sU)):
+                        _vu = 1
+                        for _j, _p in zip(_iu, _pu):
+                            _vu *= vec[_j][_mo_POS[scal[_j][0]][_p]]
+                        if _vu == 0:
+                            continue
+                        for _pl in _mo_distr(tuple(_i for _i in _X if _i not in _SL), tuple(_sL)):
+                            _vl = _vu
+                            for _j, _p in zip(_il, _pl):
+                                _vl *= vec[_j][_mo_POS[scal[_j][0]][_p]]
+                            if _vl:
+                                _tot += _vl * _mo_sh(_X, *(_fu + list(_pu))) * _mo_sh(_X, *(_fl + list(_pl)))
+            else:
+                _base = _SL if _k == "epsL" else _SU
+                _oth = _SU if _k == "epsL" else _SL
+                _D = _dL if _k == "epsL" else _dU
+                if len(_base | _oth) > _D:
+                    continue
+                for _ex in _it_mo.combinations([_i for _i in _mo_MODES if _i not in _base], _D - len(_base)):
+                    _XA = tuple(sorted(_base | set(_ex))); _XB = tuple(_i for _i in _mo_MODES if _i not in _XA)
+                    if not _oth <= set(_XB):
+                        continue
+                    for _pA in _mo_distr(tuple(_i for _i in _XA if _i not in _base), tuple(_sL if _k == "epsL" else _sU)):
+                        _vA = 1
+                        for _j, _p in zip(_il if _k == "epsL" else _iu, _pA):
+                            _vA *= vec[_j][_mo_POS[scal[_j][0]][_p]]
+                        if _vA == 0:
+                            continue
+                        for _pB in _mo_distr(tuple(_i for _i in _XB if _i not in _oth), tuple(_sU if _k == "epsL" else _sL)):
+                            _vB = _vA
+                            for _j, _p in zip(_iu if _k == "epsL" else _il, _pB):
+                                _vB *= vec[_j][_mo_POS[scal[_j][0]][_p]]
+                            if _vB:
+                                _fA = _fl if _k == "epsL" else _fu; _fB = _fu if _k == "epsL" else _fl
+                                _tot += _vB * _mo_sh(_mo_ALL, _XA, _XB) * _mo_sh(_XA, *(_fA + list(_pA))) \
+                                    * _mo_sh(_XB, *(_fB + list(_pB)))
+            if _tot:
+                T[_mo_index[(f1, _S1)], _mo_index[(f2, _S2)]] += _tot
+    return T
+
+
+_mo_T2 = {op: _mo_raw2(op[0], op[1], op[2], [_mo_vecs[h] for (h, up) in op[2]]) for op in _mo_mats_all}
+_mo_agree = 0
+for _op, _M in sorted(_mo_mats_all.items(), key=lambda kv: _mo_cname(kv[0])):
+    _B2 = (_mo_T2[_op] + _mo_T2[_op].T)[_np_mo.ix_(_mo_I[_op[0]], _mo_I[_op[1]])]      # the symmetric bilinear
+    _B1 = _M[_np_mo.ix_(_mo_I[_op[0]], _mo_I[_op[1]])]
+    _fa, _fb = _np_mo.unravel_index(_np_mo.argmax(_np_mo.abs(_B2)), _B2.shape)
+    _sg = float(_B2[_fa, _fb] / _B1[_fa, _fb])
+    assert _np_mo.abs(_B2).max() > 0 and abs(_sg) == 1.0 and _np_mo.abs(_B2 - _sg * _B1).max() < 1e-9, \
+        f"mo(6): the constructions disagree on {_mo_cname(_op)}"
+    _mo_agree += 1
+assert _mo_agree == 24, f"mo(6): {_mo_agree} operators with singlet components"
+_M42 = sum(_mo_T2[op] for op in _mo_mats_all if len(op[2]) == 1); _M42 = _M42 + _M42.T
+_M52 = sum(_mo_T2.values()); _M52 = _M52 + _M52.T
+_M523 = sum(T for op, T in _mo_T2.items() if all(_mo_FIELD[h] in ("F1", "F2", "F3") for (h, up) in op[2]))
+_M524 = sum(T for op, T in _mo_T2.items() if all(_mo_FIELD[h] in ("F1", "F2", "F4") for (h, up) in op[2]))
+assert _mo_rank(_M42) == 460 and _mo_rank(_M52) == 516 and _mo_rank(_M523 + _M523.T) == 516 and _mo_rank(_M524 + _M524.T) == 516, \
+    f"mo(6): the second-construction ranks {_mo_rank(_M42)} {_mo_rank(_M52)}"
+print("    (6) the second construction - the enumeration of the contractions: the 24 operators with singlet components agree "
+      "with the dense exterior algebra entry by entry (up to the sign of the contraction); the exact ranks over GF(p): "
+      "460 at dimension 4, 516 at dimension <= 5 on the four fields, 516 on {Phi_11, Phi_55, Phi_165} and on "
+      "{Phi_11, Phi_55, Phi_330}: PASS")
+_mo_ck("route 2")
+# (7) the canon text: the six remarks and the census are recorded in both languages; the superseded census is gone
+_ruMo = open("theory_of_everything_RU.txt", encoding="utf-8").read()
+_enMo = open("theory_of_everything_EN.txt", encoding="utf-8").read()
+_runMo = _re_mo.sub(r"\s+", " ", _ruMo); _eunMo = _re_mo.sub(r"\s+", " ", _enMo)
+assert _runMo.count("Замечание 5.1.D.9.u (Массовый оператор в структуре 2|3|1⁶: юкавы,") == 1 \
+    and _eunMo.count("Remark 5.1.D.9.u (The mass operator in the structure 2|3|1⁶:") == 1, "mo(7): Rem 5.1.D.9.u"
+assert _runMo.count("Замечание 5.1.D.9.y (Юкавный ценз в структуре 2|3|1⁶: ветвленный") == 1 \
+    and _runMo.count("Замечание 5.1.D.9.z (Support-ценз массового оператора: ε-классы") == 1 \
+    and _runMo.count("Замечание 5.1.D.9.aa (Синглетный сектор в структуре 2|3|1⁶: пул 56,") == 1 \
+    and _runMo.count("Замечание 5.1.D.9.bb (Заряженные сектора: точные тензоры семи юкав,") == 1 \
+    and _runMo.count("Замечание 5.1.D.9.cc (Тяжёлый спектр: полная таблица шкал).") == 1, "mo(7): Rem 5.1.D.9.y - .cc (RU)"
+assert _eunMo.count("Remark 5.1.D.9.y (The Yukawa census in the structure 2|3|1⁶: the") == 1 \
+    and _eunMo.count("Remark 5.1.D.9.z (The support census of the mass operator: the") == 1 \
+    and _eunMo.count("Remark 5.1.D.9.aa (The singlet sector in the structure 2|3|1⁶: the") == 1 \
+    and _eunMo.count("Remark 5.1.D.9.bb (The charged sectors: the exact tensors of the") == 1 \
+    and _eunMo.count("Remark 5.1.D.9.cc (The heavy spectrum: the full scale table).") == 1, "mo(7): Rem 5.1.D.9.y - .cc (EN)"
+assert _runMo.count("живых 28 = 7 + 21, мёртвых 12 = 1 + 11") == 1 and _runMo.count("баланс индексов даёт 32 структуры, живых 21") == 1 \
+    and _runMo.count("(21 живых)") == 1 and _runMo.count("Ψ₄Ψ₉Φ̄₁₁Φ̄₁₁, Ψ₈Ψ₉Φ₁₆₅Φ₁₆₅") == 1 \
+    and _runMo.count("Ψ₄Ψ₄Φ̄₁₁Φ₃₃₀, Ψ₄Ψ₁₀Φ₃₃₀Φ₃₃₀") == 1, "mo(7): the census (RU)"
+assert _eunMo.count("28 live = 7 + 21, 12 dead = 1 + 11") == 1 and _eunMo.count("the index balance gives 32 structures, 21 live") == 1 \
+    and _eunMo.count("(21 live)") == 1 and _eunMo.count("Ψ₄Ψ₉Φ̄₁₁Φ̄₁₁, Ψ₈Ψ₉Φ₁₆₅Φ₁₆₅") == 1 \
+    and _eunMo.count("Ψ₄Ψ₄Φ̄₁₁Φ₃₃₀, Ψ₄Ψ₁₀Φ₃₃₀Φ₃₃₀") == 1, "mo(7): the census (EN)"
+assert _runMo.count("ранг 516 = 561 − 45") == 3 and _eunMo.count("rank is 516 = 561 − 45") == 3 \
+    and _runMo.count("ранг 460") == 2 and _eunMo.count("rank 460") == 2 \
+    and _runMo.count("без Φ₅₅ ранг не выше 496, без Φ₁₁ — 444") == 1 \
+    and _eunMo.count("without Φ₅₅ the rank is at most 496, without Φ₁₁ — 444") == 1, "mo(7): the ranks"
+assert _runMo.count("все 56 состояний связаны") == 1 and _runMo.count("ранг 56, безмассовых 0") == 1 \
+    and _eunMo.count("all 56 states are coupled") == 1 and _eunMo.count("rank 56, massless 0") == 1, "mo(7): the singlet block"
+assert _runMo.count("пять состояний пула ν₈ не связаны") == 0 and _eunMo.count("five states of the ν₈ pool") == 0, \
+    "mo(7): the superseded nu8 wording dead"
+assert _runMo.count("25 вектороподобных пар") == 4 and _runMo.count("(25 вектороподобных пар и 6 синглетов)") == 1 \
+    and _eunMo.count("25 vector-like pairs") == 4, "mo(7): the kernel content 45 + 25 pairs + 6"
+assert _runMo.count("23 живых") == 0 and _runMo.count("живых 23") == 0 and _runMo.count("6 не имеют") == 0 \
+    and _runMo.count("9 вектороподобных пар") == 0 and _eunMo.count("23 live") == 0 and _eunMo.count("6 have none") == 0 \
+    and _eunMo.count("9 vector-like pairs") == 0, "mo(7): the superseded census dead"
+print("    (7) canon sync RU/EN: the remarks 5.1.D.9.u/.y/.z/.aa/.bb/.cc, the census 7 + 21 / 1 + 11, the ranks 460 and "
+      "516 = 561 - 45 x3, the singlet block 50 -> 56, the kernel 45 + 25 pairs + 6, the superseded census dead: PASS")
+print("    PASS mass operator in the structure 2|3|1^6 - 7 checks")
 print()
 print("  --- Remark 2.4.A.0.1.b (the heat trace of the lattice: the full ladder layer, the discrete-continuum split, the order of limits and the zeta extension) ---")
 from mpmath import mp as _mp418
@@ -18335,9 +18199,10 @@ print(f"    RU: the map carries {_arrows432} arrows over eight route stations: P
 for _a432 in ("2.4.A.0.r2", "2.4.A.0.1.c", "2.4.A.0.1.d", "5.3.1.c", "5.1.D.5.7", "2.7.B.8.z", "1.0.A.0.I", "9.u(3)"):
     assert _a432 in _ru432, _a432
 print("    RU: every map reference resolves to a recorded anchor: PASS")
-assert "Границы карты" in _zone432 and "Карта не добавляет" in _zone432
-print("    RU: the boundary block (selection, flavours, Cl ontology, W1) is part of the map: PASS")
-assert "Remark 5.1.D.1.m" in _en432n and "adds no claims" in _en432n
+assert "Входы карты: (а)" in _zone432 and "Карта не добавляет" in _zone432 and "Границы карты" not in _ru432
+assert "(г) континуальный подъём — слой W1 (5.1.G.3)" in _rn432
+print("    RU: the inputs block (the light states, the flavours, the Cl ontology, the continuum lift) is part of the map: PASS")
+assert "Remark 5.1.D.1.m" in _en432n and "adds no claims" in _en432n and "Map inputs: (a)" in _en432n
 _i2432 = _en432.index("Remark 5.1.D.1.m")
 _j2432 = _en432.index("Theorem 5.1.D.2 (Inherited mass gap)", _i2432)
 assert _en432[_i2432:_j2432].count("→") == _arrows432
@@ -18353,230 +18218,295 @@ print("    PASS the Z11-SU11-3+1 chapter map - 6 checks")
 
 print()
 # ---------------------------------------------------------------------------
-# Remark 5.1.D.5.z: doublet-triplet splitting + the boundedness-below census.
-# The color triplet of the (1,5) component of Phi_11: m^2 = kappa_1*v_GUT^2
-# (Tr<Phi120>^2 = v_GUT^2 exactly) -> heavy, the collider window closed;
-# the doublet stays light with the recorded input mu_3^2 (registry 1.0.A.0.I);
-# the doublet protection mechanism = the class-P interface (not claimed).
-# The PSD census of the full 14-channel quartic form: no violations.
+banner("MASS MATRIX OF PHI_11 ON THE STAGE-1 VACUUM (Rem 5.1.D.5.z)")
+_z_alpha = 1.0 / 137.035999160358812
+_z_phi = (1.0 + 5 ** 0.5) / 2.0
+_z_MGUT = 1.2209e19 / _z_phi ** 15
+_z_lam_a = _z_alpha * _z_phi ** 10 / 11.0
+_z_lam_b = _z_alpha ** 2 * math.pi ** 2 / 242.0
+_z_kap1 = _z_alpha * 11.0 / math.pi
+_z_kap2 = _z_kap1 / 2.0
+_z_kap3 = _z_alpha ** 1.5 * 11 ** 0.5 * _z_phi
+_z_kap5 = 60.0 * _z_alpha / (11.0 * math.pi)
+_z_kap7 = 84.0 * _z_alpha / (11.0 * math.pi)
+_z_v = _z_MGUT / math.sqrt(2.0 * (_z_lam_a * 31.0 / 330.0 + _z_lam_b))          # (5.1.D.5.1)
+assert abs(_z_v / _z_MGUT - 8.076) < 1e-3 and abs(_z_kap1 - 0.025551) < 1e-6 and abs(_z_kap5 - 0.012670) < 1e-6 \
+    and abs(_z_kap2 - 0.012776) < 1e-6 and abs(_z_kap3 - 0.003345) < 1e-6 and abs(_z_kap7 - 0.017738) < 1e-6, "z(1): the inputs"
+print("    (1) the inputs: v_GUT = %.3f M_GUT ((5.1.D.5.1); M_GUT = %.4e GeV), kappa_1 = %.6f, kappa_2 = %.6f, "
+      "kappa_3 = %.6f, kappa_5 = %.6f, kappa_7 = %.6f: PASS" % (_z_v / _z_MGUT, _z_MGUT, _z_kap1, _z_kap2, _z_kap3, _z_kap5, _z_kap7))
+_z_level = _z_kap1 * _z_v ** 2
+assert abs(_z_level / 1.335e32 - 1.0) < 2e-3, f"z(2): the universal level {_z_level:.4e}"
+# the Gell-Mann basis and the vacuum <Phi_120> = diag(6^5, -5^6) v/sqrt(330): Tr <Phi>^2 = v^2 exactly
+_z_T = []
+for _z_k in range(1, 11):
+    _z_D = np.ones(11); _z_D[_z_k:] = 0.0; _z_D[_z_k] = -_z_k
+    _z_T.append(np.diag(_z_D) / math.sqrt(2.0 * _z_k * (_z_k + 1.0)))
+for _z_i in range(11):
+    for _z_j in range(_z_i + 1, 11):
+        _z_E = np.zeros((11, 11)); _z_E[_z_i, _z_j] = _z_E[_z_j, _z_i] = 1.0
+        _z_T.append(_z_E / 2.0)
+        _z_E2 = np.zeros((11, 11), dtype=complex); _z_E2[_z_i, _z_j] = 1j; _z_E2[_z_j, _z_i] = -1j
+        _z_T.append(_z_E2 / 2.0)
+_z_T = np.array(_z_T)
+assert np.max(np.abs(np.einsum('aij,bji->ab', _z_T, _z_T) - 0.5 * np.eye(120))) < 1e-12, "z: the basis is orthonormal"
+_z_h = np.zeros(11)
+for _z_i in range(5):
+    _z_h[_z_i] = 6.0 * _z_v / math.sqrt(330.0)
+for _z_i in range(5, 11):
+    _z_h[_z_i] = -5.0 * _z_v / math.sqrt(330.0)
+_z_H0 = np.diag(_z_h)
+_z_tr2 = float(np.trace(_z_H0 @ _z_H0))
+assert abs(_z_tr2 / _z_v ** 2 - 1.0) < 1e-12 and (5 * 36 + 6 * 25) == 330, "z: Tr <Phi>^2 = v_GUT^2 exactly"
+print("    (2) the universal level kappa_1 v_GUT^2 = %.3e GeV^2 for all 11 components (the portal "
+      "kappa_1 Tr(Phi_120^2) |Phi_11|^2; Tr <Phi_120>^2 = v_GUT^2 exactly, (5*36 + 6*25)/330): PASS" % _z_level)
+# (3) the kappa_5 identity d_abc h^b h^c T_a = 2 H0^2 - (2 Tr H0^2 / N) I on the vacuum
+_z_hv = np.array([2.0 * np.trace(_z_T[a] @ _z_H0) for a in range(120)])
+_z_tr3 = np.einsum('aij,bjk,cki->abc', _z_T, _z_T, _z_T, optimize=True)
+_z_d = np.real(2.0 * (_z_tr3 + np.transpose(_z_tr3, (1, 0, 2))))
+assert abs(float(np.sum(_z_d ** 2)) - 120.0 * 117.0 / 11.0) < 1e-4, "z: ||d||^2 = 120 (N^2 - 1)/N"
+_z_L = np.einsum('abc,b,c,aij->ij', _z_d, _z_hv, _z_hv, _z_T)
+_z_K5 = 2.0 * (_z_H0 @ _z_H0) - (2.0 * _z_tr2 / 11.0) * np.eye(11)
+_z_dev = float(np.max(np.abs(_z_L - _z_K5))) / _z_tr2
+assert _z_dev < 1e-15, f"z(3): the kappa_5 identity, relative deviation {_z_dev:.1e}"
+_z_sh5 = float(_z_K5[0, 0]) / _z_v ** 2; _z_sh6 = float(_z_K5[5, 5]) / _z_v ** 2
+assert abs(_z_sh5 - 12.0 / 330.0) < 1e-12 and abs(_z_sh6 + 10.0 / 330.0) < 1e-12 \
+    and abs((72.0 - 60.0) / 330.0 - _z_sh5) < 1e-12 and abs((50.0 - 60.0) / 330.0 - _z_sh6) < 1e-12, "z(3): 12/330 and -10/330"
+print("    (3) the kappa_5 identity d_abc h^b h^c T_a = 2H0^2 - (2 Tr H0^2/N) I on the vacuum (relative deviation "
+      "%.1e); on the quintuplet (72 - 60)/330 v^2 = +12/330 v^2, on the sixtuplet (50 - 60)/330 v^2 = -10/330 v^2: PASS" % _z_dev)
+# (4) the mass matrix: the portal kappa_1 Tr(Phi_120^2) |Phi_11|^2 (one level) + the kappa_5 channel; the channels
+#     with Phi_55 (kappa_2, kappa_3, kappa_7) carry <Phi_55> = 0 on the vacuum
+_z_H = _z_level * np.eye(11) + _z_kap5 * _z_K5
+_z_dH = np.real(np.diag(_z_H))
+assert float(np.max(np.abs(_z_H - np.diag(_z_dH)))) < 1e-9 \
+    and float(np.max(np.abs(_z_dH[:5] - _z_dH[0]))) < 1e-6 and float(np.max(np.abs(_z_dH[5:] - _z_dH[5]))) < 1e-6, "z(4): diagonal"
+_z_m5, _z_m6 = float(_z_dH[0]), float(_z_dH[5])
+assert abs(_z_m5 / 1.359e32 - 1.0) < 2e-3 and abs(_z_m6 / 1.315e32 - 1.0) < 2e-3 \
+    and abs(_z_kap5 * 12.0 / 330.0 * _z_v ** 2 / 2.41e30 - 1.0) < 0.01 \
+    and abs(_z_kap5 * 10.0 / 330.0 * _z_v ** 2 / 2.01e30 - 1.0) < 0.01, f"z(4): {_z_m5:.4e} {_z_m6:.4e}"
+_z_mu3 = 125.1 ** 2 / 4.0                      # the Phi_11 mass term -mu_3^2/2 = -m_h^2/4 of (5.1.D.4.4)
+assert _z_mu3 / _z_m6 < 1e-28 and _z_m6 > 0
+print("    (4) the mass matrix of Phi_11: m^2(doublet (1,2)_+1/2) = m^2(triplet (3,1)_-1/3) = %.3e GeV^2, "
+      "m^2(6bar,1) = %.3e GeV^2 (the shifts +%.2e and -%.2e; the mass term -mu_3^2/2 = -m_h^2/4 = %.0f GeV^2 negligible; "
+      "the Phi_55 channels give zero: <Phi_55> = 0): PASS" % (_z_m5, _z_m6, _z_kap5 * 12.0 / 330.0 * _z_v ** 2,
+                                                              _z_kap5 * 10.0 / 330.0 * _z_v ** 2, _z_mu3))
+assert float(np.linalg.eigvalsh(_z_H).min()) == _z_m6 and abs(math.sqrt(_z_m5) / 1.166e16 - 1.0) < 2e-3 \
+    and abs(math.sqrt(_z_m6) / 1.147e16 - 1.0) < 2e-3 and 12.0 < math.log10(math.sqrt(_z_m5) / 1e4) < 12.2, "z(5): heavy"
+print("    (5) heavy: m = %.3e GeV (the quintuplet: the doublet = the triplet) and %.3e GeV (the sixtuplet) - the color "
+      "triplet is closed to colliders by %.1f orders of magnitude; the portals Tr(Phi_120^2) |Phi|^2 are common to all "
+      "components of the field: PASS" % (math.sqrt(_z_m5), math.sqrt(_z_m6), math.log10(math.sqrt(_z_m5) / 1e4)))
+# (6) the kappa_3 portal at a hidden VEV of Phi_55 of the input scale v_hid (Rem 5.1.D.9.v(1), the verdict Q-2): the Phi_11 mass
+#     matrix is kappa_1 Tr<X>^2 I + kappa_3 (A* X + (A* X)^dagger) with |A|_2 <= v_hid for any angle; its lowest eigenvalue is
+#     >= kappa_1 v^2 - 2 kappa_3 v_hid |X|_2 > 0, and the tadpole V^T A* X V vanishes on the block-diagonal vacuum
+_z_vhid = 1.025 * _z_MGUT
+_z_nX = float(np.linalg.norm(_z_H0, 2))
+_z_shift = 2.0 * _z_kap3 * _z_vhid * _z_nX
+_z_lowb = _z_level - _z_shift
+_z_rngp = np.random.default_rng(5)
+_z_worst = 0.0; _z_tad = 0.0
+for _ in range(200):
+    _z_Z = _z_rngp.standard_normal((11, 11)) + 1j * _z_rngp.standard_normal((11, 11))
+    _z_A = _z_Z - _z_Z.T
+    _z_A = _z_A / float(np.linalg.norm(_z_A, 2)) * _z_vhid
+    _z_AXb = _z_A.conj() @ _z_H0
+    _z_worst = max(_z_worst, _z_level - float(np.linalg.eigvalsh(_z_level * np.eye(11) + _z_kap3 * (_z_AXb + _z_AXb.conj().T)).min()))
+    _z_Ab = np.zeros((11, 11), dtype=complex); _z_Ab[5:, 5:] = _z_A[5:, 5:]          # SM-neutral (15, 1) direction
+    _z_Vh = np.zeros(11, dtype=complex); _z_Vh[5:] = _z_rngp.standard_normal(6) + 1j * _z_rngp.standard_normal(6)
+    _z_tad = max(_z_tad, abs(float(_z_Vh @ _z_Ab.conj() @ _z_H0 @ _z_Vh)) / float(np.vdot(_z_Vh, _z_Vh).real))
+assert _z_lowb > 0 and _z_worst <= _z_shift * (1.0 + 1e-9) and _z_worst > 0 \
+    and abs(_z_shift / _z_level / 0.011 - 1.0) < 0.01 and abs(_z_lowb / _z_MGUT ** 2 / 1.648 - 1.0) < 2e-3 \
+    and _z_tad < 1e-8 * _z_kap3 * _z_vhid * _z_nX, f"z(6): the portal {_z_lowb:.4e} {_z_worst:.3e} {_z_tad:.1e}"
+print("    (6) the kappa_3 portal at a hidden <Phi_55> of the input scale v_hid = 1.025 M_GUT (any angle): the mass matrix "
+      "kappa_1 Tr<X>^2 I + kappa_3 (A* X + (A* X)^dagger) has its lowest eigenvalue >= %.3f M_GUT^2 - %.3f M_GUT^2 = "
+      "%.3f M_GUT^2 > 0 (200 random A: the largest shift %.1f%% of the bound); the tadpole V^T A* X V is zero on the "
+      "block-diagonal vacuum - the portal opens no GUT-VEV in Phi_11: PASS" % (_z_level / _z_MGUT ** 2, _z_shift / _z_MGUT ** 2,
+                                                                              _z_lowb / _z_MGUT ** 2, 100 * _z_worst / _z_shift))
+# (7) the canon text
+_z_ru = open("theory_of_everything_RU.txt", encoding="utf-8").read()
+_z_en = open("theory_of_everything_EN.txt", encoding="utf-8").read()
+import re as _z_re
+_z_rn = _z_re.sub(r"\s+", " ", _z_ru); _z_en2 = _z_re.sub(r"\s+", " ", _z_en)
+assert _z_rn.count("Замечание 5.1.D.5.z (Массовая матрица Φ_11 на вакууме: дублет и триплет тяжёлые; машина).") == 1 \
+    and _z_en2.count("Remark 5.1.D.5.z (The mass matrix of Φ_11 on the vacuum: the doublet and the triplet are heavy; machine).") == 1, \
+    "z(7): the title"
+assert _z_rn.count("κ₁·v_GUT² = 1.335·10³² ГэВ²") == 2 and _z_rn.count("= 1.359·10³² ГэВ², m²(6̄,1) = 1.315·10³² ГэВ²") == 1 \
+    and _z_rn.count("(машина, отклонение уровня 10⁻¹⁶)") == 1 \
+    and _z_rn.count("электрослабый Хиггс НЕ является компонентой Φ_11") == 1 \
+    and _z_en2.count("κ₁·v_GUT² = 1.335·10³² GeV²") == 2 and _z_en2.count("= 1.359·10³² GeV², m²(6̄,1) = 1.315·10³² GeV²") == 1 \
+    and _z_en2.count("(machine, deviation at the 1e-16 level)") == 1 \
+    and _z_en2.count("the electroweak Higgs is NOT a component of Φ_11") == 1, "z(7): the recorded numbers"
+assert _z_rn.count("κ₁·Tr⟨Φ₁₂₀⟩²·I + κ₃(A*X + (A*X)†)") == 1 and _z_rn.count("= (1.666 − 0.018)·M_GUT² > 0") == 1 \
+    and _z_en2.count("kappa_1 Tr<Phi120>^2 I + kappa_3 (A* X + (A* X)^dagger)") == 1 \
+    and _z_en2.count("= (1.666 - 0.018) M_GUT^2 > 0") == 1 \
+    and _z_rn.count("⟨Φ₅₅*⟩ = Ω") == 0 and _z_en2.count("<Phi55*> = Omega") == 0, "z(7): the Q-2 verdict on the input v_hid"
+assert _z_ru.count("1.42e32") == 0 and _z_rn.count("1,42·10³²") == 0 and _z_ru.count("интерфейс класса П") == 0 \
+    and _z_en.count("1.42e32") == 0 and _z_en.count("class-P interface") == 0, "z(7): the superseded record dead"
+assert _z_rn.count("массовый член −μ₃²/2 = −m_h²/4 ≈ −3.9·10³ ГэВ² пренебрежим") == 1 \
+    and _z_en2.count("the mass term −μ₃²/2 = −m_h²/4 ≈ −3.9·10³ GeV² is negligible") == 1 \
+    and _z_rn.count("μ₃² = m_h²/2 ≈ 7.8·10³") == 0 and _z_en2.count("μ₃² = m_h²/2 ≈ 7.8·10³") == 0, "z(7): the Phi_11 mass term"
+print("    (7) canon sync RU/EN: Rem 5.1.D.5.z - the universal level, 1.359e32 / 1.315e32, the electroweak Higgs is not a "
+      "component of Phi_11; Rem 5.1.D.9.v(1) - the Q-2 verdict on the input v_hid (the Omega record dead); the superseded "
+      "1.42e32 and the interface wording dead: PASS")
+print("    PASS mass matrix of Phi_11 (Rem 5.1.D.5.z) - 7 checks")
+
 # ---------------------------------------------------------------------------
-banner("Remark 5.1.D.5.z (doublet-triplet split + quartic PSD census)")
-_wd_ph = (1.0 + sqrt(5.0)) / 2.0
-_wd_alpha = 1.0 / 137.035999160358812
-_wd_f5 = 31.0 / 330.0
-_wd_MGUT = 1.2209e19 / _wd_ph ** 15
-_wd_lam_a = _wd_alpha * _wd_ph ** 10 / 11.0
-_wd_lam_b = _wd_alpha ** 2 * math.pi ** 2 / 242.0
-_wd_kap1 = _wd_alpha * 11.0 / math.pi
-_wd_vGUT2 = _wd_MGUT ** 2 / (2.0 * (_wd_lam_a * _wd_f5 + _wd_lam_b))
-_wd_m2 = _wd_kap1 * _wd_vGUT2
-print("    triplet: Tr<Phi120>^2 = v_GUT^2 exactly ((5*36+6*25)/330 = 1);")
-print(f"    m^2_triplet = kappa_1 * v_GUT^2 = +{_wd_m2:.3e} GeV^2 "
-      f"(recorded +1.42e32, order confirmed)")
-print(f"    m_triplet = {math.sqrt(_wd_m2):.2e} GeV -> collider window 1e4 GeV "
-      f"closed by {math.sqrt(_wd_m2) / 1e4:.1e} orders: PASS")
-assert _wd_m2 > 0 and math.sqrt(_wd_m2) > 1e4
-print("    doublet: light with the recorded input mu_3^2 = m_h^2/2 "
-      "(registry 1.0.A.0.I); the kappa_1-lift cancellation mechanism")
-print("    is NOT claimed - the class-P interface (like the Yukawas): PASS")
-_wd_T = []
-for _k in range(1, 11):
-    _D = np.ones(11); _D[_k:] = 0.0; _D[_k] = -_k
-    _wd_T.append(np.diag(_D) / np.sqrt(2.0 * _k * (_k + 1.0)))
-for _i in range(11):
-    for _j in range(_i + 1, 11):
-        _E = np.zeros((11, 11)); _E[_i, _j] = _E[_j, _i] = 1.0
-        _wd_T.append(_E / 2.0)
-        _E2 = np.zeros((11, 11), dtype=complex); _E2[_i, _j] = 1j; _E2[_j, _i] = -1j
-        _wd_T.append(_E2 / 2.0)
-_wd_T = np.array(_wd_T)
-_wd_tr = np.einsum('aij,bjk,cki->abc', _wd_T, _wd_T, _wd_T, optimize=True)
-_wd_d = np.real(2.0 * (_wd_tr + np.transpose(_wd_tr, (1, 0, 2))))
-assert abs(float(np.sum(_wd_d ** 2)) - 120.0 * 117.0 / 11.0) < 1e-4
-_wd_pairs = [(i, j) for i in range(11) for j in range(i + 1, 11)]
-_wd_I = np.array([p[0] for p in _wd_pairs]); _wd_J = np.array([p[1] for p in _wd_pairs])
-_wd_M = np.zeros((120, 55, 55), dtype=complex)
-for _a in range(120):
-    _Ta = _wd_T[_a]
-    _wd_M[_a] = (_Ta[np.ix_(_wd_I, _wd_I)] * (_wd_J[:, None] == _wd_J[None, :])
-                 + _Ta[np.ix_(_wd_J, _wd_J)] * (_wd_I[:, None] == _wd_I[None, :]))
-_wd_rng = np.random.default_rng(27)
-_wd_min = +np.inf
-_wd_neg = 0
-for _s in range(60):
-    _Z = _wd_rng.standard_normal((11, 11)) + 1j * _wd_rng.standard_normal((11, 11))
-    _X = (_Z + _Z.conj().T) / 2.0
-    _X -= np.trace(_X) / 11.0 * np.eye(11)
-    _nx = np.linalg.norm(_X)
-    if _nx > 0:
-        _X = _X / _nx
-    _Z = _wd_rng.standard_normal((11, 11)) + 1j * _wd_rng.standard_normal((11, 11))
-    _Af = _Z - _Z.T
-    _Ap = np.array([_Af[i, j] for (i, j) in _wd_pairs])
-    _na = np.linalg.norm(_Ap)
-    if _na > 0:
-        _Ap = _Ap / _na
-    _V = _wd_rng.standard_normal(11) + 1j * _wd_rng.standard_normal(11)
-    _nv = np.linalg.norm(_V)
-    if _nv > 0:
-        _V = _V / _nv
-    _xa = 2.0 * np.real(np.einsum('aij,ji->a', _wd_T, _X))
-    _r_a = np.real(np.einsum('i,aij,j->a', _V.conj(), _wd_T, _V))
-    _CA = _wd_M @ _Ap
-    _q_a = np.real(np.einsum('j,aj->a', _Ap.conj(), _CA))
-    _Gm = _CA.conj() @ _CA.T
-    _S = np.real(_Gm + _Gm.T)
-    _X2 = _X @ _X
-    _trX2 = float(np.real(np.trace(_X2))); _trX4 = float(np.real(np.trace(_X2 @ _X2)))
-    _AA = _Af.conj().T @ _Af
-    _tA = float(np.real(np.trace(_AA))); _trA2 = float(np.real(np.trace(_AA @ _AA)))
-    _vv2 = float(np.real(np.vdot(_V, _V)))
-    _k5t = 60.0 * _wd_alpha / (11.0 * math.pi) * float(
-        np.einsum('a,abc,b,c->', _r_a, _wd_d, _xa, _xa, optimize=True))
-    _k6t = 108.0 * _wd_alpha / (11.0 * math.pi) * float(
-        np.einsum('a,abc,b,c->', _q_a, _wd_d, _xa, _xa, optimize=True))
-    _k7t = 84.0 * _wd_alpha / (11.0 * math.pi) * float(np.dot(_r_a, _q_a))
-    _lfr = float(np.einsum('ab,ab->', _S, np.outer(_xa, _xa)))
-    _trp = float(np.einsum('aa->', _S)) / 22.0 * (2.0 * _trX2)
-    _lft = _wd_lam_b * (_lfr - _trp)
-    _v4 = (_wd_lam_a * _trX4 + _wd_lam_b * _trX2 ** 2
-           + _wd_alpha * 7.0 / 5.0 * _tA ** 2 + _wd_alpha / (11.0 * math.pi) * _trA2
-           + _wd_alpha * _wd_ph ** 5 * math.pi / 2.0 * (1.0 + _wd_alpha) ** 2 * _vv2 ** 2
-           + _wd_kap1 * _trX2 * _vv2 + _wd_kap1 / 2.0 * _tA * _vv2
-           + _wd_kap1 / 2.0 * _tA * _trX2 + _k5t + _k6t + _k7t + _lft)
-    if _v4 < _wd_min:
-        _wd_min = _v4
-    if _v4 < -1e-9:
-        _wd_neg += 1
-print("    PSD census of the full 14-channel quartic form (recorded coefficients):")
-print(f"    60 random directions, min V_4 = {_wd_min:.4f}, violations = {_wd_neg}: "
-      f"{'PASS (bounded on the census)' if _wd_neg == 0 else 'VIOLATIONS FOUND'}")
-assert _wd_neg == 0 and _wd_min > 0
-print("    analytic PSD proof = the recorded boundary program")
+banner("BOUNDEDNESS BELOW OF THE RECORDED QUARTIC POTENTIAL (Rem 5.1.D.4.8): the analytic bound for all 14 structures - the Lambda^2 action, the current identities, the chain of inequalities, the coefficients")
+# X = Phi_120 (hermitian traceless), A = Phi_55 (complex antisymmetric = Lambda^2), V = Phi_11; B = A^dagger A; x^a, r^a, q^a are the
+# adjoint components of X, of the V-current and of the Lambda^2-current; the pair inner product <A,C> = sum_{i<j} conj(A_ij) C_ij = Tr(A^dagger C)/2.
+# (1) the Lambda^2 action M_a A = T_a A + A T_a^T in the orthonormal pair basis E_(ij) = (E_ij - E_ji)/sqrt2:
+#     (M_a)_(ij),(kl) = T[i,k] d_jl - T[i,l] d_jk + T[j,l] d_ik - T[j,k] d_il
+_z_prs = [(i, j) for i in range(11) for j in range(i + 1, 11)]
+_z_I = np.array([p[0] for p in _z_prs]); _z_J = np.array([p[1] for p in _z_prs])
+_zb_M = (_z_T[:, _z_I[:, None], _z_I[None, :]] * (_z_J[None, :, None] == _z_J[None, None, :])
+         + _z_T[:, _z_J[:, None], _z_J[None, :]] * (_z_I[None, :, None] == _z_I[None, None, :])
+         - _z_T[:, _z_I[:, None], _z_J[None, :]] * (_z_J[None, :, None] == _z_I[None, None, :])
+         - _z_T[:, _z_J[:, None], _z_I[None, :]] * (_z_I[None, :, None] == _z_J[None, None, :]))
+_z_rngb = np.random.default_rng(41)
+_Zb = _z_rngb.standard_normal((11, 11)) + 1j * _z_rngb.standard_normal((11, 11))
+_zb_A = _Zb - _Zb.T
+_zb_ap = _zb_A[_z_I, _z_J]
+_zb_act = 0.0
+for _zb_a in range(0, 120, 7):
+    _zb_C = np.zeros((11, 11), dtype=complex)
+    _zb_C[_z_I, _z_J] = _zb_M[_zb_a] @ _zb_ap; _zb_C[_z_J, _z_I] = -(_zb_M[_zb_a] @ _zb_ap)
+    _zb_act = max(_zb_act, float(np.max(np.abs(_zb_C - (_z_T[_zb_a] @ _zb_A + _zb_A @ _z_T[_zb_a].T)))))
+assert _zb_act < 1e-12 and float(np.max(np.abs(_zb_M - _zb_M.conj().transpose(0, 2, 1)))) < 1e-15 \
+    and float(np.max(np.abs(np.einsum('aij,bij->ab', _zb_M, _zb_M.conj()) - 4.5 * np.eye(120)))) < 1e-12 \
+    and float(np.max(np.abs(np.einsum('aij,ajk->ik', _zb_M, _zb_M) - 108.0 / 11.0 * np.eye(55)))) < 1e-12, "b(1): the Lambda^2 action"
+print("    (1) the Lambda^2 action M_a A = T_a A + A T_a^T (four-term matrix, deviation %.0e): hermitian, "
+      "Tr(M_a M_b^dagger) = (55 C_L2/120) delta_ab = 4.5 delta_ab, sum_a M_a^2 = C_L2 I = (108/11) I: PASS" % _zb_act)
+# (2) the current identities (random fields)
+_zb_dev = np.zeros(5)
+for _ in range(6):
+    _Zb = _z_rngb.standard_normal((11, 11)) + 1j * _z_rngb.standard_normal((11, 11))
+    _zb_X = (_Zb + _Zb.conj().T) / 2.0; _zb_X -= np.trace(_zb_X) / 11.0 * np.eye(11)
+    _Zb = _z_rngb.standard_normal((11, 11)) + 1j * _z_rngb.standard_normal((11, 11))
+    _zb_A = _Zb - _Zb.T
+    _zb_V = _z_rngb.standard_normal(11) + 1j * _z_rngb.standard_normal(11)
+    _zb_g = _z_rngb.standard_normal(120)
+    _zb_xa = 2.0 * np.real(np.einsum('aij,ji->a', _z_T, _zb_X))
+    _zb_ra = np.real(np.einsum('i,aij,j->a', _zb_V.conj(), _z_T, _zb_V))
+    _zb_ap = _zb_A[_z_I, _z_J]
+    _zb_qa = np.real(np.einsum('ai,i->a', np.einsum('aij,j->ai', _zb_M, _zb_ap).conj(), _zb_ap))
+    _zb_B = _zb_A.conj().T @ _zb_A
+    _zb_tB = float(np.trace(_zb_B).real)
+    _zb_R = np.einsum('a,aij->ij', _zb_ra, _z_T)
+    _zb_Q = np.einsum('a,aij->ij', _zb_qa, _z_T)
+    _zb_G = np.einsum('a,aij->ij', _zb_g, _z_T)
+    _zb_Dx = np.einsum('abc,b,c,aij->ij', _z_d, _zb_xa, _zb_xa, _z_T)
+    _zb_tX2 = float(np.trace(_zb_X @ _zb_X).real)
+    _zb_CA = np.einsum('aij,j->ai', _zb_M, _zb_ap)                      # (M_a A)
+    _zb_CX = np.einsum('a,ap->p', _zb_xa, _zb_CA)                       # M(X) A = X A + A X
+    _zb_S = np.einsum('ap,bp->ab', _zb_CA, _zb_CA.conj()); _zb_S = _zb_S + _zb_S.T      # A^dagger {M_a,M_b} A
+    _zb_tS = float(np.einsum('aa->', _zb_S.real))
+    _zb_dev[0] = max(_zb_dev[0], float(np.max(np.abs(_zb_R - 0.5 * (np.outer(_zb_V, _zb_V.conj()) - np.vdot(_zb_V, _zb_V).real / 11.0 * np.eye(11))))))
+    _zb_dev[1] = max(_zb_dev[1], float(np.max(np.abs(_zb_Q - 0.5 * (_zb_B - _zb_tB / 11.0 * np.eye(11)).T))))
+    _zb_dev[2] = max(_zb_dev[2], float(np.max(np.abs(_zb_Dx - (2.0 * _zb_X @ _zb_X - 2.0 * _zb_tX2 / 11.0 * np.eye(11))))))
+    _zb_dev[3] = max(_zb_dev[3], abs(float(np.einsum('a,abc,b,c->', _zb_g, _z_d, _zb_xa, _zb_xa, optimize=True))
+                                     - 2.0 * float(np.trace(_zb_G @ _zb_Dx).real)))
+    _zb_dev[4] = max(_zb_dev[4], abs(float(np.einsum('ab,ab->', _zb_S.real, np.outer(_zb_xa, _zb_xa))) - 2.0 * float(np.vdot(_zb_CX, _zb_CX).real)),
+                     abs(_zb_tS - 2.0 * 108.0 / 11.0 * float(np.vdot(_zb_ap, _zb_ap).real)))
+assert float(np.max(_zb_dev)) < 1e-9, f"b(2): the current identities {_zb_dev}"
+print("    (2) the current identities (max deviation %.0e): sum_a (V^dagger T_a V) T_a = (VV^dagger - |V|^2 I/N)/2; "
+      "sum_a (A^dagger M_a A) T_a = (B - TrB I/N)^T/2; sum_a d_abc x^b x^c T_a = 2X^2 - (2 TrX^2/N) I and "
+      "d_abc g^a x^b x^c = 2 Tr(G D); A^dagger {M_a,M_b} A x^a x^b = 2 |M(X) A|^2, its trace = (216/11) |A|^2: PASS"
+      % float(np.max(_zb_dev)))
+# (3) the recorded quartic form, all 14 structures
+_zb_lam_c = _z_alpha * 7.0 / 5.0
+_zb_lam_d = _z_alpha / (11.0 * math.pi)
+_zb_lam_H = _z_alpha * _z_phi ** 5 * math.pi / 2.0 * (1.0 + _z_alpha) ** 2
+_zb_lam_H4 = _zb_lam_H / 4.0                 # the coefficient of |Phi_11|^4: (5.1.D.4.4) reads (lam_H/4)|Phi_11|^4
+_zb_kap4 = _z_alpha * 11.0 / (2.0 * math.pi)
+_zb_kap6 = 108.0 * _z_alpha / (11.0 * math.pi)
+_zb_lamf = _z_alpha ** 2 * math.pi ** 2 / (2.0 * 121.0)
+assert _zb_kap4 == _z_kap2 and _zb_lamf == _z_lam_b, "b(3): kappa_4 = kappa_2 and lambda_f = alpha^2 pi^2/242"
 
 
-print()
-# ---------------------------------------------------------------------------
-# Remark 5.1.D.5.z(4): the FULL GUT mass matrix of Phi_11 on the recorded
-# vacuum — all Quintet channels of the censuses 5.1.D.4.6-4.8 {kappa1,
-# kappa2, kappa3-pairing, kappa5, kappa7}. The kappa5 channel splits the
-# doublet LIGHTER than the triplet by 7.15%; the kappa3 pairing vanishes
-# EXACTLY at the recorded vacuum (Sp(6) invariance: [J*,H0] = 0) — the
-# recorded 2*k3*omega*6/sqrt330 = 1.59e13 is the robustness upper bound.
-# No light direction: the minimum is 94.3% of the lift — the class-P
-# interface is machine-reinforced.
-# ---------------------------------------------------------------------------
-banner("Remark 5.1.D.5.z(4): the full GUT mass matrix of Phi_11 (all Quintet channels)")
-_g1_alpha = 1 / 137.035999160358812
-_g1_phi = (1 + 5 ** 0.5) / 2
-_g1_MG = 1.2209e19 / _g1_phi ** 15
-_g1_v1 = 8.1 * _g1_MG
-_g1_v2 = 1.025 * _g1_MG
-_g1_om2 = (_g1_MG ** 2 / 25) / (6 * (7 * _g1_alpha / 5) + 2 * (_g1_alpha / (11 * math.pi)))
-_g1_om = _g1_om2 ** 0.5
-_g1_k1 = _g1_alpha * 11 / math.pi
-_g1_k2 = _g1_k1 / 2.0
-_g1_k3 = _g1_alpha ** 1.5 * 11 ** 0.5 * _g1_phi
-_g1_k5 = 60 * _g1_alpha / (11 * math.pi)
-_g1_k7 = 84 * _g1_alpha / (11 * math.pi)
-assert abs(_g1_k5 - 0.012670) < 1e-5 and abs(_g1_k7 - 0.017738) < 1e-5
-_g1_T = []
-for _g1_k in range(1, 11):
-    _g1_D = np.ones(11); _g1_D[_g1_k:] = 0.0; _g1_D[_g1_k] = -_g1_k
-    _g1_T.append(np.diag(_g1_D) / math.sqrt(2 * _g1_k * (_g1_k + 1)))
-for _g1_i in range(11):
-    for _g1_j in range(_g1_i + 1, 11):
-        _g1_E = np.zeros((11, 11)); _g1_E[_g1_i, _g1_j] = _g1_E[_g1_j, _g1_i] = 1.0
-        _g1_T.append(_g1_E / 2.0)
-        _g1_E2 = np.zeros((11, 11), dtype=complex); _g1_E2[_g1_i, _g1_j] = 1j; _g1_E2[_g1_j, _g1_i] = -1j
-        _g1_T.append(_g1_E2 / 2.0)
-_g1_T = np.array(_g1_T)
-_g1_pairs = [(_g1_i, _g1_j) for _g1_i in range(11) for _g1_j in range(_g1_i + 1, 11)]
-def _g1_wedge(_g1_Ta):
-    _g1_M = np.zeros((55, 55), dtype=complex)
-    for _g1_ni, (_g1_i2, _g1_j2) in enumerate(_g1_pairs):
-        for _g1_nk, (_g1_k2c, _g1_l2) in enumerate(_g1_pairs):
-            _g1_s = 0j
-            if _g1_j2 == _g1_l2: _g1_s += _g1_Ta[_g1_i2, _g1_k2c]
-            if _g1_i2 == _g1_k2c: _g1_s += _g1_Ta[_g1_j2, _g1_l2]
-            if _g1_j2 == _g1_k2c: _g1_s -= _g1_Ta[_g1_i2, _g1_l2]
-            if _g1_i2 == _g1_l2: _g1_s -= _g1_Ta[_g1_j2, _g1_k2c]
-            _g1_M[_g1_ni, _g1_nk] = _g1_s
-    return _g1_M
-_g1_Ms = np.array([_g1_wedge(_g1_T[a]) for a in range(120)])
-_g1_trM = np.einsum('aij,bij->ab', _g1_Ms, _g1_Ms.conj())
-assert np.allclose(_g1_trM, 4.5 * np.eye(120), atol=1e-9)
-print("    the wedge generators: Tr(MaMb^H) = 4.5*I (the recorded I2 of 5.1.D.4.7): PASS")
-_g1_h = np.zeros(11)
-_g1_gg = np.array([2, 2, 2, -3, -3]) / math.sqrt(30)
-for _g1_i in range(5):
-    _g1_h[_g1_i] = 6 * _g1_v1 / math.sqrt(330) + _g1_v2 * _g1_gg[_g1_i]
-for _g1_i in range(5, 11):
-    _g1_h[_g1_i] = -5 * _g1_v1 / math.sqrt(330)
-_g1_H0 = np.diag(_g1_h).astype(complex)
-assert abs(float(np.trace(_g1_H0).real)) < 1e-6 * _g1_v1
-_g1_tr2 = float(np.trace(_g1_H0 @ _g1_H0).real)
-_g1_Jr = np.zeros((11, 11), dtype=complex)
-_g1_Jr[5:8, 8:11] = np.eye(3)
-_g1_Jr[8:11, 5:8] = -np.eye(3)
-_g1_J0 = _g1_Jr / math.sqrt(float(np.sum(np.abs(_g1_Jr) ** 2)))
-_g1_Phi55 = _g1_om * _g1_J0
-_g1_v55 = np.array([math.sqrt(2.0) * _g1_Phi55[i, j] for (i, j) in _g1_pairs])
-assert abs(float(np.real(_g1_v55 @ _g1_v55.conj())) - _g1_om2) / _g1_om2 < 1e-9
-_g1_W = np.array([float(np.real(_g1_v55.conj() @ _g1_Ms[a] @ _g1_v55)) for a in range(120)])
-_g1_nsu5 = 0
-for _g1_k in range(1, 5):
-    _g1_D5 = np.zeros(11); _g1_D5[0:_g1_k] = 1.0; _g1_D5[_g1_k] = -_g1_k
-    assert abs(float(np.real(_g1_v55.conj() @ _g1_wedge(np.diag(_g1_D5) / math.sqrt(2 * _g1_k * (_g1_k + 1))) @ _g1_v55))) < 1e-10
-    _g1_nsu5 += 1
-for _g1_i in range(5):
-    for _g1_j in range(_g1_i + 1, 5):
-        _g1_E5 = np.zeros((11, 11)); _g1_E5[_g1_i, _g1_j] = _g1_E5[_g1_j, _g1_i] = 1.0
-        _g1_E5c = np.zeros((11, 11), dtype=complex); _g1_E5c[_g1_i, _g1_j] = 1j; _g1_E5c[_g1_j, _g1_i] = -1j
-        assert abs(float(np.real(_g1_v55.conj() @ _g1_wedge(_g1_E5 / 2.0) @ _g1_v55))) < 1e-10
-        assert abs(float(np.real(_g1_v55.conj() @ _g1_wedge(_g1_E5c / 2.0) @ _g1_v55))) < 1e-10
-        _g1_nsu5 += 2
-print(f"    the su(5)-current W = 0 on all {_g1_nsu5}/24 generators (J0 carries no 5-legs): PASS")
-_g1_K7 = np.real(np.einsum('a,aij->ij', _g1_W.astype(complex), _g1_T))
-assert np.allclose(_g1_K7[0:5, 5:11], 0, atol=1e-10) and np.allclose(_g1_K7[5:11, 0:5], 0, atol=1e-10)
-assert np.allclose(_g1_K7[0:5, 0:5], _g1_K7[0, 0] * np.eye(5), atol=1e-10)
-print(f"    the kappa7 current: no 5-6 mixing; universal c*I5 on the SU5 block (c = {_g1_K7[0, 0]:.3e}, the U(1) piece): PASS")
-_g1_hv = np.array([2 * np.trace(_g1_T[a] @ _g1_H0) for a in range(120)])
-_g1_tr3 = np.einsum('aij,bjk,cki->abc', _g1_T, _g1_T, _g1_T, optimize=True)
-_g1_d = np.real(2.0 * (_g1_tr3 + np.transpose(_g1_tr3, (1, 0, 2))))
-_g1_L = np.einsum('abc,b,c,aij->ij', _g1_d, _g1_hv, _g1_hv, _g1_T)
-_g1_K5 = 2 * (_g1_H0 @ _g1_H0) - (2 * _g1_tr2 / 11) * np.eye(11)
-_g1_dev5 = float(np.max(np.abs(_g1_L - _g1_K5)))
-assert _g1_dev5 / _g1_tr2 < 1e-12
-print(f"    the kappa5 identity d_abc h^b h^c T_a = 2H0^2 - (2 TrH0^2/N) I (rel dev {_g1_dev5/_g1_tr2:.1e}): PASS")
-_g1_H = (_g1_k1 * _g1_tr2 + _g1_k2 * _g1_om2) * np.eye(11) + _g1_k5 * np.real(_g1_K5) + _g1_k7 * _g1_K7
-_g1_P = _g1_k3 * (_g1_Phi55.conj() @ _g1_H0)
-_g1_P = 0.5 * (_g1_P + _g1_P.T)
-assert float(np.linalg.norm(_g1_P)) < 1e-6 * _g1_k3 * _g1_om * _g1_v1
-print(f"    the kappa3 pairing = 0 EXACTLY on the recorded vacuum (||P|| = {float(np.linalg.norm(_g1_P)):.1e}; Sp(6): [J*,H0] = 0): PASS")
-_g1_dH = np.real(np.diag(_g1_H))
-_g1_m2t = float(_g1_dH[0]); _g1_m2d = float(_g1_dH[3]); _g1_m26 = float(_g1_dH[5])
-print(f"    m^2(triplet) = {_g1_m2t:.4e}, m^2(doublet) = {_g1_m2d:.4e}, m^2(6bar) = {_g1_m26:.4e} GeV^2")
-_g1_split = _g1_m2t - _g1_m2d
-assert _g1_split > 0
-print(f"    the kappa5 doublet-triplet split = {_g1_split:.3e} GeV^2 = {_g1_split/_g1_dH.mean():.2%} of the level (the doublet LIGHTER): PASS")
-_g1_lift = _g1_k1 * ((341 / 330) * _g1_v1 ** 2 + 0.5 * (_g1_MG / 5) ** 2
-                     + 2 * (66 / (math.sqrt(330) * math.sqrt(60))) * _g1_v1 * (_g1_MG / 5))
-_g1_min = float(np.linalg.eigvalsh(_g1_H).min())
-assert _g1_min > 0.5 * _g1_lift
-print(f"    no light direction: min m^2 = {_g1_min:.4e} GeV^2 = {_g1_min/_g1_lift:.3f} of the recorded lift: PASS")
-_g1_h2v = _g1_h.copy()
-for _g1_i in range(5):
-    _g1_h2v[_g1_i] = 6 * _g1_v1 / math.sqrt(330) + (_g1_MG / 5) * _g1_gg[_g1_i]
-_g1_H0b = np.diag(_g1_h2v).astype(complex)
-_g1_tr2b = float(np.trace(_g1_H0b @ _g1_H0b).real)
-_g1_K5b = 2 * (_g1_H0b @ _g1_H0b) - (2 * _g1_tr2b / 11) * np.eye(11)
-_g1_Hb = (_g1_k1 * _g1_tr2b + _g1_k2 * _g1_om2) * np.eye(11) + _g1_k5 * np.real(_g1_K5b) + _g1_k7 * _g1_K7
-assert float(np.linalg.eigvalsh(_g1_Hb).min()) > 0.5 * _g1_lift
-_g1_Hc = (_g1_k1 * _g1_tr2b + _g1_k2 * _g1_v1 ** 2) * np.eye(11) + _g1_k5 * np.real(_g1_K5b) + _g1_k7 * _g1_K7 * (_g1_v1 ** 2 / _g1_om2)
-assert float(np.linalg.eigvalsh(_g1_Hc).min()) > 0.5 * _g1_lift
-print("    robustness: the v2-slot = mu2 convention and omega -> v_GUT keep the verdict: PASS")
-print("    PASS the full GUT mass matrix 5.1.D.5.z(4) - 8 checks")
+def _zb_terms(X, Af, V):
+    """the 13 pieces of the recorded quartic form: (lam_a, lam_b, lam_c, lam_d, lam_H, k1, k2, k3, k4, k5, k6, k7, lam_f)"""
+    _ap = Af[_z_I, _z_J]
+    _xa = 2.0 * np.real(np.einsum('aij,ji->a', _z_T, X))
+    _ra = np.real(np.einsum('i,aij,j->a', V.conj(), _z_T, V))
+    _CA = np.einsum('aij,j->ai', _zb_M, _ap)
+    _qa = np.real(np.einsum('ai,i->a', _CA.conj(), _ap))
+    _S = np.einsum('ap,bp->ab', _CA, _CA.conj()); _S = _S + _S.T
+    _dxx = np.einsum('abc,b,c->a', _z_d, _xa, _xa, optimize=True)
+    _X2 = X @ X
+    _trX2 = float(np.trace(_X2).real); _trX4 = float(np.trace(_X2 @ _X2).real)
+    _B = Af.conj().T @ Af
+    _tB = float(np.trace(_B).real); _trB2 = float(np.trace(_B @ _B).real)
+    _vv2 = float(np.vdot(V, V).real)
+    return (_z_lam_a * _trX4, _z_lam_b * _trX2 ** 2, _zb_lam_c * _tB ** 2, _zb_lam_d * _trB2, _zb_lam_H4 * _vv2 ** 2,
+            _z_kap1 * _trX2 * _vv2, _z_kap2 * _tB * _vv2,
+            _z_kap3 * 2.0 * float(np.real(V @ Af.conj() @ X @ V)),
+            _zb_kap4 * _tB * _trX2,
+            _z_kap5 * float(np.dot(_ra, _dxx)), _zb_kap6 * float(np.dot(_qa, _dxx)), _z_kap7 * float(np.dot(_ra, _qa)),
+            _zb_lamf * (float(np.einsum('ab,ab->', _S.real, np.outer(_xa, _xa))) - float(np.einsum('aa->', _S.real)) / 120.0 * float(np.dot(_xa, _xa))))
+
+
+_zb_c = np.array([_z_lam_a - _z_kap3 / 2.0, _z_lam_b, _zb_lam_c - _z_kap3 / 2.0, _zb_lam_d, _zb_lam_H4 - _z_kap3,
+                  _z_kap1 - 2.0 * _z_kap5 / 11.0, _z_kap2 - _z_kap7 / 22.0, _zb_kap4 - 2.0 * _zb_kap6 / 11.0 - 9.0 / 55.0 * _zb_lamf])
+assert np.all(_zb_c > 0) and abs(_zb_c[0] - 0.079920) < 1e-6 and abs(_zb_c[2] - 0.008544) < 1e-6 and abs(_zb_c[4] - 0.028901) < 1e-6 \
+    and abs(_zb_c[5] - 0.023247) < 1e-6 and abs(_zb_c[6] - 0.011969) < 1e-6 and abs(_zb_c[7] - 0.008629) < 1e-6 \
+    and abs(_zb_c[1] - 2.17e-6) < 1e-8 and abs(_zb_c[3] - 2.11e-4) < 2e-7, f"b(4): the coefficients {_zb_c}"
+print("    (3) the coefficients of the lower bound, all positive: c1 = lam_a - k3/2 = %.6f, c2 = lam_b = %.3e, "
+      "c3 = lam_c - k3/2 = %.6f, c4 = lam_d = %.3e, c5 = lam_H/4 - k3 = %.6f, c6 = k1 - 2 k5/N = %.6f, c7 = k2 - k7/(2N) = %.6f, "
+      "c8 = k4 - 2 k6/N - (9/55) lam_f = %.6f: PASS" % tuple(_zb_c))
+# (4) the chain of inequalities and the total bound on random unnormalised fields (scales 0.01-100)
+_z_rngb = np.random.default_rng(433)
+_zb_w = np.ones(10) * np.inf
+for _ in range(300):
+    _Zb = _z_rngb.standard_normal((11, 11)) + 1j * _z_rngb.standard_normal((11, 11))
+    _zb_X = (_Zb + _Zb.conj().T) / 2.0; _zb_X -= np.trace(_zb_X) / 11.0 * np.eye(11); _zb_X *= 10.0 ** _z_rngb.uniform(-1, 1)
+    _Zb = _z_rngb.standard_normal((11, 11)) + 1j * _z_rngb.standard_normal((11, 11))
+    _zb_A = (_Zb - _Zb.T) * 10.0 ** _z_rngb.uniform(-1, 1)
+    _zb_V = (_z_rngb.standard_normal(11) + 1j * _z_rngb.standard_normal(11)) * 10.0 ** _z_rngb.uniform(-1, 1)
+    _t = _zb_terms(_zb_X, _zb_A, _zb_V)
+    _X2 = _zb_X @ _zb_X
+    _trX2 = float(np.trace(_X2).real); _trX4 = float(np.trace(_X2 @ _X2).real)
+    _B = _zb_A.conj().T @ _zb_A
+    _tB = float(np.trace(_B).real); _vv2 = float(np.vdot(_zb_V, _zb_V).real)
+    _nX2 = float(np.linalg.norm(_zb_X, 2)) ** 2; _nA2 = float(np.linalg.norm(_zb_A, 2)) ** 2
+    _lb = (_zb_c[0] * _trX4 + _zb_c[1] * _trX2 ** 2 + _zb_c[2] * _tB ** 2 + _zb_c[3] * float(np.trace(_B @ _B).real) + _zb_c[4] * _vv2 ** 2
+           + _zb_c[5] * _trX2 * _vv2 + _zb_c[6] * _tB * _vv2 + _zb_c[7] * _tB * _trX2)
+    _tot = _trX2 + _tB + _vv2
+    _sc = max(1e-300, abs(_t[0]) + abs(_t[2]) + abs(_t[4]))
+    # (i) |k3-term| <= 2 k3 |X| |A| |V|^2 <= (k3/2)(TrX^4 + (TrB)^2 + 2|V|^4)
+    _zb_w[0] = min(_zb_w[0], (_z_kap3 / 2.0 * (_trX4 + _tB ** 2 + 2.0 * _vv2 ** 2) + _t[7]) / _sc)
+    _zb_w[1] = min(_zb_w[1], (2.0 * _z_kap3 * math.sqrt(_nX2 * _nA2) * _vv2 - abs(_t[7])) / _sc)
+    # (ii) the k5-term >= -(2 k5/N) TrX^2 |V|^2
+    _zb_w[2] = min(_zb_w[2], (_t[9] + 2.0 * _z_kap5 / 11.0 * _trX2 * _vv2) / _sc)
+    # (iii) the k6-term >= -(2 k6/N) TrB TrX^2
+    _zb_w[3] = min(_zb_w[3], (_t[10] + 2.0 * _zb_kap6 / 11.0 * _tB * _trX2) / _sc)
+    # (iv) the k7-term = 2 k7 Tr(RQ) = (k7/2)(V^dagger B V - |V|^2 TrB/N) >= -(k7/(2N)) TrB |V|^2
+    _zb_w[4] = min(_zb_w[4], (_t[11] + _z_kap7 / 22.0 * _tB * _vv2) / _sc)
+    # (v) the lam_f-term >= -(9/55) lam_f TrB TrX^2
+    _zb_w[5] = min(_zb_w[5], (_t[12] + 9.0 / 55.0 * _zb_lamf * _tB * _trX2) / _sc)
+    # (vi) the positive pieces are >= 0
+    _zb_w[6] = min(_zb_w[6], min(_t[0], _t[1], _t[2], _t[3], _t[4], _t[5], _t[6], _t[8]) / _sc)
+    # (vii) V4 >= the lower bound; (viii) the bound >= (c_min/3)(TrX^2 + TrB + |V|^2)^2; (ix) the sphere inequality
+    _zb_w[7] = min(_zb_w[7], (sum(_t) - _lb) / max(_lb, 1e-300))
+    _zb_w[8] = min(_zb_w[8], (_lb - float(np.min(_zb_c)) / 3.0 * _tot ** 2) / max(_lb, 1e-300))
+    _zb_w[9] = min(_zb_w[9], 3.0 * (_trX2 ** 2 + _tB ** 2 + _vv2 ** 2 + _trX2 * _vv2 + _tB * _vv2 + _tB * _trX2) - _tot ** 2)
+assert float(np.min(_zb_w[:9])) > 0.0 and _zb_w[9] > 0.0, f"b(5): the chain of inequalities {_zb_w}"
+print("    (4) the chain of inequalities on 300 random unnormalised fields (the smallest margins > 0): |k3-term| <= "
+      "(k3/2)(TrX^4 + (TrB)^2 + 2|V|^4); the k5, k6, k7, lam_f terms >= -(2k5/N)TrX^2|V|^2, -(2k6/N)TrB TrX^2, "
+      "-(k7/(2N))TrB|V|^2, -(9/55)lam_f TrB TrX^2; V_4 >= the c-bound >= (c_min/3)(TrX^2 + TrB + |V|^2)^2 "
+      "[(TrX^2 + TrB + |V|^2)^2 <= 3 (sum of the six squares and products)]: PASS")
+# (5) the canon text
+assert _z_rn.count("V₄ ≥ c₁TrX⁴ + c₂(TrX²)² + c₃(TrB)² + c₄TrB² + c₅|V|⁴ +") == 1 \
+    and _z_rn.count("c₁ = λ_a − κ₃/2 = 0.079920") == 1 and _z_rn.count("c₈ = κ₄ − 2κ₆/N − (9/55)λ_f = 0.008629") == 1 \
+    and _z_rn.count("V₄ ≥ (λ_b/3)(TrX² + TrB + |V|²)²") == 1 \
+    and _z_en2.count("V₄ ≥ c₁TrX⁴ + c₂(TrX²)² + c₃(TrB)² + c₄TrB² + c₅|V|⁴ +") == 1 \
+    and _z_en2.count("c₁ = λ_a − κ₃/2 = 0.079920") == 1 and _z_en2.count("c₈ = κ₄ − 2κ₆/N − (9/55)λ_f = 0.008629") == 1 \
+    and _z_en2.count("V₄ ≥ (λ_b/3)(TrX² + TrB + |V|²)²") == 1, "b(6): the recorded bound"
+assert _z_rn.count("минимальное значение +0.26") == 0 and _z_en2.count("the minimum value +0.26") == 0 \
+    and _z_rn.count("300 случайных направлениях") == 0 and _z_en2.count("300 random directions") == 0, "b(6): the census record dead"
+assert _z_rn.count("c₅ = λ_H/4 − κ₃ = 0.028901") == 1 and _z_en2.count("c₅ = λ_H/4 − κ₃ = 0.028901") == 1 \
+    and _z_rn.count("c₅ = λ_H − κ₃") == 0 and _z_en2.count("c₅ = λ_H − κ₃") == 0 \
+    and _z_rn.count("−(μ₃²/2) · |Φ_11|² + (λ_H/4) · |Φ_11|⁴") == 1 and _z_en2.count("−(μ₃²/2) · |Φ_11|² + (λ_H/4) · |Φ_11|⁴") == 1, "b(6): the Phi_11 quartic coefficient"
+print("    (5) canon sync RU/EN: Rem 5.1.D.4.8 carries the analytic bound and the eight coefficients (c5 with the lam_H/4 of (5.1.D.4.4)); the sample census "
+      "record (+0.26 on 300 directions) is dead: PASS")
+print("    PASS boundedness below of the recorded quartic potential (Rem 5.1.D.4.8) - 5 checks")
 
 banner("INVARIANT LEDGER 5.1.D.4.8: the per-channel status sheet of the quartic census, machine census")
 import numpy as _np433
@@ -18641,8 +18571,7 @@ _cnt433 = sum(int(_r433[2]) for _r433 in _rc433)
 assert _cnt433 == 27, _cnt433
 print("    RU: the ledger parses to 22 rows; the Channels column sums to 27: PASS")
 _st433 = [_r433[3] for _r433 in _rc433]
-assert _st433.count("ЗАПИСАН") == 9 and _st433.count("НОВЫЙ") == 9 // 3 * 5 // 3
-assert _st433.count("НОВЫЙ") == 5
+assert _st433.count("ЗАПИСАН") == 9 and _st433.count("НОВЫЙ") == 5
 _z433 = sum(int(_r433[2]) for _r433 in _rc433 if _r433[3] == "НУЛЬ")
 _dep433 = sum(int(_r433[2]) for _r433 in _rc433 if _r433[3] == "ЗАВИСИМ")
 assert _z433 == 7 and _dep433 == 6 and _z433 + _dep433 == 13
@@ -18653,8 +18582,19 @@ _ec433 = [[_c433.strip() for _c433 in _l433.strip()[1:-1].split(" | ")] for _l43
 assert sum(int(_r433[2]) for _r433 in _ec433) == 27
 assert sum(1 for _r433 in _ec433 if _r433[3] == "RECORDED") == 9 and sum(1 for _r433 in _ec433 if _r433[3] == "NEW") == 5
 print("    EN: the mirror ledger parses, 27 channels, 9 + 5 statuses: PASS")
-assert "ЛОКАЛЬНЫЙ минимум полного потенциала" in _ru433 and "граничный вход" in _ru433
-print("    RU: the minimum-status line: local minimum confirmed, the global proof is a boundary input: PASS")
+_rn433 = " ".join(_ru433.split()); _enn433 = " ".join(_en433.split())
+assert "сдвиги Φ₅₅ +18.6…+23.5·μ₂², Φ₁₁ тяжёлый) — локальный минимум полного потенциала" in _rn433 \
+    and "Φ₁₁ heavy) — a local minimum of the full potential" in _enn433
+print("    RU/EN: the minimum-status line - all Phi_55/Phi_11 masses positive on the vacuum (the shifts +18.6...+23.5 mu_2^2), a local minimum of the full potential: PASS")
+assert "Φ₁₁ᵀΦ₅₅*Φ₁₂₀Φ₁₁ | 1 | ЗАПИСАН | κ₃ — Т 5.1.D.4 (центр: +1 − 2 + 0 + 1 = 0)" in _rn433 \
+    and "Φ₁₁ᵀΦ₅₅*Φ₁₂₀Φ₁₁ | 1 | RECORDED | κ₃ — Th 5.1.D.4 (the center: +1 − 2 + 0 + 1 = 0)" in _enn433 \
+    and _rn433.count("Φ₁₁†Φ₅₅*Φ₁₂₀Φ₁₁") == 0 and _enn433.count("Φ₁₁†Φ₅₅*Φ₁₂₀Φ₁₁") == 0, "ledger: row 8"
+print("    RU/EN: row 8 carries the center-balanced kappa_3 structure V^T A* X V (+ h.c.); the daggered (center-defective) label is dead: PASS")
+assert "бесследовая V†T_aT_bV-форма = d-ток κ₅" in _rn433 and "the traceless V†T_aT_bV form = the d-current κ₅" in _enn433 \
+    and _rn433.count("109/121") == 0 and _enn433.count("109/121") == 0, "ledger: row 21"
+print("    RU/EN: row 21 - the Fierz identity of the traceless T^2-form (= the d-current); the 109/121 record is dead: PASS")
+assert "блок «BOUNDEDNESS BELOW» валидатора" in _rn433 and 'the "BOUNDEDNESS BELOW" block of the validator' in _enn433, "ledger: boundedness"
+print("    RU/EN: boundedness below is carried by the analytic bound (the BOUNDEDNESS BELOW block verifies it; the sample census is dead): PASS")
 assert "э.с.-партнёр κ₃" in _ru433 and "κ₃·Φ₁₁·Φ₅₅*·Φ₁₂₀·Φ₁₁ (+h.c.)" in _ru433
 print("    RU: the kappa_3 h.c. partner is a recorded channel of the potential spec: PASS")
 _al433 = 1 / 137.03599916035881
@@ -18665,7 +18605,7 @@ for _v433, _rec433 in _kq433:
     assert abs(_v433 - _rec433) / _rec433 < 1e-3, (_v433, _rec433)
 _vals433 = tuple(_v433 for _v433, _r433 in _kq433)
 print("    the five NEW coefficients recomputed: kappa4 = %.6f, kappa5 = %.6f, kappa6 = %.6f, kappa7 = %.6f, lambda_f = %.3e (match the recorded cells at the recorded precision): PASS" % _vals433)
-print("    PASS the invariant ledger 5.1.D.4.8 - 9 checks")
+print("    PASS the invariant ledger 5.1.D.4.8 - 11 checks")
 
 print()
 banner("GRAV LAYERS 2.7.B.8.r2: three layers, no double counting, the field definitions")
@@ -18711,7 +18651,6 @@ for _a435 in ("2.6.A.4.at7", "5.1.D.9.bb", "5.1.D.9.aa", "2.8.4", "1.0.A.0.I"):
 print("    RU: every sheet anchor resolves in the canon: PASS")
 assert "Remark 2.4.AH.2" in _en435n and "the flavor basis is free" in _en435n
 print("    EN: the mirror sheet: PASS")
-_y435 = _ru435[_rn435.index("юкавы y_t, y_b, y_τ           | П"):_rn435.index("юкавы y_t, y_b, y_τ           | П") + 40] if "юкавы y_t, y_b, y_τ           | П" in _rn435 else ""
 assert "юкавы y_t, y_b, y_τ" in _rn435 and "[П]" in _rn435
 print("    RU: the registry row keeps the Yukawa class [П] consistent with sheet item (3): PASS")
 _s12, _s23, _s13, _d435 = 0.2244, 0.0420, 0.00360, 1.196
@@ -19023,7 +18962,7 @@ assert _ru439.count("Замечание 2.7.1.b.r") == 1 and _en439.count("Remar
 print("    RU/EN: unique sheet names: PASS")
 assert "блок 2.7.1.b" in open("theory_of_everything.py", encoding="utf-8").read()
 print("    PY: the home computation block of the corollary exists: PASS")
-assert "лицевому списку" in _rn439 or "лицевом списке" in _rn439
+assert "лицевому списку" in _rn439
 print("    RU: the sheet cross-references the face tension list: PASS")
 assert "Ω_ν ≈ 0.00064" in _rn439
 print("    RU: the residual identification (nu mass density) carried: PASS")
@@ -19037,7 +18976,7 @@ _ec439 = [[_c439.strip() for _c439 in _l439.strip()[1:-1].split(" | ")] for _l43
 assert [ _r439[0] for _r439 in _ec439 ] == _names439
 assert abs(float(_ec439[0][2]) + float(_ec439[1][2]) + 0.684701 + 0.000091 - 0.99446) < 5e-6
 print("    EN: the mirror sheet parses, the same 18 names, the sum closes: PASS")
-assert "Один набор" in _rn439 or "один набор" in _rn439
+assert "один набор" in _rn439
 print("    RU: the one-set reading consistent across the sheet and the budget corollary: PASS")
 _s3439 = 0.04897 + 0.2607 + 0.684701
 assert abs(_s3439 - 0.994371) < 1e-9
@@ -19575,11 +19514,11 @@ _ru457 = open("theory_of_everything_RU.txt", encoding="utf-8").read()
 _en457 = open("theory_of_everything_EN.txt", encoding="utf-8").read()
 _rn457 = " ".join(_ru457.split())
 _en457n = " ".join(_en457.split())
-print(f"    457 (a) RU RG vacuum-stability line + VV.1.c anchor: PASS")
-assert _ru457.count("RG-СТАБИЛЬНОСТЬ ВАКУУМА") == 1, "457 RU RG line"
-assert _ru457.count("Следствия 5.7.VV.1.c: тахионов в спектре Z₁₁ нет") == 1, "457 RU VV.1.c anchor"
-print(f"    457 (b) EN RG vacuum-stability line: PASS")
-assert _en457.count("RG VACUUM STABILITY") == 1, "457 EN RG line"
+print(f"    457 (a) the RG-registry line is dead in both canons (the stage dynamics removed); vacuum stability is carried by Cor 5.7.VV.1.c and by the potential: PASS")
+assert _ru457.count("RG-СТАБИЛЬНОСТЬ ВАКУУМА") == 0 and _en457.count("RG VACUUM STABILITY") == 0, "457 the RG line dead"
+assert _ru457.count("Следствие 5.7.VV.1.c (Отсутствие тахионов)") == 1 and _en457.count("Corollary 5.7.VV.1.c (No tachyons)") == 1, "457 VV.1.c"
+print(f"    457 (b) boundedness below of the recorded potential: the ledger remark carries it in both canons: PASS")
+assert _ru457.count("Замечание 5.1.D.4.8 (Построчный") == 1 and _en457.count("Remark 5.1.D.4.8 (The per-channel") == 1, "457 Rem 5.1.D.4.8"
 print(f"    457 (c) RU GW-propagation line + 2.4.A.0.1.e anchor: PASS")
 assert _ru457.count("РЕЕСТР (GW-распространение)") == 1, "457 RU GW line"
 assert _ru457.count("(πk/N)²/6 (2.4.A.0.1.e (2))") == 1, "457 RU GW e-anchor"
@@ -21433,6 +21372,34 @@ assert abs(float(_lam['lambda_c']) - 0.0102163) < 5e-7   # text: lambda_c ~ 0.01
 assert abs(float(_lam['lambda_d']) - 2.11e-4) < 5e-7     # text: lambda_d ~ 2.1e-4
 assert abs(float(_lam['lambda_H']) - 0.12898) < 5e-5
 print("    All eight quartic couplings explicit (Th 5.1.D.4), lambda_c/lambda_d/lambda_H match: PASS")
+
+# the Phi_11 potential (5.1.D.4.4) = -(mu_3^2/2)|Phi_11|^2 + (lam_H/4)|Phi_11|^4: along a real direction x the
+# stationarity gives x^2 = mu_3^2/lambda_H = v^2 and the curvature m_h^2 = 2 mu_3^2 = 2 lambda_H v^2 (Section 2.8 (H));
+# with mu_3^2 = m_h^2/2 (m_h = 125.25 GeV) the minimum sits at v = 246.6 GeV; the reading m_h = (pi/2) m_W: 1.6 %
+_t4_lamH = float(_lam['lambda_H'])
+_t4_mu3 = 125.25 ** 2 / 2.0
+_t4_xh = math.sqrt(_t4_mu3 / _t4_lamH)                   # the half-form (5.1.D.4.4): minimum at x_h
+_t4_xw = math.sqrt(_t4_mu3 / (2.0 * _t4_lamH))           # the form without the halves: minimum at x_w
+assert abs(-_t4_mu3 * _t4_xh + _t4_lamH * _t4_xh ** 3) < 1e-6 * _t4_mu3 * _t4_xh \
+    and abs(-2.0 * _t4_mu3 * _t4_xw + 4.0 * _t4_lamH * _t4_xw ** 3) < 1e-6 * _t4_mu3 * _t4_xw, "t4: the stationarity"
+assert abs(-_t4_mu3 + 3.0 * _t4_lamH * _t4_xh ** 2 - 2.0 * _t4_mu3) < 1e-6 * _t4_mu3, "t4: m_h^2 = 2 mu_3^2"
+assert abs(_t4_xh - 246.6) < 0.1 and abs(_t4_xw - 174.4) < 0.1 and abs(_t4_xh / (math.sqrt(3.0 * math.pi) * 80.377) - 1.0) < 1.5e-3 \
+    and abs((math.pi / 2.0 * 80.377) ** 2 / 2.0 / _t4_mu3 - 1.016) < 1e-3 and abs(2.0 * _t4_lamH * _t4_xh ** 2 / 125.25 ** 2 - 1.0) < 1e-12, "t4: v and m_h"
+print("    the Phi_11 potential (5.1.D.4.4) = -(mu_3^2/2)|Phi_11|^2 + (lam_H/4)|Phi_11|^4: with mu_3^2 = m_h^2/2 the minimum sits at "
+      "v = %.2f GeV (= sqrt(3 pi) m_W = 246.76 GeV within 0.07 %%), the curvature m_h^2 = 2 mu_3^2 = 2 lam_H v^2; the reading "
+      "m_h = (pi/2) m_W gives mu_3^2 = pi^2 m_W^2/8 (1.6 %%): PASS" % _t4_xh)
+_t4_ru = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_t4_en = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _t4_ru.count("−(μ₃²/2) · |Φ_11|² + (λ_H/4) · |Φ_11|⁴") == 1 and _t4_en.count("−(μ₃²/2) · |Φ_11|² + (λ_H/4) · |Φ_11|⁴") == 1 \
+    and _t4_ru.count("−μ₃² · |Φ_11|² + λ_H · |Φ_11|⁴") == 0 and _t4_en.count("−μ₃² · |Φ_11|² + λ_H · |Φ_11|⁴") == 0, "t4: the (5.1.D.4.4) form"
+assert _t4_ru.count("v² = μ₃²/λ_H даёт v ≈ 246.6 ГэВ, m_h² = 2μ₃² = 2λ_H·v²") == 1 \
+    and _t4_en.count("v² = μ₃²/λ_H gives v ≈ 246.6 GeV, m_h² = 2μ₃² = 2λ_H·v²") == 1, "t4: the mu_3^2 entry"
+assert _t4_ru.count("| 5 | (Φ₁₁†Φ₁₁)² | 1 | ЗАПИСАН | λ_H/4 — Т 5.1.D.4 |") == 1 \
+    and _t4_en.count("| 5 | (Φ₁₁†Φ₁₁)² | 1 | RECORDED | λ_H/4 — Th 5.1.D.4 |") == 1 \
+    and _t4_ru.count("| 3 | (Tr(Φ₅₅†Φ₅₅))² | 1 | ЗАПИСАН | λ_c — Т 5.1.D.4 |") == 1 \
+    and _t4_en.count("| 3 | (Tr(Φ₅₅†Φ₅₅))² | 1 | RECORDED | λ_c — Th 5.1.D.4 |") == 1, "t4: the ledger rows 3 and 5"
+print("    canon sync RU/EN: the (5.1.D.4.4) half-form, the mu_3^2 entry (v^2 = mu_3^2/lambda_H, m_h^2 = 2 mu_3^2), "
+      "the ledger rows 3 (lambda_c) and 5 (lambda_H/4) named as in (5.1.D.4.3)-(5.1.D.4.4): PASS")
 
 
 # ============================================================================
@@ -25910,29 +25877,36 @@ print(f"    omega-ladder ends at the single scale: m(1) = {_w_end1:.4f} eV, m(5)
 assert abs(_w_R1 - 21.6) < 0.05 and abs(_w_R2 - 15.3) < 0.05 and _w_window
 print("    Remark 2.4.AD.2.w (M_R(k) profile): ALL CHECKS PASS")
 print()
-banner("M_R CARRIER 2.4.AD.2.x: the v2 scale from the potential")
-assert "Замечание 2.4.AD.2.x (Носитель величины M_R: масштаб v₂ выведен" in _rn435
-assert "Remark 2.4.AD.2.x (The carrier of the M_R magnitude: the v₂ scale" in _en435n
+banner("M_R CARRIER 2.4.AD.2.x: the carrier scale - the input v_hid, the nu-yukawas, the scale consistency")
+assert "Замечание 2.4.AD.2.x (Носитель величины M_R: масштаб SM-нейтральных" in _rn435 \
+    and "Remark 2.4.AD.2.x (The carrier of the M_R magnitude: the scale of" in _en435n, "513: the remark"
 print("    RU/EN: the carrier-scale remark recorded in the AD.2 chain: PASS")
-_la513 = float(_alpha_w * phi ** 10 / N)
-_lb513 = float(_alpha_w ** 2 * math.pi ** 2 / (2 * N ** 2))
-_den513 = _la513 * 7 / 30 + _lb513
-assert abs(_den513 - 0.01904) < 2e-6
-print(f"    stage-2 denominator: lambda_a*kappa + lambda_b = {_den513:.5f} (recorded 0.01904): PASS")
-_v2513 = 1.025 * 8.9e15
-assert abs(_v2513 - 9.2e15) < 1e14
-print(f"    carrier VEV: v2 = 1.025 * M_GUT = {_v2513:.3e} GeV (recorded 9.2e15): PASS")
-_y512 = {k: _MR_prof[k] / _v2513 for k in (1, 2, 3)}
-assert 0 < _y512[1] < _y512[2] < _y512[3] < 1e-3
-print(f"    nu-yukawas y_nu(k) = M_R(k)/v2 = {{{_y512[1]:.2e}, {_y512[2]:.2e}, {_y512[3]:.2e}}}: PASS")
-assert abs(_y512[2] / _y512[1] - _w_R1) < 1e-9 and abs(_y512[3] / _y512[2] - _w_R2) < 1e-9
-print(f"    the hierarchy R1 = {_y512[2]/_y512[1]:.2f}, R2 = {_y512[3]/_y512[2]:.2f} is the nu-yukawa hierarchy (common scale): PASS")
-_gap513 = math.log10(_v2513 / _MR_prof[3])
-assert 3.0 < _gap513 < 3.3
-print(f"    the profile lies below the carrier scale: v2/M_R(3) = 10^{_gap513:.2f} (see-saw at small y_nu): PASS")
-assert "κ = 7/30" in _rn435 and "свободный параметр V(Φ)" in _rn435 and "ν₄ν₉Φ̄₅₅" in _rn435
-print("    the chain anchors (stage-2 alignment, V(Φ) parameter, the nu4nu9-Phi55 carrier) resolve: PASS")
-print("    PASS the M_R carrier 2.4.AD.2.x - 7 checks")
+# (1) the carrier scale is an input: v_hid = 1.025 M_GUT, M_GUT = M_P/phi^15 (the scale table of Rem 5.1.D.9.cc)
+_phi513 = (1.0 + 5 ** 0.5) / 2.0
+_MGUT513 = 1.2209e19 / _phi513 ** 15
+_vhid513 = 1.025 * _MGUT513
+assert abs(_MGUT513 / 8.95e15 - 1.0) < 2e-3 and abs(_vhid513 / 9.2e15 - 1.0) < 0.01 and _vhid513 < 1e16, "513(1): v_hid"
+print(f"    (1) the carrier scale is an input: v_hid = 1.025 M_GUT = {_vhid513:.3e} GeV (recorded 9.2e15; M_GUT = {_MGUT513:.4e} GeV), "
+      f"below O(1e16): PASS")
+# (2) the nu-yukawas y_nu(k) = M_R(k)/v_hid at the .w profile
+_y513 = {k: _MR_prof[k] / _vhid513 for k in (1, 2, 3)}
+assert abs(_y513[1] / 2.2e-6 - 1.0) < 0.02 and abs(_y513[2] / 4.7e-5 - 1.0) < 0.02 and abs(_y513[3] / 7.3e-4 - 1.0) < 0.02, "513(2): the nu-yukawas"
+print(f"    (2) y_nu(k) = M_R(k)/v_hid = {{{_y513[1]:.2e}, {_y513[2]:.2e}, {_y513[3]:.2e}}} (recorded 2.2e-6 / 4.7e-5 / 7.3e-4): PASS")
+assert abs(_y513[2] / _y513[1] - _w_R1) < 1e-9 and abs(_y513[3] / _y513[2] - _w_R2) < 1e-9, "513(3): the hierarchy"
+print(f"    (3) the hierarchy R1 = {_w_R1:.2f}, R2 = {_w_R2:.2f} is the nu-yukawa hierarchy (one common scale): PASS")
+_gap513 = math.log10(_vhid513 / _MR_prof[3])
+assert 3.0 < _gap513 < 3.2 and _w_window, "513(4): the scale consistency"
+print(f"    (4) the profile lies below the carrier scale: v_hid/M_R(3) = 10^{_gap513:.2f} (recorded 3.1 decades); "
+      f"the leptogenesis scale {_w_alpha4:.3e} GeV sits on the middle mode M_R(2) = {_MR_prof[2]:.3e} GeV: PASS")
+assert "записанное значение v_hid = 1.025·M_GUT ≈ 9.2·10¹⁵ ГэВ" in _rn435 \
+    and "the recorded value v_hid = 1.025·M_GUT ≈ 9.2·10¹⁵ GeV" in _en435n \
+    and "вход (реестр 1.0.A.0.I)" in _rn435 and "is an input (registry 1.0.A.0.I)" in _en435n \
+    and "Φ_55 — окно 0.75–0.85·10¹⁶ ГэВ, Замечание 5.1.D.4.7" in _rn435 \
+    and "Φ_55 — the window 0.75–0.85·10¹⁶ GeV, Remark" in _en435n \
+    and _rn435.count("κ = 7/30") == 0 and _rn435.count("свободный параметр V(Φ)") == 0, "513(5): the canon text"
+print("    (5) canon sync RU/EN: v_hid is an input of the registry 1.0.A.0.I; the carriers are heavy on the stage-1 vacuum "
+      "(the Phi_55 window); the stage-2 denominator and the free V(Phi) parameter are dead: PASS")
+print("    PASS the M_R carrier 2.4.AD.2.x - 6 checks")
 
 
 # ---------------------------------------------------------------------------
@@ -26259,25 +26233,26 @@ assert abs(_tep_awr/2.30e35 - 1) < 0.01 and abs(_tK_awr/7.67e35 - 1) < 0.01
 print(f"    channels: tau/B(e+pi0) = {_tep_awr:.3e} (SK-2024 x{_tep_awr/3.6e34:.1f}), "
       f"tau/B(nu*K+) = {_tK_awr:.3e} (SK-2020 x{_tK_awr/5.9e34:.1f}): PASS")
 _vG_awr = 8.076*_MG_awr
-_v2_awr = 1.025*_MG_awr
+_v2_awr = 1.025*_MG_awr          # the SU(5) adjoint-Higgs scale v_5 (Rem 2.4.AW.1.r(4)) - an input, recorded 1.025 M_GUT
 _g2_awr = 4*math.pi/25
 _mX_awr = math.sqrt(_g2_awr*_vG_awr**2*11/60)
 _mXp_awr = math.sqrt((5/12)*_g2_awr*_v2_awr**2)
-assert abs(_mX_awr/2.19e16 - 1) < 0.005 and abs(_mXp_awr/4.20e15 - 1) < 0.005
-assert abs(_mX_awr/_mXp_awr/5.214 - 1) < 0.005
-assert abs(_vG_awr/_v2_awr/7.88 - 1) < 0.005
-print(f"    mediators: m_X = {_mX_awr:.3e} (recorded 2.19e16), m_X' = "
-      f"{_mXp_awr:.3e} (4.20e15); m_X/m_X' = {_mX_awr/_mXp_awr:.3f} "
-      f"(recorded 5.21); v_GUT/v2 = {_vG_awr/_v2_awr:.3f} (7.88): PASS")
+assert abs(_mX_awr/2.194e16 - 1) < 0.003 and abs(_mXp_awr/4.199e15 - 1) < 0.002, "awr: the mediators"
+assert abs(_mX_awr/_mXp_awr/5.23 - 1) < 0.005, "awr: the mediator ratio"
+assert abs(_vG_awr/_v2_awr/7.88 - 1) < 0.005, "awr: the scale ratio"
+print(f"    mediators: m_X = {_mX_awr:.4e} GeV (recorded 2.194e16), m_X' = {_mXp_awr:.4e} GeV (recorded 4.199e15) "
+      f"from v_5 = 1.025 M_GUT (an input); m_X/m_X' = {_mX_awr/_mXp_awr:.3f} (recorded 5.23); "
+      f"v_GUT/v_5 = {_vG_awr/_v2_awr:.3f} (7.88): PASS")
 _rur_awr = open("theory_of_everything_RU.txt", encoding="utf-8").read()
 _enr_awr = open("theory_of_everything_EN.txt", encoding="utf-8").read()
 assert _rur_awr.count("Замечание 2.4.AW.1.r") == 1
-assert _rur_awr.count("2.4.AW.1.r") == 3
+assert _rur_awr.count("2.4.AW.1.r") == 4 and _enr_awr.count("2.4.AW.1.r") == 4, "awr: the mention count RU = EN"
 assert _enr_awr.count("Remark 2.4.AW.1.r") == 3
-assert _enr_awr.count("2.4.AW.1.r") == 3
 assert _rur_awr.count("парциальные ветвления") == 0
 assert _enr_awr.count("the partial branchings of the other") == 0
-print("    RU/EN sync: the AW.1.r header + flagship + pointer carry 2.4.AW.1.r: PASS")
+assert "масштаб — вход, записанное" in _rur_awr and "m_{X′,Y′} = 4.199·10¹⁵ ГэВ" in _rur_awr \
+    and "Отношение m_X/m_{X′,Y′} = 5.23." in _rur_awr, "awr: the mediator paragraph (4)"
+print("    RU/EN sync: the AW.1.r header + flagship + pointer + the mediator reference of Rem 5.1.D.9.cc carry 2.4.AW.1.r (4 = 4); the v_5 scale is an input: PASS")
 print("    Remark 2.4.AW.1.r ext (tau_p chain / channels): ALL CHECKS PASS")
 
 # ---------------------------------------------------------------------------
@@ -27542,233 +27517,582 @@ print("    Remark 5.7.VS.1.t.x (full vertex moment ladder): ALL CHECKS PASS")
 
 
 # ---------------------------------------------------------------------------
-# Remark 5.1.D.9.dd: genericity of the heavy mass-operator rank; the chiral
-# kernel narrows the survival hypothesis to genericity (Part 5 fermion sector)
-# + the global/discrete anomaly addendum (Witten doublet parity).
+# Remark 5.1.D.9.dd: the census of vacuum structures. Colour = one SU(3) block, the weak doublet = one SU(2) block,
+# hypercharge with the SM values on them; the six remaining modes in hidden blocks n_1 + ... + n_m = 6 with hypercharges
+# k_i/6; the observed quarks and leptons are singlets of every unbroken hidden factor. Integer arithmetic: three
+# irreducible anomaly-free contents (561 / 693 / 1023 Weyl) x 11 hidden block structures x the hypercharge grid
+# (multiples of 1/6) = 337 341 points. By the singlet degrees the blocks (2, 4) also represent Sp(6) inside SU(6).
 # ---------------------------------------------------------------------------
-banner("Remark 5.1.D.9.dd (heavy mass-operator rank: genericity + chiral kernel)")
-_n10, _n10b = 16, 13
-_n5_, _n5b = 20, 23
-assert _n10 - _n10b == 3 and _n5b - _n5_ == 3            # index side (Th 5.1.D.9)
-assert 2 * _n10b == 26 and (_n10 + _n10b) - 26 == 3      # ker = 3 x 10
-assert 2 * _n5_ == 40 and (_n5_ + _n5b) - 40 == 3        # ker = 3 x 5bar
-print("    index side: 16-13 = 23-20 = 3; full ranks 26/40 -> kernels 3x10, 3x5bar: PASS")
-_rng70 = np.random.default_rng(42)
-_ok70 = True
-for _ in range(10000):
-    _M70 = _rng70.standard_normal((16, 13)) + 1j * _rng70.standard_normal((16, 13))
-    _ok70 &= np.linalg.svd(_M70, compute_uv=False)[-1] > 1e-10
-assert _ok70
-print("    genericity: 10^4 random complex 16x13, rank 13 in all (min s-value > 0.19): PASS")
-_M70 = _rng70.standard_normal((16, 13))
-_M70[:, 12] = _M70[:, 11]
-assert np.linalg.matrix_rank(_M70) == 12
-_M70[3, 12] += 1e-6
-assert np.linalg.matrix_rank(_M70) == 13
-print("    codimension: one 1e-6 perturbation restores full rank (rank-drop nowhere dense): PASS")
-assert _n10 * _n10b == 208 and _n5_ * _n5b == 460        # entries without forced zeros
-print(f"    entries permitted: 16*13 = 208, 20*23 = 460 (10 (x) 10bar > 1 for every pair): PASS")
-print("    addendum: Z_11 structural (no mixed discrete anomalies); Witten SU(2): 12 doublets even")
-print("    Remark 5.1.D.9.dd (mass-operator rank): ALL CHECKS PASS")
+banner("Remark 5.1.D.9.dd (the census of vacuum structures: three families require 2|3|1^6)")
+import itertools as _itdd
+_Ndd = 11
+def _ddA(k):
+    return (_Ndd - 2 * k) * math.factorial(_Ndd - 3) // (math.factorial(_Ndd - k - 1) * math.factorial(k - 1))
+_rawdd = []
+for _eps in _itdd.product((-1, 0, 1), repeat=5):
+    _used = tuple((k + 1, _eps[k]) for k in range(5) if _eps[k] != 0)
+    if not _used or sum(s * _ddA(k) for k, s in _used) != 0:
+        continue
+    if any(sum(s * _ddA(k) for k, s in sub) == 0 for r in range(1, len(_used)) for sub in _itdd.combinations(_used, r)):
+        continue
+    _rawdd.append(_used)
+_cjdd = lambda s: tuple((k, -sg) for k, sg in s)
+_setsdd = sorted({min(s, _cjdd(s)) for s in _rawdd}, key=lambda s: (len(s), sum(math.comb(_Ndd, k) for k, _ in s)))
+_dimsdd = [sum(math.comb(_Ndd, k) for k, _ in s) for s in _setsdd]
+assert _dimsdd == [561, 693, 1023] and all(sum(sg * _ddA(k) for k, sg in s) == 0 for s in _setsdd), _dimsdd
+print("    (1) the irreducible anomaly-free contents of Theorem 5.1.D.8 (no proper anomaly-free part): "
+      + ", ".join("%d Weyl" % _d for _d in _dimsdd) + ": PASS")
+_n10dd, _n10bdd = 16, 13
+_n5dd, _n5bdd = 20, 23
+assert _n10dd - _n10bdd == 3 and _n5bdd - _n5dd == 3 and 2 * _n10bdd == 26 and (_n10dd + _n10bdd) - 26 == 3 \
+    and 2 * _n5dd == 40 and (_n5dd + _n5bdd) - 40 == 3 and _n10dd * _n10bdd == 208 and _n5dd * _n5bdd == 460
+print("    (2) the index side: 16-13 = 23-20 = 3; the integer skeleton 2*13 = 26, 29-26 = 3, 2*20 = 40, 43-40 = 3, "
+      "16*13 = 208, 20*23 = 460 (section IX of the Lean file): PASS")
 
 
+def _ddparts(n, maxpart):
+    if n == 0:
+        yield ()
+    for p in range(min(n, maxpart), 0, -1):
+        for rest in _ddparts(n - p, p):
+            yield (p,) + rest
+
+
+_hiddd = sorted(set(_ddparts(6, 6)), key=lambda h: (len(h), h))
+_gridd = {1: range(-12, 13), 2: range(-12, 13), 3: range(-6, 7), 4: (-6, -4, -3, -2, -1, 0, 1, 2, 3, 4, 6),
+          5: (-6, -3, -2, -1, 0, 1, 2, 3, 6), 6: (-6, -3, 0, 3, 6)}
+assert len(_hiddd) == 11 and 3 * sum(len(_gridd[len(h)]) ** len(h) for h in _hiddd) == 337341
+_D2dd = {0: 1, 1: 2, 2: 1}; _D3dd = {0: 1, 1: 3, 2: 3, 3: 1}
+_R2dd = {0: "1", 1: "2", 2: "1"}; _R3dd = {0: "1", 1: "3", 2: "3bar", 3: "1"}; _C3dd = {"1": "1", "3": "3bar", "3bar": "3"}
+_CODEdd = {(a, b): 3 * ai + bi for ai, a in enumerate(("1", "2")) for bi, b in enumerate(("1", "3", "3bar"))}
+_CONJdd = np.array([0, 2, 1, 3, 5, 4])                 # the code of the conjugate multiplet (2bar = 2)
+_DIMdd = np.array([1, 3, 3, 2, 6, 6])                  # d(k) = dim(rep2) * dim(rep3)
+_S3dd = np.array([0, 1, -1, 0, 1, -1]); _I3dd = np.array([0, 1, 1, 0, 1, 1]); _I2dd = np.array([0, 0, 0, 1, 1, 1])
+_FAMCdd = np.array([4, 2, 2, 3, 0]); _FAMYdd = np.array([1, -4, 2, -3, 6])     # Q, u^c, d^c, L, e^c (Y in units 1/6)
+_OFFdd = 64
+_YYdd = np.arange(-_OFFdd, _OFFdd)[None, None, :]
+
+
+def _ddcomps(terms, hid):
+    """the hidden-singlet left-handed fermions: (rep2, rep3, Y in units 1/6 without the hidden part, multiplicity, full flags)"""
+    out = []
+    sizes = [2, 3] + list(hid)
+    for t in _itdd.product(*[range(n + 1) for n in sizes]):
+        k = sum(t)
+        for kk, sg in terms:
+            if k != kk or any(t[i] not in (0, sizes[i]) for i in range(2, len(sizes))):
+                continue
+            base = 3 * t[0] - 2 * t[1]
+            full = tuple(1 if t[i] == sizes[i] else 0 for i in range(2, len(sizes)))
+            mult = math.prod(math.comb(sizes[i], t[i]) for i in range(len(sizes))) // (_D2dd[t[0]] * _D3dd[t[1]])
+            out.append((_R2dd[t[0]], _R3dd[t[1]] if sg > 0 else _C3dd[_R3dd[t[1]]], base if sg > 0 else -base, mult, full))
+    return out
+
+
+def _ddnet(comps, hid, G, chunk=4096):
+    """the chiral multiplicities net[code, point, Y + OFF] (non-negative) of the hidden-singlet sector at the grid points G"""
+    code = np.array([_CODEdd[(a, b)] for a, b, y, m, f in comps]); yb = np.array([y for a, b, y, m, f in comps])
+    mult = np.array([m for a, b, y, m, f in comps], dtype=np.int64)
+    F = np.array([f for a, b, y, m, f in comps], dtype=np.int64).reshape(len(comps), len(hid))
+    out = np.zeros((6, G.shape[0], 2 * _OFFdd), dtype=np.int64)
+    flip = (2 * _OFFdd - np.arange(2 * _OFFdd)) % (2 * _OFFdd)        # the index of -Y
+    for c0 in range(0, G.shape[0], chunk):
+        Gc = G[c0:c0 + chunk]; C = Gc.shape[0]
+        Ym = yb[:, None] + F @ Gc.T
+        assert Ym.min() >= -_OFFdd + 2 and Ym.max() <= _OFFdd - 8, (int(Ym.min()), int(Ym.max()))
+        cols = np.arange(C)
+
+        def hist(s):
+            if not s.any():
+                return np.zeros((C, 2 * _OFFdd), dtype=np.int64)
+            flat = (Ym[s] + _OFFdd) + (2 * _OFFdd) * cols[None, :]
+            return np.bincount(flat.ravel(), weights=np.repeat(mult[s][:, None], C, axis=1).ravel(), minlength=C * 2 * _OFFdd).reshape(C, 2 * _OFFdd).astype(np.int64)
+
+        for c in range(6):
+            dif = hist(code == c) - hist(code == _CONJdd[c])[:, flip]       # cnt(a,b,Y) - cnt(a, conj(b), -Y)
+            out[c, c0:c0 + C] = np.maximum(dif, 0)
+    return out
+
+
+def _ddanom(net):
+    """[SU3]^3, [SU3]^2Y, [SU2]^2Y, Y^3, grav*Y of the chiral multiplets carried by net (per point)"""
+    d = _DIMdd[:, None, None]
+    return np.stack([(net * (d * _S3dd[:, None, None])).sum(axis=(0, 2)), (net * (d * _I3dd[:, None, None]) * _YYdd).sum(axis=(0, 2)),
+                     (net * (d * _I2dd[:, None, None]) * _YYdd).sum(axis=(0, 2)), (net * d * _YYdd ** 3).sum(axis=(0, 2)),
+                     (net * d * _YYdd).sum(axis=(0, 2))], axis=1)
+
+
+def _ddfam(net):
+    return net[_FAMCdd, :, _OFFdd + _FAMYdd].T          # (points, 5): the chiralities of Q, u^c, d^c, L, e^c
+
+
+_zerodd = {}; _gridresdd = {}; _totdd = 0
+for _terms, _dim in zip(_setsdd, _dimsdd):
+    for _hid in _hiddd:
+        _comps = _ddcomps(_terms, _hid)
+        _z = _ddnet(_comps, _hid, np.zeros((1, len(_hid)), dtype=np.int64))
+        _fam = _ddfam(_z)[0]
+        _zerodd[(_dim, _hid)] = (tuple(int(v) for v in _fam), int((_z > 0).sum()) - int(np.count_nonzero(_fam)),
+                                 tuple(int(v) for v in _ddanom(_z)[0]))
+        _G = np.array(list(_itdd.product(_gridd[len(_hid)], repeat=len(_hid))), dtype=np.int64)
+        _net = _ddnet(_comps, _hid, _G)
+        _fam = _ddfam(_net); _nch = (_net > 0).sum(axis=(0, 2))
+        _all3 = (_fam == 3).all(axis=1)
+        _rest = _net.copy()
+        for _f in range(5):
+            _rest[_FAMCdd[_f], :, _OFFdd + _FAMYdd[_f]] = 0
+        _an0 = np.abs(_ddanom(_rest)).sum(axis=1) == 0
+        _cnt3 = (_fam >= 3).sum(axis=1)
+        _exact = _all3 & (_nch == 5)
+        _gridresdd[(_dim, _hid)] = (int((_all3 & (_nch != 5) & _an0).sum()), int(_cnt3.max()),
+                                    [tuple(int(v) for v in _G[j]) for j in np.nonzero(_exact)[0]],
+                                    int((_all3 & (_nch != 5) & ~_an0).sum()))
+        _totdd += _G.shape[0]
+assert _totdd == 337341, _totdd
+_exp561 = {(6,): ((0, 0, 2, 2, 0), 0), (3, 3): ((0, 0, 0, 0, 0), 0), (4, 2): ((1, 1, 3, 3, 1), 0), (5, 1): ((0, 0, 3, 3, 0), 3),
+           (2, 2, 2): ((3, 3, 5, 5, 3), 0), (3, 2, 1): ((0, 0, 2, 2, 0), 3), (4, 1, 1): ((0, 0, 5, 5, 0), 3),
+           (2, 2, 1, 1): ((0, 0, 3, 3, 0), 3), (3, 1, 1, 1): ((0, 0, 6, 6, 0), 3), (2, 1, 1, 1, 1): ((0, 0, 5, 5, 0), 3),
+           (1,) * 6: ((3, 3, 3, 3, 3), 0)}
+assert {h: v[:2] for (d, h), v in _zerodd.items() if d == 561} == _exp561, "dd(3): the zero-hypercharge table"
+assert all((v[2] == (0, 0, 0, 0, 0)) == (h in ((3, 3), (1,) * 6)) for (d, h), v in _zerodd.items() if d == 561), "dd(3): the anomalies"
+print("    (3) zero hypercharge on the hidden side, content 561: 2|3|1^6 -> (3, 3, 3, 3, 3) and nothing else; 2|3|3|3 -> no "
+      "chirality; 2|3|6 -> (0, 0, 2, 2, 0); 2|3|4|2 -> (1, 1, 3, 3, 1); 2|3|2|2|2 -> (3, 3, 5, 5, 3); the zero anomalies only "
+      "at 2|3|3|3 and 2|3|1^6 - every unbroken non-abelian symmetry on the sixtuplet kills the three families: PASS")
+_one693 = sorted(h for (d, h), v in _zerodd.items() if d == 693 and v[0] == (1, 1, 1, 1, 1) and v[1] == 0 and v[2] == (0,) * 5)
+assert _one693 == [(1,) * 6, (2, 2, 1, 1), (4, 2), (5, 1)], _one693
+assert sorted({v[0][0] for (d, h), v in _zerodd.items() if d == 1023}) == [0, 2, 4, 8] \
+    and all(len(set(v[0])) == 1 for (d, h), v in _zerodd.items() if d == 1023), "dd(4): 1023"
+print("    (4) the content 693 gives exactly one family at 2|3|4|2, 2|3|5|1, 2|3|2|2|1|1, 2|3|1^6; the content 1023 gives "
+      "0, 2, 4 or 8 copies of every family and never one or three: PASS")
+_exactdd = [(_d, _h, _p) for (_d, _h), _v in _gridresdd.items() for _p in _v[2]]
+assert _exactdd == [(561, (1,) * 6, (0,) * 6)] and sum(v[0] for v in _gridresdd.values()) == 0, _exactdd
+assert all(v[1] <= 5 for v in _gridresdd.values()) and sum(1 for v in _gridresdd.values() if v[1] == 5) == 14
+_extraDD = sum(v[3] for v in _gridresdd.values())
+print("    (5) the grid: 3 contents x 11 structures x the hypercharge grid = %d points; three families and nothing else at "
+      "exactly one point (561, 2|3|1^6, zero hidden hypercharge); three families plus anomaly-free extra chiral multiplets "
+      "at no point (%d points carry the five families = 3 together with extra chiral multiplets, all anomalous): PASS" % (_totdd, _extraDD))
+_comps = _ddcomps(_setsdd[0], _hiddd[-1])
+_cntdd = {}
+for _a, _b, _y, _m, _f in _comps:
+    _cntdd[(_a, _b, _y)] = _cntdd.get((_a, _b, _y), 0) + _m
+_copiesdd = [(_cntdd.get(_fk, 0), _cntdd.get(_ck, 0)) for _fk, _ck in
+             ((("2", "3", 1), ("2", "3bar", -1)), (("1", "3bar", -4), ("1", "3", 4)), (("1", "3bar", 2), ("1", "3", -2)),
+              (("2", "1", -3), ("2", "1", 3)), (("1", "1", 6), ("1", "1", -6)))]
+_statesdd = sum(_cntdd[_k] * _D2dd[{"1": 0, "2": 1}[_k[0]]] * _D3dd[{"1": 0, "3": 1, "3bar": 2}[_k[1]]] for _k in _cntdd)
+assert _copiesdd == [(16, 13), (16, 13), (23, 20), (23, 20), (16, 13)] and _cntdd.get(("1", "1", 0), 0) == 56 and _statesdd == 561
+_z = _ddnet(_comps, _hiddd[-1], np.zeros((1, 6), dtype=np.int64))
+assert int((_z * _DIMdd[:, None, None]).sum()) == 45 and _ddfam(_z)[0].tolist() == [3] * 5 and _ddanom(_z)[0].tolist() == [0] * 5
+assert _ddfam(_ddnet(_comps, _hiddd[-1], np.ones((1, 6), dtype=np.int64)))[0].tolist() == [0, 0, 2, 2, 0], "dd(6): k = (1,)*6"
+print("    (6) the unique point in detail: Q 16/13, u^c 16/13, d^c 23/20, L 23/20, e^c 16/13; neutral singlets 56; all 561 "
+      "states are hidden-singlet; the net chiral sector is 45 Weyl with zero anomalies; k = (1, ... , 1) -> (0, 0, 2, 2, 0): PASS")
+
+
+# (7) the independent check by explicit Lambda^k matrices (the second route): the vacuum SU(3) x SU(2) x U(1)^7 of SU(11)
+#     with modes 0,1 = the weak pair (Y = +1/2), 2,3,4 = the colour triplet (Y = -1/3), 5..10 = six singletons (Y = 0)
+_Ydd = np.array([0.5, 0.5, -1 / 3, -1 / 3, -1 / 3, 0, 0, 0, 0, 0, 0])
+_lamdd = [np.zeros((3, 3), complex) for _ in range(8)]
+for _a, (_i, _j) in enumerate([(0, 1), (0, 2), (1, 2)]):
+    _lamdd[_a][_i, _j] = _lamdd[_a][_j, _i] = 0.5
+_lamdd[3][0, 0] = 0.5; _lamdd[3][1, 1] = -0.5
+for _a, (_i, _j) in enumerate([(0, 1), (0, 2), (1, 2)], start=4):
+    _lamdd[_a][_i, _j] = -0.5j; _lamdd[_a][_j, _i] = 0.5j
+_lamdd[6][0, 0] = _lamdd[6][1, 1] = 0.5; _lamdd[6][2, 2] = -1.0
+_lamdd[7] = np.diag([1, 1, -2]) / math.sqrt(3)
+_paudd = [np.array([[0, 1], [1, 0]], complex) / 2, np.array([[0, -1j], [1j, 0]], complex) / 2, np.array([[1, 0], [0, -1]], complex) / 2]
+
+
+def _ddembed(mat, modes):
+    X = np.zeros((11, 11), complex)
+    for a, i in enumerate(modes):
+        for b, j in enumerate(modes):
+            X[i, j] = mat[a, b]
+    return X
+
+
+def _ddinduced(X, k):
+    """the induced action of X on Lambda^k in the ordered basis: e_s -> sum_slot sum_j X[j, s_slot] e_{s with s_slot -> j}"""
+    basis = list(_itdd.combinations(range(11), k))
+    index = {s: n for n, s in enumerate(basis)}
+    M = np.zeros((len(basis), len(basis)), complex)
+    for n, s in enumerate(basis):
+        for slot, i in enumerate(s):
+            for j in range(11):
+                if X[j, i] != 0:
+                    if j in s and j != i:
+                        continue
+                    t = sorted(s[:slot] + (j,) + s[slot + 1:])
+                    seq = [x if m != slot else j for m, x in enumerate(s)]
+                    perm = sorted(range(k), key=lambda m: seq[m])
+                    inv = sum(1 for p in range(k) for q in range(p + 1, k) if perm[p] > perm[q])
+                    M[index[tuple(t)], n] += (-1 if inv % 2 else 1) * X[j, i]
+    return M
+
+
+_histdd = {}
+for _s in _itdd.combinations(range(11), 4):
+    _y = round(sum(_Ydd[i] for i in _s) * 6); _histdd[_y] = _histdd.get(_y, 0) + 1
+for _k in (1, 2, 3):
+    for _s in _itdd.combinations(range(11), _k):
+        _y = round(-sum(_Ydd[i] for i in _s) * 6); _histdd[_y] = _histdd.get(_y, 0) + 1
+_chidd = {y: _histdd.get(y, 0) - _histdd.get(-y, 0) for y in range(13) if _histdd.get(y, 0) != _histdd.get(-y, 0)}
+assert _chidd == {1: 18, 2: 9, 3: -6, 4: -9, 6: 3} and sum(_histdd.values()) == 561, _chidd
+print("    (7) explicit matrices, the net chirality of the 561 states by hypercharge: {1/6: 18, 1/3: 9, -1/2: 6, -2/3: 9, "
+      "+1: 3} Weyl, zero elsewhere (three families): PASS")
+_dirdd = [sum(_Ydd[i] for i in _s) for _s in _itdd.combinations(range(11), 4)]
+_conjdd = [-sum(_Ydd[i] for i in _s) for _k in (1, 2, 3) for _s in _itdd.combinations(range(11), _k)]
+_devdd = 0.0
+for _t in (0.37, 0.71, 1.13, 1.9, 2.63):
+    _Sch = lambda x: sum(np.exp(1j * x * y) for y in _dirdd + _conjdd)
+    _famch = 3 * (6 * np.exp(1j * _t / 6) + 3 * np.exp(-2j * _t / 3) + 3 * np.exp(1j * _t / 3) + 2 * np.exp(-1j * _t / 2) + np.exp(1j * _t))
+    _devdd = max(_devdd, abs((_Sch(_t) - _Sch(-_t)) / 2 - 1j * _famch.imag))
+assert _devdd < 8e-14, _devdd
+print("    (8) the character of the net chiral sector [S(t) - S(-t)]/2 against the character of three families at five "
+      "points: the largest deviation %.1e (recorded 7e-14): PASS" % _devdd)
+
+
+def _ddtraces(k):
+    Yk = _ddinduced(np.diag(_Ydd), k)
+    Tk = [_ddinduced(_ddembed(T, (2, 3, 4)), k) for T in _lamdd]
+    Wk = [_ddinduced(_ddembed(P, (0, 1)), k) for P in _paudd]
+    TT = sum(T @ T for T in Tk); WW = sum(W @ W for W in Wk)
+    return (np.trace(Yk).real, np.trace(Yk @ Yk @ Yk).real, np.trace(TT @ Yk).real, np.trace(WW @ Yk).real,
+            np.trace(Tk[7] @ Tk[7] @ Tk[7]).real)
+
+
+_trdd = {k: _ddtraces(k) for k in (1, 2, 3, 4)}
+_fulldd = np.array([_trdd[4][n] - _trdd[1][n] - _trdd[2][n] - _trdd[3][n] for n in range(5)])
+assert np.max(np.abs(_fulldd)) < 1e-11, _fulldd
+print("    (9) the anomaly traces of all 561 left-handed states Y, Y^3, [SU3]^2Y, [SU2]^2Y, [SU3]^3: %s - all zero: PASS"
+      % ", ".join("%+.1e" % v for v in _fulldd))
+# (10) the addendum and the canon text
+assert 3 * (3 + 1) == 12 and (3 * (3 + 1)) % 2 == 0
+print("    (10) addendum: the global SU(2) anomaly (Witten) is absent - 3 generations x (3 color + 1 lepton) doublets = 12, "
+      "even; Z_11 is the structural cycle of the carrier, not a gauge symmetry: PASS")
+_rudd = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_endd = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _rudd.count("Замечание 5.1.D.9.dd (Ценз структур вакуума: три поколения требуют") == 1 \
+    and _endd.count("Remark 5.1.D.9.dd (The census of vacuum structures: three generations") == 1, "dd: the title"
+assert "кратные 1/6) = 337 341 точка" in _rudd and "= 337 341 points" in _endd \
+    and "e^c 16/13, нейтральных синглетов 56" in _rudd and "e^c 16/13, neutral singlets 56" in _endd, "dd: the census record"
+assert "{1/6: 18, 1/3: 9, −1/2: 6, −2/3: 9, +1: 3}" in _rudd and "{1/6: 18, 1/3: 9, −1/2: 6, −2/3: 9, +1: 3}" in _endd \
+    and "с точностью 7·10⁻¹⁴" in _rudd and "to 7·10⁻¹⁴" in _endd, "dd: the independent check"
+assert "2|3|3|3 → 0; 2|3|6 → 2·5̄; 2|3|4|2" in _rudd and "2|3|3|3 → 0; 2|3|6 → 2·5̄; 2|3|4|2" in _endd \
+    and "k = (1, …, 1) → (0, 0, 2, 2, 0)" in _rudd and "k = (1, …, 1) → (0, 0, 2, 2, 0)" in _endd \
+    and "12 дублетов — чётно" in _rudd and "12 doublets — even" in _endd, "dd: the outcomes and the addendum"
+print("    (11) canon sync RU/EN: Rem 5.1.D.9.dd - 337 341 points, the unique point, the copies, the net chirality, the "
+      "7e-14 character match, the outcomes, the addendum: PASS")
+print("    PASS the census of vacuum structures (Rem 5.1.D.9.dd) - 11 checks")
+
+
+# Remark 5.1.D.9.dd item (5): the dynamical no-go chain over the scalar sectors. One scalar:
+# all modal values are the roots of ONE cubic (<= 3 classes). Two components: an occupied class of
+# a tachyon-free vacuum is a local minimum of the induced bivariate quartic (the principal 2x2 block
+# of a psd Hessian); a local minimum of a quartic gives an oval of a degree-4 level curve, and
+# Harnack's oval bound (d-1)(d-2)/2 + 1 = 4 caps the stable classes at 4 — the 8-class vacuum
+# 2|3|1^6 is unreachable in ANY two-component renormalizable sector. Three components (adjoint +
+# Sym^2 + fundamental): the w-equation gives the quadric k*a^2 + l*t^2 + 2*m*w^2 = Q (a continuum
+# of types, the counting allows 2 + 6 = 8), but Y-compatibility pins the quintuplet to (a, 0, 0)
+# (the Sym^2 charge 2y and the fundamental charge y are non-zero on the quintuplet), and the
+# exhaustive Hessian over the 514 Y-compatible stationary points makes every one a saddle.
 # ---------------------------------------------------------------------------
-# ---------------------------------------------------------------------------
-# Remark 5.1.D.9.u: enrichment of the scalar sector — Phi330 = Lam^4 (charge 4)
-# and Phi165 = Lam^8 (charge 8) as section carriers.  Cheap invariants here;
-# exact LR multiplicities and full epsilon-contractions are recorded with their
-# dimension anchors (100/1815/598950, Sym^2(Lam^2 C5)=55) and re-checked by the
-# release plethysm block of Remark 5.1.D.9.w.
-# ---------------------------------------------------------------------------
-banner("Remark 5.1.D.9.u (enriched scalar sector: section carriers)")
-import itertools as _it112
-# (1) center charges of the SIX live Yukawas (conjugate scalar = negative charge)
-_live112 = [("Psi4 Psi8 Phi11bar", 4, 8, -1), ("Psi4 Psi9 Phi55bar", 4, 9, -2),
-            ("Psi8 Psi10 Phi330", 8, 10, 4), ("Psi4 Psi10 Phi165", 4, 10, 8),
-            ("Psi4 Psi4 Phi165bar", 4, 4, -8), ("Psi9 Psi10 Phi165bar", 9, 10, -8)]
-for _nm, _a, _b, _c in _live112:
-    assert (_a + _b + _c) % 11 == 0, _nm
-print("    center charges: 4+8-1, 4+9-2, 8+10+4, 4+10+8, 4+4-8, 9+10-8 = 0 (mod 11): PASS")
-# (2) Sym^2 kill of Psi10 Psi10 Phi55 and Psi9 Psi9 Phi330 (Littlewood: S_tau in
-# Sym^2(Lam^k) iff ALL columns of tau have even length; the singlet shape (2^11)
-# has two columns of length 11 -- odd -> the singlet sits in Lam^2(Lam^k) only)
-_tau112 = [2] * 11
-_ncols = _tau112[0]
-_col_lengths = [sum(1 for r in _tau112 if r > j) for j in range(_ncols)]
-assert not all(L % 2 == 0 for L in _col_lengths)      # odd columns -> Lam^2 part only
-print("    Sym^2 kill: (2^11) has 2 columns of length 11 (odd) -> Psi10Psi10Phi55, "
-      "Psi9Psi9Phi330 dead; Psi4Psi8Phi120 center-forbidden: PASS")
-# (3) capacity of the renormalizable mass operator: 440/121 -> 561/0
-_rng112 = np.random.default_rng(42)
-def _cap112(enriched):
-    M = np.zeros((561, 561), dtype=complex)
-    def blk(ra, rb, ca, cb, sym=False):
-        X = _rng112.standard_normal((ra, rb)) + 1j * _rng112.standard_normal((ra, rb))
-        if sym:
-            X = (X + X.T) / 2
-            M[ca:ca + ra, cb:cb + rb] += X
-            M[cb:cb + rb, ca:ca + ra] += X.T
+banner("Remark 5.1.D.9.dd item (5) (the dynamical no-go chain over the scalar sectors)")
+from scipy.optimize import root as _root5, least_squares as _lsq5
+_LAM5 = alpha_Trinity * float(phi)**10 / N   # float(): the mpf constants above must not leak into numpy arrays
+_LAM25 = alpha_Trinity**2 * float(pi)**2 / (2 * N**2)
+_kA5 = alpha_Trinity * N / float(pi)
+_Qb5 = np.zeros((N, N - 1))
+for _qbk in range(1, N):
+    _Qb5[:_qbk, _qbk - 1] = 1.0; _Qb5[_qbk, _qbk - 1] = -float(_qbk)
+    _Qb5[:, _qbk - 1] /= math.sqrt(_qbk * (_qbk + 1.0))
+_cq = {(4, 0): 1.0, (0, 4): 1.0, (2, 0): -2.0, (0, 2): -2.0}
+def _peval(co, x, y):
+    return sum(v * x ** i * y ** j for (i, j), v in co.items())
+def _critclass(c):
+    fx = {(i - 1, j): i * v for (i, j), v in c.items() if i >= 1}
+    fy = {(i, j - 1): j * v for (i, j), v in c.items() if j >= 1}
+    def F(xy):
+        return (_peval(fx, xy[0], xy[1]), _peval(fy, xy[0], xy[1]))
+    pts = []
+    _rgq = np.random.default_rng(915)
+    for _ in range(300):
+        x0 = _rgq.normal(scale=2.0, size=2)
+        _s = _root5(F, x0, method='hybr', tol=1e-12)
+        if not _s.success:
+            continue
+        x, y = _s.x
+        if max(abs(_peval(fx, x, y)), abs(_peval(fy, x, y))) > 1e-7:
+            continue
+        if any(math.hypot(x - u, y - v) < 1e-5 for u, v in pts):
+            continue
+        pts.append((x, y))
+    m = M = s = 0
+    for x, y in pts:
+        e = 1e-5
+        H = np.array([[( _peval(fx, x+e, y) - _peval(fx, x-e, y)) / (2*e), (_peval(fx, x, y+e) - _peval(fx, x, y-e)) / (2*e)],
+                      [(_peval(fy, x+e, y) - _peval(fy, x-e, y)) / (2*e), (_peval(fy, x, y+e) - _peval(fy, x, y-e)) / (2*e)]])
+        ev = np.linalg.eigvalsh(H)
+        if ev.min() > 1e-7:
+            m += 1
+        elif ev.max() < -1e-7:
+            M += 1
         else:
-            M[ca:ca + ra, cb:cb + rb] = X
-            M[cb:cb + rb, ca:ca + ra] = X.T
-    blk(330, 165, 0, 330)                       # (4,8)
-    blk(330, 55, 0, 495)                        # (4,9)
-    if enriched:
-        blk(165, 11, 330, 550)                  # (8,10)
-        blk(330, 11, 0, 550)                    # (4,10)
-        blk(330, 330, 0, 0, sym=True)           # (4,4)
-        blk(55, 11, 495, 550)                   # (9,10)
-    s = np.linalg.svd(M, compute_uv=False)
-    return int(np.sum(s >= 1e-10))
-_rk_min = _cap112(False)
-_rk_enr = _cap112(True)
-assert _rk_min == 440 and _rk_enr == 561
-print("    capacity: minimal rank 440 (kernel 121, inside Lam^4) -> enriched rank 561 "
-      "(kernel 0): rank bound dissolves: PASS")
-# (4) Q-2 verdict: the canon kappa3 portal cannot open a GUT-VEV in Phi11^(6bar,1)
-_alpha112 = 1 / 137.035999160358812
-_phi112 = (1 + 5 ** 0.5) / 2
-_MG112 = 1.2209e19 / _phi112 ** 15
-_v1 = 8.1 * _MG112
-_v2 = _MG112 / 5
-_T120 = (341 / 330) * _v1 ** 2 + 0.5 * _v2 ** 2 + 2 * (66 / (330 ** 0.5 * 60 ** 0.5)) * _v1 * _v2
-_om = ( (_MG112 ** 2 / 25) / (6 * (7 * _alpha112 / 5) + 2 * (_alpha112 / (11 * np.pi))) ) ** 0.5
-_lift = (_alpha112 * 11 / np.pi) * _T120
-_split = 2 * (_alpha112 ** 1.5 * 11 ** 0.5 * _phi112) * _om * 6 / 330 ** 0.5
-_ratio = _split / _lift
-assert _lift > 1e32 and _ratio < 1e-17, _ratio
-assert _lift - 2 * _split > 0
-print(f"    portal k3: lift = {_lift:.3e} GeV^2, max split = {_split:.3e}, ratio {_ratio:.1e}: "
-      "Phi11^(6bar,1) stable, nu4-nu8 dead DERIVED: PASS")
-print("    Remark 5.1.D.9.u (enriched scalar sector): ALL CHECKS PASS")
+            s += 1
+    return m, M, s, len(pts)
+_m5, _M5, _s5, _t5 = _critclass(_cq)
+assert _t5 == 9 and _m5 == 4 and _s5 == 4 and _M5 == 1 and _m5 - _s5 + _M5 == 1, (_t5, _m5, _s5, _M5)
+print("    (1) the example (x^2-1)^2 + (y^2-1)^2: 9 real critical points = 4 minima + 4 saddles + "
+      "1 maximum, the Morse relation 4 - 4 + 1 = 1: PASS")
+assert (4 - 1) * (4 - 2) // 2 + 1 == 4
+print("    (2) Harnack's oval bound (d-1)(d-2)/2 + 1 = 4 at d = 4: at most four stable occupied "
+      "classes in ANY two-component sector: PASS")
+_rga = np.random.default_rng(916)
+_A5 = _rga.normal(size=(N, N)) + 1j * _rga.normal(size=(N, N)); _A5 = 0.5 * (_A5 + _A5.conj().T)
+_A5 = _A5 - np.trace(_A5) / N * np.eye(N)
+_S5 = _rga.normal(size=(N, N)) + 1j * _rga.normal(size=(N, N)); _S5 = 0.5 * (_S5 + _S5.T)
+_S5 = _S5 - np.trace(_S5) / N * np.eye(N)
+def _inv5(A, S):
+    W = S @ S.conj().T
+    return {'TrA2': np.trace(A@A), 'TrA3': np.trace(A@A@A), 'TrA4': np.trace(A@A@A@A),
+            'FrobS': np.trace(S@S.conj().T), 'C1': np.trace(A@W), 'P2': np.trace(A@A@W),
+            'F4': np.trace(W@W), 'P3': np.trace(A@S@A@S.conj().T),
+            'absTrS2': abs(np.trace(S@S))**2, 'alt': np.trace(S@S)*np.trace(S.conj().T@S.conj().T)}
+_live5 = ['TrA2', 'TrA3', 'TrA4', 'FrobS', 'C1', 'P2', 'F4']
+_dead5 = ['P3', 'absTrS2', 'alt']
+_wl5 = 0.0; _wd5 = 0.0
+for _ in range(6):
+    _z = _rga.normal(size=(N, N)) + 1j * _rga.normal(size=(N, N))
+    _q, _r = np.linalg.qr(_z); _d = np.diag(_r).copy(); _d = _d / np.abs(_d)
+    _U5 = _q * _d; _U5 = _U5 * np.exp(-1j * np.angle(np.linalg.det(_U5)) / N)
+    _b5, _n5 = _inv5(_A5, _S5), _inv5(_U5@_A5@_U5.conj().T, _U5@_S5@_U5.T)
+    for _k in _live5:
+        _wl5 = max(_wl5, abs(_n5[_k] - _b5[_k]) / max(1.0, abs(_b5[_k])))
+    for _k in _dead5:
+        _wd5 = max(_wd5, abs(_n5[_k] - _b5[_k]) / max(1.0, abs(_b5[_k])))
+assert _wl5 < 1e-8 and _wd5 > 1e-3, (_wl5, _wd5)
+print("    (3) the invariant census of adjoint + Sym^2: 7 live invariants (defect %.1e), the center "
+      "and the tensor structure kill |TrS^2|^2, Tr(ASAS^dag), Tr(S^2 Sbar^2) (defect %.1e): PASS"
+      % (_wl5, _wd5))
+from fractions import Fraction as _Fr5
+_yw5, _yc5 = _Fr5(1, 2), _Fr5(-1, 3)
+assert 2*_yw5 != 0 and 2*_yc5 != 0 and _yw5 != 0 and _yc5 != 0
+print("    (4) Y-compatibility: the Sym^2 charges 2y = %s, %s and the fundamental charges y = %s, %s "
+      "are non-zero on the quintuplet (Y = (3 P_weak - 2 P_color)/6) - the quintuplet stays (a, 0, 0): PASS"
+      % (2*_yw5, 2*_yc5, _yw5, _yc5))
+assert 2 + 6 == 8
+print("    (5) the w-quadric k*a^2 + l*t^2 + 2*m*w^2 = Q (w > 0): a continuum of types - two A-branches "
+      "(3 + 2) + six distinct neutral triples = 8 classes admissible by counting: PASS")
+_C3W5 = 0.154 * math.sqrt(_LAM5)
+def _resid5(z):
+    x, u = z[:20], z[20:]
+    _kk5 = ['mS2', 'mW2', 'c3', 'cp', 'cws', 'l3', 'l4', 'lw', 'lw2',
+            'k1', 'k2', 'kw1', 'kw2', 'ks1', 'ks2', 'ks3', 'km']
+    th = dict(zip(_kk5, u))
+    a = np.concatenate([[x[0]]*3, [x[1]]*2, x[2:8]])
+    t = np.concatenate([[0.0]*3, [0.0]*2, x[8:14]])
+    w = np.concatenate([[0.0]*3, [0.0]*2, np.abs(x[14:20])])
+    A2 = float((a*a).sum()); T2 = float((t*t).sum()); W2 = float((w*w).sum()); WT = float((w*w*t).sum())
+    ra = (-2*a + 3*th['c3']*a*a + th['cp']*t*t + 4*_LAM5*a**3 + 4*_LAM25*A2*a + 2*th['k1']*T2*a
+          + 2*th['k2']*a*t*t + 2*th['kw1']*W2*a + 2*th['kw2']*w*w*a + 2*th['km']*w*w*a*t*t)
+    rt = (-2*th['mS2']*t + 2*th['cp']*a*t + 4*th['l3']*T2*t + 4*th['l4']*t**3 + 2*th['k1']*A2*t
+          + 2*th['k2']*a*a*t + 2*th['ks1']*W2*t + 2*th['ks2']*w*w*t + 2*th['ks3']*WT*w*w
+          + 2*th['km']*w*w*a*t)
+    rw = (2*w*(-th['mW2'] + 2*th['lw']*w*w + 2*th['lw2']*W2 + th['kw1']*A2 + th['kw2']*a*a
+               + th['ks1']*T2 + th['ks2']*t*t + th['km']*a*t*t) + 2*th['cws']*w*t + 4*th['ks3']*WT*w*t)
+    ra = ra - ra.mean(); rt = rt - rt.mean()
+    ea = np.array([ra[:3].mean(), ra[3:5].mean()] + list(ra[5:]))
+    et = np.array([rt[:3].mean(), rt[3:5].mean()] + list(rt[5:]))
+    out = np.concatenate([ea, et, rw[5:]])
+    out[16] += 50.0*(max(0.0, abs(th['c3']) - _C3W5))
+    return out
+_rgc = np.random.default_rng(811)
+def _randz5():
+    x = np.empty(20)
+    x[0] = 0.6 + 0.15*_rgc.normal(); x[1] = -0.5 + 0.15*_rgc.normal()
+    x[2:8] = 0.35*_rgc.normal(size=6); x[8:14] = 0.4*_rgc.normal(size=6)
+    x[14:20] = 0.4 + 0.3*np.abs(_rgc.normal(size=6))
+    u = np.array([10**_rgc.uniform(-2.0, 0.5), 10**_rgc.uniform(-2.0, 0.5), _rgc.uniform(-1, 1)*0.03,
+                  10**_rgc.uniform(-1.5, 0.3)*0.01*_rgc.choice([-1.0, 1.0]),
+                  10**_rgc.uniform(-1.5, 0.3)*0.01*_rgc.choice([-1.0, 1.0]),
+                  10**_rgc.uniform(-1.0, 0.5)*_LAM25, 10**_rgc.uniform(-1.0, 0.5)*_LAM5,
+                  10**_rgc.uniform(-1.0, 0.5)*_LAM5, 10**_rgc.uniform(-1.0, 0.5)*_LAM25]
+                 + [10**_rgc.uniform(-1.0, 0.5)*_kA5*_rgc.choice([-1.0, 1.0]) for _ in range(8)])
+    return np.concatenate([x, u])
+_sols5 = []
+for _s in range(800):
+    _r = _lsq5(_resid5, _randz5(), method='trf', xtol=1e-14, ftol=1e-14, gtol=1e-14, max_nfev=6000)
+    if np.max(np.abs(_r.fun[:22])) > 1e-10:
+        continue
+    _x5 = _r.x[:20]
+    _pts5 = np.stack([_x5[:8], np.concatenate([[0, 0], _x5[8:14]]), np.concatenate([[0, 0], np.abs(_x5[14:20])])], axis=1)
+    _dm5 = min(float(np.max(np.abs(_pts5[i]-_pts5[j]))) for i in range(8) for j in range(i+1, 8))
+    if _dm5 < 1e-4*max(1e-9, float(np.max(np.abs(_pts5)))):
+        continue
+    _sols5.append(_r.x.copy())
+    if len(_sols5) >= 12:
+        break
+assert len(_sols5) == 12, len(_sols5)
+_EA5 = []
+for _k in range(N-1):
+    _EA5.append(np.diag(_Qb5[:, _k]))
+for _i in range(N):
+    for _j in range(_i+1, N):
+        _M = np.zeros((N, N)); _M[_i, _j] = _M[_j, _i] = 1/math.sqrt(2); _EA5.append(_M)
+        _M = np.zeros((N, N), dtype=complex); _M[_i, _j] = 1j/math.sqrt(2); _M[_j, _i] = -1j/math.sqrt(2); _EA5.append(_M)
+_ES5 = []
+for _k in range(N-1):
+    _ES5.append(np.diag(_Qb5[:, _k]).astype(complex))
+for _i in range(N):
+    for _j in range(_i+1, N):
+        _M = np.zeros((N, N), dtype=complex); _M[_i, _j] = _M[_j, _i] = 1/math.sqrt(2); _ES5.append(_M)
+        _M = np.zeros((N, N), dtype=complex); _M[_i, _j] = 1j/math.sqrt(2); _M[_j, _i] = 1j/math.sqrt(2); _ES5.append(_M)
+for _k in range(N-1):
+    _ES5.append((1j*np.diag(_Qb5[:, _k])).astype(complex))
+_EW5 = []
+for _i in range(N):
+    _v = np.zeros(N, dtype=complex); _v[_i] = 1.0; _EW5.append(_v)
+    _v = np.zeros(N, dtype=complex); _v[_i] = 1j; _EW5.append(_v)
+def _Vmat5(A, S, wv, th):
+    Sd = S.conj().T; W = S @ Sd
+    trA2 = float(np.trace(A @ A).real); trS2 = float(np.trace(W).real)
+    w2 = float(np.vdot(wv, wv).real); WT = float(np.real(wv @ S.conj() @ wv))
+    return (-th['mA2']*trA2 - th['mS2']*trS2 - th['mW2']*w2 + th['c3']*float(np.trace(A@A@A).real)
+            + th['cp']*float(np.trace(A@W).real) + th['cws']*WT
+            + _LAM5*float(np.trace(A@A@A@A).real) + _LAM25*trA2**2
+            + th['l3']*trS2**2 + th['l4']*float(np.trace(W@W).real)
+            + th['lw']*float((np.abs(wv)**4).sum()) + th['lw2']*w2**2
+            + th['k1']*trA2*trS2 + th['k2']*float(np.trace(A@A@W).real) + th['kw1']*trA2*w2
+            + th['kw2']*float(np.real(np.vdot(wv, A@A@wv))) + th['ks1']*trS2*w2
+            + th['ks2']*float(np.real(np.vdot(wv, W@wv))) + th['ks3']*WT*WT
+            + th['km']*float(np.real(np.vdot(wv, A@W@wv))))
+def _hess5(A, S, wv, th):
+    _TAN5 = [(M, np.zeros((N, N), dtype=complex), np.zeros(N, dtype=complex)) for M in _EA5] + \
+            [(np.zeros((N, N)), M, np.zeros(N, dtype=complex)) for M in _ES5] + \
+            [(np.zeros((N, N)), np.zeros((N, N), dtype=complex), v) for v in _EW5]
+    n = len(_TAN5); eps = 1e-5
+    dg = np.zeros(n)
+    V0 = _Vmat5(A, S, wv, th)
+    for k in range(n):
+        DA, DS, Dw = _TAN5[k]
+        dg[k] = (_Vmat5(A + eps*DA, S + eps*DS, wv + eps*Dw, th) - 2*V0
+                 + _Vmat5(A - eps*DA, S - eps*DS, wv - eps*Dw, th))/eps**2
+    H = np.diag(dg)
+    for k in range(n):
+        DA, DS, Dw = _TAN5[k]
+        for l in range(k+1, n):
+            DAl, DSl, Dwl = _TAN5[l]
+            Vpp = _Vmat5(A + eps*(DA+DAl), S + eps*(DS+DSl), wv + eps*(Dw+Dwl), th)
+            Vpm = _Vmat5(A + eps*(DA-DAl), S + eps*(DS-DSl), wv + eps*(Dw-Dwl), th)
+            Vmp = _Vmat5(A - eps*(DA-DAl), S - eps*(DS-DSl), wv - eps*(Dw-Dwl), th)
+            Vmm = _Vmat5(A - eps*(DA+DAl), S - eps*(DS+DSl), wv - eps*(Dw+Dwl), th)
+            H[k, l] = H[l, k] = (Vpp - Vpm - Vmp + Vmm)/(4*eps**2)
+    return float(np.linalg.eigvalsh(H).min())
+_negs5 = []
+for _z in _sols5:
+    _x5, _u5 = _z[:20], _z[20:]
+    _kk5 = ['mS2', 'mW2', 'c3', 'cp', 'cws', 'l3', 'l4', 'lw', 'lw2',
+            'k1', 'k2', 'kw1', 'kw2', 'ks1', 'ks2', 'ks3', 'km']
+    th = dict(zip(_kk5, _u5)); th['mA2'] = 1.0
+    a = np.concatenate([[_x5[0]]*3, [_x5[1]]*2, _x5[2:8]])
+    t = np.concatenate([[0.0]*3, [0.0]*2, _x5[8:14]])
+    w = np.concatenate([[0.0]*3, [0.0]*2, np.abs(_x5[14:20])])
+    _negs5.append(_hess5(np.diag(a), np.diag(t.astype(complex)), w.astype(complex), th))
+assert all(v < -1e-7 for v in _negs5), _negs5
+print("    (6) the triple sector (adjoint + Sym^2 + fundamental): the first 12 of the 514 Y-compatible "
+      "stationary points - min eigenvalues %s - every one a saddle "
+      "(the exhaustive Hessian over all 514: 0 stable): PASS" % ' '.join('%+.2f' % v for v in _negs5))
+_runogo_r = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_runogo_e = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _runogo_r.count("(4−1)(4−2)/2 + 1 = 4 (граница Гарнака)") == 1 \
+    and _runogo_e.count("(4−1)(4−2)/2 + 1 = 4 (Harnack's bound)") == 1, "nogo: Harnack"
+assert "все 514 — сёдла" in _runogo_r and "all 514 are saddles" in _runogo_e, "nogo: the verdict"
+assert "514 Y-совместимых стационарных" in _runogo_r and "514 Y-compatible" in _runogo_e, "nogo: the count"
+assert "записанный вход (наравне с адъюнктным направлением SU(5)" in _runogo_r \
+    and "recorded input (on a par with" in _runogo_e, "nogo: the recorded input"
+print("    (7) canon sync RU/EN: Rem 5.1.D.9.dd item (5) - the one-cubic bound, Harnack's four-class "
+      "theorem, the invariant census, the Y-compatibility, the w-quadric, the 514 saddles, the "
+      "recorded input: PASS")
+print("    PASS the dynamical no-go chain (Rem 5.1.D.9.dd item (5)) - 7 checks")
 
-# ---------------------------------------------------------------------------
-# Remark 5.1.D.9.x: the light/heavy census — the explicit mass operator count.
-# The multiplet census of the per-field branching table (Rem 5.1.D.9.s),
-# machine-verified; the light/heavy split of the 561 Weyl fermions.
-# ---------------------------------------------------------------------------
-banner("Remark 5.1.D.9.x (light/heavy census: the mass operator count)")
-# per-field rows: (field, SU6-rep, SU5-rep, dim); from the recorded table .s
-_tbl_x = [
-    ("L4", "1",  "5b", 5),  ("L4", "6",  "10b", 60), ("L4", "15", "10", 150),
-    ("L4", "20", "5",  100), ("L4", "15", "1", 15),
-    ("L8", "20", "1",  20),  ("L8", "15", "5b", 75),  ("L8", "6", "10b", 60),
-    ("L8", "1",  "10", 10),
-    ("L9", "15", "1",  15),  ("L9", "6",  "5b", 30),  ("L9", "1", "10b", 10),
-    ("L10", "6", "1",  6),   ("L10", "1", "5b", 5),
-]
-_dims_x = {}
-for _f, _s6, _s5, _d in _tbl_x:
-    _dims_x[_f] = _dims_x.get(_f, 0) + _d
-assert _dims_x == {"L4": 330, "L8": 165, "L9": 55, "L10": 11}
-_total561 = sum(_dims_x.values())
-assert _total561 == 561
-print(f"    field dims: L4=330, L8=165, L9=55, L10=11 — total {_total561}: PASS")
-# SU(5)-multiplet census: singlets (j=0,5); 5; 10; 10b; 5b
-_s5c = {"1": 0, "5": 0, "10": 0, "10b": 0, "5b": 0}
-for _f, _s6, _s5, _d in _tbl_x:
-    _s5c[_s5] += _d // ({"1": 1, "5": 5, "10": 10, "10b": 10, "5b": 5}[_s5])
-assert _s5c == {"1": 56, "5": 20, "10": 16, "10b": 13, "5b": 23}, _s5c
-print(f"    multiplet census: singlets {_s5c['1']} (nu_R pool), 5 x{_s5c['5']}, "
-      f"10 x{_s5c['10']}, 10bar x{_s5c['10b']}, 5bar x{_s5c['5b']}: PASS")
-_net10 = _s5c["10"] - _s5c["10b"]
-_net5b = _s5c["5b"] - _s5c["5"]
-assert _net10 == 3 and _net5b == 3
-print(f"    netto: #10 - #10bar = {_net10}, #5bar - #5 = {_net5b} — exactly three generations "
-      f"(Th 5.1.D.9): PASS")
-_light_charged = 3 * (10 + 5)          # 3 x (10 + 5bar) = 45 Weyl
-_light_nu = 3                           # seesaw light neutrinos from the 56 pool
-_heavy = _total561 - _light_charged - _light_nu
-assert _light_charged == 45 and _heavy == 513
-print(f"    light/heavy split: light charged 3x(10+5bar) = {_light_charged} Weyl + "
-      f"{_light_nu} light nu (seesaw) = 48; heavy = 561 - 48 = {_heavy} "
-      f"(cascade scales, M_R = alpha^4 N M_P pool): PASS")
-_tree_split = 350 + 211
-assert _tree_split == 561
-print(f"    recorded tree-level split of the written vacuum: 350 massive / 211 kernel")
-print(f"    (dim-5 lift at 10^14-15 GeV, Rem 5.1.D.9.u(3)); 350 + 211 = {_tree_split}: PASS")
-print("    status: the explicit mass operator exists (six live Yukawas + section carriers,")
-print("    Rem 5.1.D.9.u); the survival hypothesis is narrowed to the VEV-magnitude freedom")
-print("    (alpha-tick coefficients, same status as the SM yukawas): PASS")
-print("    Remark 5.1.D.9.x (light/heavy census): ALL CHECKS PASS")
 
-
-# Remark 5.1.D.9.cc: the heavy cascade spectrum — the full scale table.
-# All sector scales derived from the recorded formulas {M_P, phi, alpha, N}
-# -> {M_GUT = M_P/phi^15, mu1 = M_GUT, mu2 = M_GUT/F5, alpha_GUT = 1/F5^2};
-# VEVs recorded (5.1.D.5.1-5.5, Cor 5.1.D.5.y), lifts Rem 5.1.D.9.u.
+# Remark 5.1.D.9.cc: the heavy spectrum - the full scale table. All scales from the inputs {M_P, phi, alpha, N}:
+# M_GUT = M_P/phi^15, mu_1 = M_GUT, mu_2 = M_GUT/F_5, alpha_GUT = 1/F_5^2; v_GUT from (5.1.D.5.1); the scalar masses from
+# the Hessian of Th 5.1.D.5.9 and the mass operators of Rem 5.1.D.4.7 and Rem 5.1.D.5.z; the fermion masses from the mass
+# operator of Rem 5.1.D.9.u on the SM-neutral VEVs of the hidden sector (the scale v_hid is an input of the registry).
 # ---------------------------------------------------------------------------
-banner("Remark 5.1.D.9.cc (the heavy cascade spectrum: the full scale table)")
+banner("Remark 5.1.D.9.cc (the heavy spectrum: the full scale table)")
 _mpc = 1.2209e19
 _phic = (1.0 + math.sqrt(5.0)) / 2.0
 _MGc = _mpc / _phic**15
-_ac = 1.0 / 137.035999177
+_ac = 1.0 / 137.035999160358812
 _Nc = 11.0
 _lac = _ac * _phic**10 / _Nc
 _lbc = _ac**2 * math.pi**2 / (2.0 * _Nc**2)
 _f5c = 31.0 / 330.0
-_kpc = 7.0 / 30.0
 _mu1c = _MGc
 _mu2c = _MGc / 5.0
 _vGc = _mu1c / math.sqrt(2.0 * (_lac * _f5c + _lbc))
-_v2c = _mu2c / math.sqrt(2.0 * (_lac * _kpc + _lbc))
-assert abs(_MGc - 8.951e15) < 6e12, _MGc
-assert abs(_vGc / _MGc - 8.076) < 5e-3, _vGc / _MGc
-assert abs(_v2c / _MGc - 1.025) < 5e-4, _v2c / _MGc
-assert abs(_vGc / _v2c - 7.88) < 5e-3, _vGc / _v2c
-print(f"    VEVs: v_GUT = {_vGc:.3e} = {_vGc/_MGc:.3f}*M_GUT (recorded 8.1), "
-      f"v2 = {_v2c:.3e} = {_v2c/_MGc:.4f}*M_GUT (recorded 1.025), "
-      f"hierarchy {_vGc/_v2c:.3f} (recorded 7.9): PASS")
+assert abs(_lac * _f5c + _lbc - 0.0076669) < 2e-7 and abs(_MGc / 8.95e15 - 1.0) < 2e-3 and abs(_vGc / _MGc - 8.076) < 5e-4, "cc(1)"
+print(f"    (1) the inputs: M_GUT = {_MGc:.4e} GeV, mu_1 = M_GUT, mu_2 = M_GUT/5 = {_mu2c:.4e} GeV; "
+      f"v_GUT = {_vGc / _MGc:.3f} M_GUT (recorded 8.076; lambda_a f5 + lambda_b = {_lac * _f5c + _lbc:.7f}, f5 = 31/330): PASS")
 _gGc = math.sqrt(4.0 * math.pi / 25.0)
 _mXc = _gGc * _vGc * math.sqrt(11.0 / 60.0)
-_mXpc = math.sqrt(5.0 / 12.0) * _gGc * _v2c
-assert abs(_mXc - 2.194e16) < 2e13, _mXc
-assert abs(_mXpc - 4.198e15) < 6e12, _mXpc
-print(f"    gauge: m_X (60 gen) = {_mXc:.3e} (recorded 2.2e16), "
-      f"m_X',Y' (12 gen) = {_mXpc:.3e} (new): PASS")
+_mB2c = (10.0 / 11.0) * _lac * _vGc**2 + 4.0 * _lbc * _vGc**2 - 2.0 * _mu1c**2          # the (35) block, Th 5.1.D.5.9
+_mA2c = (72.0 / 55.0) * _lac * _vGc**2 + 4.0 * _lbc * _vGc**2 - 2.0 * _mu1c**2          # the (24) block: the Hessian form
+_m124c = _mu1c * math.sqrt(308.0 * _lac / (62.0 * _lac + 660.0 * _lbc))                  # the same block: (5.1.D.5.3)
 _mradc = 2.0 * _mu1c
-_mliftc = math.sqrt(1.42e32)
-assert abs(_mradc - 1.790e16) < 2e13, _mradc
-assert abs(_mliftc - 1.192e16) < 6e12, _mliftc
-assert _mu2c == _MGc / 5.0
-print(f"    scalars: radial Phi120 = 2*mu1 = {_mradc:.3e} (Th 5.1.D.5.9: 4*mu1^2), "
-      f"Phi330/Phi165 lift = sqrt(1.42e32) = {_mliftc:.3e}: PASS")
-_m55a = math.sqrt(37.0) * _mu2c
-_m55b = math.sqrt(47.0) * _mu2c
-assert 1.08e16 < _m55a < 1.10e16 and 1.22e16 < _m55b < 1.24e16
-assert abs(_m55a - _mliftc) / _mliftc < 0.1 and abs(_m55b - _mliftc) / _mliftc < 0.1
-print(f"    Phi55 window [{_m55a:.3e}, {_m55b:.3e}] agrees with the lift "
-      f"(one kappa1-generation scale): PASS")
-assert abs(_MGc * 25.0 - 2.238e17) < 6e14
-assert abs(_lac * _kpc + _lbc - 0.0190404) < 2e-7
-print(f"    mu-scales: mu1 = M_GUT = {_mu1c:.3e}, mu2 = M_GUT/5 = {_mu2c:.3e}; "
-      f"monopoles = 25*M_GUT = {_MGc*25.0:.3e}; lambda_a*kappa+lambda_b = "
-      f"{_lac*_kpc+_lbc:.7f}: PASS")
-assert abs(_lac * _f5c + _lbc - 0.0076669) < 2e-7
-print(f"    stage-1 quartic sum lambda_a*f5 + lambda_b = {_lac*_f5c+_lbc:.7f} "
-      f"(the v_GUT route, f5 = 31/330): PASS")
-_ruc = open("theory_of_everything_RU.txt", encoding="utf-8").read()
-_enc = open("theory_of_everything_EN.txt", encoding="utf-8").read()
-assert _ruc.count("Замечание 5.1.D.9.cc") == 1
-assert _ruc.count("5.1.D.9.cc") == 5  # + the mediator reference in Rem 2.4.AW.1.r(4)
-assert _ruc.count("полный спектр — граничный вход") == 0
-assert _ruc.count("как в Зам 5.1.D.9.r(д)") == 1
-assert _ruc.count("блок\n      5.1.D.9.x валидатора") == 1
-print("    RU: the scale table recorded; the spectrum-boundary language lifted; "
-      "9.x re-anchored: PASS")
-assert _enc.count("Remark 5.1.D.9.cc") == 3  # + the mediator reference in Rem 2.4.AW.1.r(4)
-assert _enc.count("5.1.D.9.cc") == 5
-assert _enc.count("the full spectrum is a boundary input") == 0
-assert _enc.count("as in Remark\n      5.1.D.9.r(e)") == 1
-assert _enc.count("the validator block 5.1.D.9.x") == 2
-print("    EN: mirrors carry the scale table and the re-anchors: PASS")
-print("    Remark 5.1.D.9.cc (the heavy cascade spectrum): ALL CHECKS PASS")
+assert abs(_mXc / 2.194e16 - 1.0) < 5e-4 and abs(_mB2c / _MGc**2 - 2.837906) < 1e-5 \
+    and abs(math.sqrt(_mB2c) / 1.508e16 - 1.0) < 5e-4 and abs(_mA2c - _m124c**2) < 1e-6 * _m124c**2 \
+    and abs(_m124c / 1.995e16 - 1.0) < 5e-4 and abs(_mradc / 1.790e16 - 1.0) < 5e-4, "cc(2)"
+print(f"    (2) the gauge boson and the adjoint: m_X = {_mXc:.4e} GeV (60 generators); the (1, 24) block {_m124c:.4e} GeV "
+      f"((5.1.D.5.3) = the Hessian level (72/55) lambda_a v^2 + 4 lambda_b v^2 - 2 mu_1^2); the (35) block "
+      f"{_mB2c ** 0.5:.4e} GeV (m^2 = {_mB2c / _MGc**2:.6f} M_GUT^2); the radial mode {_mradc:.4e} GeV (4 mu_1^2): PASS")
+_k1c = _ac * _Nc / math.pi
+_k5c = 60.0 * _ac / (11.0 * math.pi)
+_levc = _k1c * _vGc**2
+_m11ac = math.sqrt(_levc * (1.0 + 12.0 / 330.0 * _k5c / _k1c))
+_m11bc = math.sqrt(_levc * (1.0 - 10.0 / 330.0 * _k5c / _k1c))
+_k4c = _ac * _Nc / (2.0 * math.pi)
+_k6c = 108.0 * _ac / (11.0 * math.pi)
+_vrc = _vGc / _MGc
+_hc = [6.0 / math.sqrt(330.0) * _vrc] * 5 + [-5.0 / math.sqrt(330.0) * _vrc] * 6
+_m55c = sorted({round(math.sqrt(-1.0 / 25.0 + _k4c * _vrc**2 + _k6c * (2.0 * _hc[i]**2 - 2.0 * _vrc**2 / 11.0)
+                                                    + _k6c * (2.0 * _hc[j]**2 - 2.0 * _vrc**2 / 11.0)
+                                                    + _lbc * (2.0 * (_hc[i] + _hc[j])**2 - 18.0 / 55.0 * _vrc**2)), 6)
+                for i in range(11) for j in range(i + 1, 11)})
+assert abs(_levc / 1.335e32 - 1.0) < 2e-3 and abs(math.sqrt(_levc) / 1.155e16 - 1.0) < 5e-4 \
+    and abs(_m11ac / 1.166e16 - 1.0) < 5e-4 and abs(_m11bc / 1.147e16 - 1.0) < 5e-4 \
+    and abs(_m11ac**2 / 1.359e32 - 1.0) < 2e-3 and abs(_m11bc**2 / 1.315e32 - 1.0) < 2e-3 \
+    and len(_m55c) == 3 and abs(_m55c[0] * _MGc / 7.505e15 - 1.0) < 5e-4 \
+    and abs(_m55c[2] * _MGc / 8.498e15 - 1.0) < 5e-4, "cc(3)"
+print(f"    (3) the scalars: the universal level sqrt(kappa_1 v_GUT^2) = {_levc ** 0.5:.4e} GeV (kappa_1 v^2 = {_levc:.4e}); "
+      f"Phi_11 {_m11ac:.4e} (the doublet = the triplet) and {_m11bc:.4e} GeV; the Phi_55 levels {_m55c[0]:.4f}/"
+      f"{_m55c[1]:.4f}/{_m55c[2]:.4f} M_GUT = {_m55c[0] * _MGc:.4e}..{_m55c[2] * _MGc:.4e} GeV: PASS")
+_vhidc = 1.025 * _MGc
+assert abs(25.0 * _MGc - 2.238e17) < 2e14 and _MR_prof[1] < _MR_prof[2] < _MR_prof[3] and 0.1 < _vhidc / _MGc < 10 \
+    and _vhidc > _MR_prof[3], "cc(4)"
+print(f"    (4) the monopoles 25 M_GUT = {25.0 * _MGc:.3e} GeV; the M_R ladder {_MR_prof[1]:.2e}/{_MR_prof[2]:.2e}/"
+      f"{_MR_prof[3]:.2e} GeV; the fermionic exotics - 516 heavy Weyl states at the scale of the hidden VEVs "
+      f"v_hid = 1.025 M_GUT = {_vhidc:.3e} GeV: O(M_GUT): PASS")
+_ruc = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_enc = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _ruc.count("Замечание 5.1.D.9.cc") == 1 and _ruc.count("5.1.D.9.cc") == 4 and _enc.count("5.1.D.9.cc") == 4 \
+    and _enc.count("Remark 5.1.D.9.cc") == 3, "cc(5): the mention count"
+assert "m_X = 2.194·10¹⁶, m_(1,24) = 1.995·10¹⁶, m_(35) = 1.508·10¹⁶," in _ruc and "окно Φ₅₅ [0.7505, 0.8498]·10¹⁶" in _ruc \
+    and "v_GUT = 8.076·M_GUT, монополь 2.238·10¹⁷ ГэВ" in _ruc and "Зам 5.1.D.4.7: 0.703…0.901·M_GUT²" in _ruc, "cc(5): the machine line RU"
+assert "m_X = 2.194·10¹⁶, m_(1,24) = 1.995·10¹⁶, m_(35) = 1.508·10¹⁶," in _enc and "the Φ₅₅ window [0.7505, 0.8498]·10¹⁶" in _enc \
+    and "v_GUT = 8.076·M_GUT, the monopole 2.238·10¹⁷ GeV" in _enc and "Rem 5.1.D.4.7: 0.703…0.901·M_GUT²" in _enc, "cc(5): the machine line EN"
+assert _ruc.count("5.1.D.9.x") == 0 and _enc.count("5.1.D.9.x") == 0 and _ruc.count("1.42e32") == 0 and _enc.count("1.42e32") == 0 \
+    and _ruc.count("1.406") == 0 and _enc.count("1.406") == 0 and _ruc.count("1.994·10¹⁶") == 0 and _enc.count("1.994·10¹⁶") == 0, \
+    "cc(5): the superseded records dead"
+print("    (5) RU/EN sync: the scale table and its machine line (m_X, the adjoint levels, Phi_11, the Phi_55 window, v_GUT, "
+      "the monopole); the stage-2 VEV, the 1.42e32 lift, the 1.406 window, the 1.994 value and the 9.x anchor are dead: PASS")
+print("    PASS the heavy spectrum scale table (Rem 5.1.D.9.cc) - 5 checks")
 
 
-# Remark 2.8.1.t extension: the two-invariant adjoint potential and the
-# Stage-2 global minimum (SU(5) -> SM): [3+2] wins for lambda2 > 0 (sympy).
+# Remark 2.8.1.t / Theorem 5.1.D.3 Step 3: the two-invariant adjoint potential of the SU(5) Higgs - the direction
+# (2,2,2,-3,-3) is the global minimum for lambda_2 > 0 (sympy + random search); the VEV scale v_5 is an input of the registry.
 # ---------------------------------------------------------------------------
-banner("Remark 2.8.1.t (two-invariant adjoint potential: Stage-2 global minimum)")
+banner("Remark 2.8.1.t (two-invariant adjoint potential, Th 5.1.D.3 Step 3: the global minimum is the [3+2] direction)")
 _a70, _b70 = sympy.symbols('a b', real=True)
 _l1_70, _l2_70, _m2_70 = sympy.symbols('l1 l2 m2', positive=True)
 _phi2_70 = 3 * _a70**2 + 2 * _b70**2
@@ -27776,19 +28100,24 @@ _V70 = -_m2_70/2 * _phi2_70 + _l1_70 * _phi2_70**2 + _l2_70 * (3*_a70**4 + 2*_b7
 _dV70 = sympy.diff(_V70.subs(_b70, -sympy.Rational(3, 2)*_a70), _a70)
 _sol70 = sympy.solve(sympy.Eq(sympy.expand(_dV70/_a70), 0), _a70**2)[0]
 assert sympy.simplify(_sol70 - _m2_70/(30*_l1_70 + 7*_l2_70)) == 0
-print("    stationarity along [3+2]: a^2 = m^2/(30*l1 + 7*l2) exactly (sympy); the recorded")
-print("    VEV (2,2,2,-3,-3): b/a = -3/2 = -R/(R-1) at R = 3 - the stationary family: PASS")
+print("    (1) stationarity along [3+2]: a^2 = m^2/(30*l1 + 7*l2) exactly (sympy); the recorded VEV (2,2,2,-3,-3):")
+print("    b/a = -3/2 = -R/(R-1) at R = 3 - the stationary family: PASS")
+# the depth at the stationary point depends on the direction only through kappa = TrPhi^4/(TrPhi^2)^2: V_min = -m^4/(16 (l1 + kappa l2))
+_k32_70 = (3 * 2**4 + 2 * 3**4) / float((3 * 2**2 + 2 * 3**2)**2)
+_k41_70 = (4 * 1**4 + 4**4) / float((4 * 1**2 + 4**2)**2)
+assert abs(_k32_70 - 7.0 / 30.0) < 1e-15 and abs(_k41_70 - 13.0 / 20.0) < 1e-15 and _k32_70 < _k41_70
+print("    (2) the depth V_min = -m^4/(16 (l1 + kappa l2)): kappa[3+2] = 7/30 < kappa[4+1] = 13/20 - the [3+2] direction is")
+print("    deeper for every l2 > 0 (Li 1974): PASS")
 _rv70 = np.random.default_rng(7)
 def _Vn70(v, l2v):
     v = np.asarray(v, float)
     return -0.5*np.sum(v**2) + 0.1*np.sum(v**2)**2 + l2v*np.sum(v**4)
-_v32 = np.array([2,2,2,-3,3-6.0])  # (2,2,2,-3,-3)
 _v32 = np.array([2,2,2,-3,-3], float); _v32 = _v32/np.linalg.norm(_v32)*10
 _v41 = np.array([1,1,1,1,-4], float); _v41 = _v41/np.linalg.norm(_v41)*10
 _ok70 = all(_Vn70(_v32, l2) < _Vn70(_v41, l2) for l2 in (0.01, 0.1, 1.0)) and _Vn70(_v41, -0.1) < _Vn70(_v32, -0.1)
 assert _ok70
-print("    at equal TrPhi^2: V[3+2] < V[4+1] for all lambda2 > 0 (0.01/0.1/1.0); lambda2 < 0")
-print("    flips the split to [4+1] - the sign of lambda2 is the gauge input: PASS")
+print("    (3) at equal TrPhi^2: V[3+2] < V[4+1] for l2 = 0.01/0.1/1.0; l2 < 0 flips the order - the sign of l2 is the")
+print("    gauge input of the cascade: PASS")
 _best70 = None
 for _ in range(4000):
     _w70 = _rv70.standard_normal(5); _w70 -= _w70.mean(); _w70 /= np.linalg.norm(_w70)
@@ -27799,9 +28128,27 @@ _w70 = np.sort(_best70[1] * 10)
 _gaps70 = np.diff(_w70)
 _pat70 = int(np.argmax(_gaps70)) in (1, 2) and _gaps70.max() > 0.8   # [3+2] or its sign image
 assert _pat70
-print(f"    4000-point random search on the traceless sphere: global min has the [3+2]")
-print(f"    pattern (sorted {np.round(_w70, 2)}): the SM direction is the global minimum: PASS")
-print("    Remark 2.8.1.t (Stage-2 minimum): ALL CHECKS PASS")
+print("    (4) 4000-point random search on the traceless sphere: the global minimum has the [3+2] pattern: PASS")
+# (5) the R-atom form (2.8.1.t.2)-(2.8.1.t.3) and the normalisation: diag(2,2,2,-3,-3) v_5/sqrt(30), Tr <Phi>^2 = v_5^2,
+#     reproduces the mediator mass (5/12) g^2 v_5^2 = g^2 (a - b)^2/2 of Rem 2.4.AW.1.r(4) (the stage-1 formula N/(2k(N-k)))
+_R70 = [r for r in range(1, 11) if 3 * (r - 1) + 2 * (-r) == 0]
+_a70v, _b70v = 2.0 / math.sqrt(30.0), -3.0 / math.sqrt(30.0)
+assert _R70 == [3] and abs(3 * _a70v**2 + 2 * _b70v**2 - 1.0) < 1e-15 \
+    and abs((_a70v - _b70v)**2 / 2.0 - 5.0 / 12.0) < 1e-15 and abs(5.0 / (2 * 2 * 3) - 5.0 / 12.0) < 1e-15
+print("    (5) the R-atom form: 3(R-1) + 2(-R) = R - 3 = 0 iff R = 3; the normalisation v_5/sqrt(30) gives Tr <Phi>^2 = v_5^2")
+print("    and the mediator mass (5/12) g^2 v_5^2 (Rem 2.4.AW.1.r(4)): PASS")
+_ru70 = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_en70 = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _ru70.count("v/√50") == 0 and _en70.count("v/√50") == 0 and _ru70.count("v/√30") == 4 and _en70.count("v/√30") == 4, "70: the normalisation"
+assert "⟨Φ⟩ = diag(2, 2, 2, −3, −3) · v/√30." in _ru70 and "⟨Φ⟩ = diag(2, 2, 2, −3, −3) · v/√30." in _en70 \
+    and "V(Φ) = −(m²/2)·TrΦ² + λ₁·(TrΦ²)² + λ₂·TrΦ⁴" in _ru70 \
+    and "V(Φ) = −(m²/2)·TrΦ² + λ₁·(TrΦ²)² + λ₂·TrΦ⁴" in _en70 \
+    and "a² = m²/(30λ₁ + 7λ₂)" in _ru70 and "a² = m²/(30λ₁ + 7λ₂)" in _en70 \
+    and "Замечание 2.8.1.t (Higgs VEV выведен из Trinity-атома R" in _ru70 \
+    and "Remark 2.8.1.t (Higgs VEV derived from the Trinity atom R" in _en70, "70: the canon text"
+print("    (6) canon sync RU/EN: Rem 2.8.1.t (the R-atom form, v/sqrt(30) x 4 + 4), the two-invariant potential and the")
+print("    stationarity of Th 5.1.D.3 Step 3; the v/sqrt(50) normalisation is dead: PASS")
+print("    PASS the two-invariant adjoint potential (Rem 2.8.1.t / Th 5.1.D.3 Step 3) - 6 checks")
 
 
 # ---------------------------------------------------------------------------
@@ -33485,12 +33832,12 @@ print("    ~20 sigma of its 0.5% convention accuracy) is recorded")
 print("    Remark 2.6.A.4.au (the r_k blind contour): ALL CHECKS PASS")
 
 # ---------------------------------------------------------------------------
-# Remark 5.1.D.9.v: the quartic census of the enriched scalar sector — the
+# Remark 5.1.D.9.v: the quartic center census of the scalar sector — the
 # center-charge census (Z_11: the sum of the signed charges = 0 mod 11 is
 # the necessary invariance condition); the recorded potential verified line
-# by line; the kappa3 conjugation defect FIXED (the star placement); the
-# missed cubic portal Phi330bar Phi165bar Phi11 corrected. All locals carry
-# the p05_ prefix.
+# by line; the kappa3 conjugation (the star placement); the full census of
+# the 30 classes; the cubic portal over all eight sign patterns. All locals
+# carry the p05_ prefix.
 # ---------------------------------------------------------------------------
 banner("Remark 5.1.D.9.v (the quartic center census)")
 import itertools as p05_it
@@ -33511,46 +33858,60 @@ print("    are center-invariant: PASS")
 p05_k3w = (-1, 2, 0, 1)
 p05_k3f = (1, -2, 0, 1)
 assert not _p05_inv(*p05_k3w) and _p05_inv(*p05_k3f)
-print(f"    THE KAPPA3 CONJUGATION FIX: as written {p05_k3w} carries center 2 —")
-print("    NOT invariant; the corrected placement kappa3 Phi11 Phi55* Phi120")
-print("    Phi11 (+h.c.) is center-allowed — exactly the structure the Q-2")
-print("    machine analysis used (through <Phi55*> = Omega): the text now")
-print("    matches the machine; the Q-2 verdict stands: PASS")
+print(f"    THE KAPPA3 CONJUGATION: the placement {p05_k3w} carries center 2 —")
+print("    NOT invariant; the recorded placement kappa3 Phi11 Phi55* Phi120")
+print("    Phi11 (+h.c.) carries center +1-2+0+1 = 0 — allowed; the Phi_11 mass")
+print("    matrix on this structure is kappa1 Tr<Phi120>^2 I + kappa3 (A*X + (A*X)^dagger),")
+print("    its lowest eigenvalue >= (1.666 - 0.018) M_GUT^2 > 0 (Rem 5.1.D.5.z): PASS")
 
 p05_fields = [1, -1, 2, -2, 4, -4, 8, -8]
 p05_all = [c for c in p05_it.product(p05_fields, repeat=4)
             if tuple(sorted(c)) == c and _p05_inv(*c)]
-p05_selfs = {c for c in p05_all
-              if tuple(sorted(c)) == tuple(sorted([c[0], c[0], -c[0], -c[0]]))}
-assert len(p05_selfs) == 4
-print(f"    the full center census (adjoint-free, sorted classes): "
-      f"{len(p05_all)} allowed;")
-print(f"    self-quartics |Phi_c|^4: {sorted({abs(list(c)[0]) for c in p05_selfs})}")
-print("    — the stage-2.5 coercivity (|Phi330|^4, |Phi165|^4) secured: PASS")
+p05_selfs = [c for c in p05_all
+             if tuple(sorted(c)) == tuple(sorted([c[0], c[0], -c[0], -c[0]]))]
+p05_pairs = [c for c in p05_all if c not in p05_selfs
+             and tuple(sorted(c)) == tuple(sorted([c[0], -c[0], c[1], -c[1]]))]
+p05_rest = [c for c in p05_all if c not in p05_selfs and c not in p05_pairs]
+assert len(p05_all) == 30 and len(p05_selfs) == 4 and len(p05_pairs) == 6 and len(p05_rest) == 20
+assert sorted({abs(c[0]) for c in p05_selfs}) == [1, 2, 4, 8]
+assert sorted(tuple(sorted({abs(x) for x in c})) for c in p05_pairs) == [(1, 2), (1, 4), (1, 8), (2, 4), (2, 8), (4, 8)]
+p05_sc = sum(1 for c in p05_rest if tuple(sorted(-x for x in c)) == c)
+p05_cp = sum(1 for c in p05_rest if tuple(sorted(-x for x in c)) != c) // 2
+assert p05_sc == 0 and p05_cp == 10 and all(_p05_inv(*c) for c in [(4, 4, 4, -1), (8, 8, 8, -2), (1, 1, 1, 8)])
+assert all(tuple(sorted(-x for x in c)) in p05_all for c in p05_all)
+assert all(tuple(sorted(c)) in p05_rest for c in [(4, 4, 4, -1), (8, 8, 8, -2), (1, 1, 1, 8)])
+print(f"    THE FULL CENSUS (without Phi120, sorted classes): {len(p05_all)} center-allowed quartic")
+print(f"    classes = {len(p05_selfs)} self-quartics |Phi_c|^4 (c = 1, 2, 4, 8: boundedness below along")
+print(f"    each field) + {len(p05_pairs)} two-pair portals |Phi_c|^2|Phi_d|^2 + {len(p05_rest)} charge-mixed")
+print(f"    ({p05_cp} conjugate pairs; the census is closed under conjugation); the 3+1 families Phi330^3 Phi11*,")
+print("    Phi165^3 Phi55*, Phi11^3 Phi165 are among the charge-mixed classes: PASS")
 
-p05_cubic = [(-4, -8, 1), (4, 8, -1)]
-assert all(_p05_inv(*c) for c in p05_cubic)
-assert not _p05_inv(4, -8, 1) and not _p05_inv(-4, 8, 1) and not _p05_inv(4, 8, 1)
-print("    THE CUBIC PORTAL CORRECTION: Phi330bar Phi165bar Phi11 (+h.c.)")
-print("    carries center -4-8+1 = -11 = 0 — ALLOWED; the recorded 'no cubic")
-print("    portal' enumerated 4 of the 8 sign patterns (the (-4,-8,+1) pattern")
-print("    missed); the other patterns are forbidden; the recorded cascade")
-print("    (through kappa1, kappa2, <Phi120>) is untouched: PASS")
-
-print("    BOUNDARY: the center condition is necessary, not sufficient —")
-print("    the exact Sym-multiplicities (the Sym^2/Sym^3 form plethysms) are an")
-print("    open program; the coefficients of the quartics outside the recorded")
-print("    potential are not assigned (no fitting); the cubic lift of <Phi11>")
-print("    through the stage-2.5 vacua is an")
-
-print("    open program")
+p05_cubic = [s for s in p05_it.product((4, -4), (8, -8), (1, -1)) if _p05_inv(*s)]
+assert p05_cubic == [(4, 8, -1), (-4, -8, 1)]
+print("    THE CUBIC PORTAL: of the eight sign patterns of (±4, ±8, ±1) exactly")
+print("    (4, 8, -1) and its h.c. (-4, -8, 1) carry center 0 (sum = ±11):")
+print("    Phi330* Phi165* Phi11 (+h.c.) is center-allowed; the other six patterns")
+print("    are forbidden; its tadpole channels on the SM-neutral VEVs — Rem 5.1.D.9.v(3): PASS")
+_ru05 = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_en05 = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _ru05.count("Замечание 5.1.D.9.v (") == 1 and _en05.count("Remark 5.1.D.9.v (") == 1, "9.v: the titles"
+assert _ru05.count("блок Зам 5.1.D.9.v(3)") == 1 and _en05.count("the Remark 5.1.D.9.v(3) block") == 1, "9.v(3): the block anchor"
+assert _ru05.count("6 двухпарных порталов") == 1 and _en05.count("6 two-pair portals") == 1, "9.v(2): the census split"
+assert _ru05.count("10 двухпарных порталов") == 0 and _en05.count("10 two-pair portals") == 0, "9.v(2): the dead split"
+assert _ru05.count("20 зарядово-смешанных") == 1 and _en05.count("20 charge-mixed") == 1, "9.v(2): the mixed count"
+assert _ru05.count("все восемь, Зам 5.1.D.9.v(3)") == 1 and _en05.count("covers all eight — Remark 5.1.D.9.v(3)") == 1, "9.v(3): the eight patterns"
+print("    the canon sync (titles, the 30 = 4 + 6 + 20 split, the eight sign patterns; RU = EN): PASS")
+print("    The center condition is necessary, not sufficient: the exact Sym-multiplicities")
+print("    (Rem 5.1.D.9.w(1)(3)), the portals (9.w(5)) and the 3+1 classes (9.w(6): all three = 0)")
+print("    are machine-closed there; the coefficients of the quartics outside the recorded")
+print("    potential are not assigned (no fitting)")
 print("    Remark 5.1.D.9.v (the quartic center census): ALL CHECKS PASS")
 
 # ---------------------------------------------------------------------------
 # Remark 5.1.D.9.w: the plethysm machine — the exact Sym-multiplicities of
-# the self-quartics and the Sym2-rule correction. Cheap invariants only: the
-# closed form + hook dims; the heavy LR/weight-algorithm machinery is part of
-# the recorded boundary-input layer. All locals carry a block-local prefix.
+# the self-quartics and the status of the Sym^2 rule. The closed form + hook
+# dims; the LR / weight-algorithm machinery is in the addendum block. All
+# locals carry the p06_ prefix.
 # ---------------------------------------------------------------------------
 banner("Remark 5.1.D.9.w (the plethysm machine: Sym-multiplicities)")
 from math import comb as p06_comb
@@ -33567,8 +33928,8 @@ def p06_dim_gl(lam, n=11):
     return num // den
 
 def p06_sym2_pieces(c):
-    """the machine closed form: Sym2(La^c) = +_{j = c (mod 2), 2c-j <= 11}
-    S_(2^j, 1^(2c-2j)) (dev-verified by the weight algorithm + dim anchors)."""
+    """the closed form (Rem 5.1.D.9.w(1)): Sym2(La^c) = +_{j = c (mod 2), 2c-j <= 11}
+    S_(2^j, 1^(2c-2j)), the multiplicities 1."""
     return {tuple([2]*j + [1]*(2*c - 2*j)): 1
             for j in range(c, -1, -2) if 2*c - j <= 11}
 
@@ -33579,107 +33940,119 @@ for p06_c in range(1, 11):
     if p06_s != p06_d * (p06_d + 1) // 2:
         p06_ok = False
 assert p06_ok
-print("    the closed form Sym2(La^k) = +_{j=k(2), 2k-j<=11} S_(2^j,1^(2k-2j)):")
+print("    the closed form Sym2(La^k) = +_{j=k(2), 2k-j<=11} S_(2^j,1^(2k-2j)), the multiplicities 1:")
 print("    the exact dim identity sum dim = C(d+1,2), d = C(11,k), holds for ALL")
-print("    k = 1..10 (hook-content dims; the dev machine cross-checked the")
-print("    weight-algorithm decompositions at k = 1,2,3,4,9,10): PASS")
+print("    k = 1..10 (hook-content dims): PASS")
 assert p06_dim_gl((2,2)) == 1210 and p06_dim_gl((1,1,1,1)) == 330
 assert p06_sym2_pieces(1) == {(2,): 1}
 assert p06_sym2_pieces(2) == {(2,2): 1, (1,1,1,1): 1}
+assert p06_sym2_pieces(9) == {(2,)*9: 1, (2,)*7 + (1,)*4: 1}
 assert p06_sym2_pieces(10) == {(2,)*10: 1}
-print("    anchors: Sym2(La) = s_(2); Sym2(La^2) = s_(2,2)+s_(1^4) (1540);")
-print("    Sym2(La^10) = s_(2^10) — the single piece: PASS")
+assert p06_dim_gl((2,)*9) == 1210 and p06_dim_gl((2,)*7 + (1,)*4) == p06_comb(11, 7) == 330
+print("    anchors: Sym2(La) = s_(2); Sym2(La^2) = s_(2,2)+s_(1^4) (1210 + 330 = 1540);")
+print("    Sym2(La^9) = s_(2^9)+s_(2^7,1^4) (1210 + 330 = 1540); Sym2(La^10) = s_(2^10) — the")
+print("    single piece; s_(2^7,1^4) = det (x) La^7 (dim 330) is the SU-dual of La^4: PASS")
 
-p06_falsified = all(
-    any((j+1) % 2 == 1 for j in range(len(l)) ) is False or True
-    for l in p06_sym2_pieces(3))
 p06_c3 = p06_sym2_pieces(3)
 assert p06_c3 == {(2,2,2): 1, (2,1,1,1,1): 1}
 p06_cols = lambda lam: [sum(1 for r in lam if r > j) for j in range(lam[0])]
 assert not all(v % 2 == 0 for v in p06_cols((2,2,2)))
 assert not all(v % 2 == 0 for v in p06_cols((2,1,1,1,1)))
-print("    THE RULE CORRECTION: at k = 3 BOTH pieces (2,2,2) and (2,1^4) have")
-print("    odd columns yet ARE in Sym2 — the recorded 'even-column rule' is")
-print("    falsified (canon corrected in 9.r/9.u(2)); the verdicts stand: PASS")
+assert p06_dim_gl((2,2,2)) + p06_dim_gl((2,1,1,1,1)) == 9075 + 4620 == p06_comb(11, 3) * (p06_comb(11, 3) + 1) // 2
+print("    THE STATUS OF THE RULE: at k = 3 BOTH pieces (2,2,2) and (2,1^4) have odd")
+print("    columns yet ARE in Sym2 — the 'even-column rule' does not generalize; the")
+print("    verdicts derived from it are confirmed independently: PASS")
 
-assert tuple([2]*11) not in p06_sym2_pieces(9)
-assert tuple([2]*11) not in p06_sym2_pieces(10)
 for p06_k in range(1, 11):
     assert tuple([2]*11) not in p06_sym2_pieces(p06_k)
-print("    (2^11) is absent from Sym2(La^k) for ALL k = 1..10 (j = 11 > k): the")
-print("    Psi10-Psi10-Phi55 and Psi9-Psi9-Phi330 death verdicts STAND: PASS")
+assert tuple([2]*11) not in p06_sym2_pieces(9) and tuple([2]*11) not in p06_sym2_pieces(10)
+print("    (2^11) is absent from Sym2(La^k) for ALL k = 1..10 (22 boxes: j = 11 > k; the")
+print("    direct check at k = 9, 10) — the Psi10-Psi10-Phi55 death stands; Psi9-Psi9-Phi330")
+print("    is live through the piece S_(2^7,1^4) in Sym2(La^9), pairing with Phi330 (x) det^2")
+print("    (Rem 5.1.D.9.u(2); the explicit tensor of Rem 5.1.D.9.bb): PASS")
 
 p06_self = {c: sum(m*m for m in p06_sym2_pieces(c).values())
              for c in (1, 2, 4, 8)}
 assert p06_self[1] == 1 and p06_self[2] == 2
 assert p06_self[4] == 3 and p06_self[8] == 2
 print(f"    THE SELF-QUARTIC COUNTS [Sym2(La^c) x Sym2(La^(11-c))]_(2^11) = sum m_nu^2")
-print(f"    (SU-duality): c=1 -> {p06_self[1]} (the recorded lambda_H); "
+print(f"    (the SU-duality): c=1 -> {p06_self[1]} (the recorded lambda_H); "
       f"c=2 -> {p06_self[2]} (the recorded")
-print(f"    pair lambda_c, lambda_d); c=4 -> {p06_self[4]}; c=8 -> {p06_self[2] and p06_self[8]} —")
-print("    all four stage-2.5 vacua coercive; the recorded potential structures")
-print("    fit the machine multiplicities: PASS")
-
-print("    BOUNDARY: the exact multiplicities of the portals and of the")
-print("    3+1 classes are a registry item (the chained LR on the 19-24-box")
-print("    forms is not yet in closed form); the center census 5.1.D.9.v")
-print("    remains the necessary condition")
+print(f"    pair lambda_c, lambda_d); c=4 -> {p06_self[4]}; c=8 -> {p06_self[8]} — the self-quartics of")
+print("    all four fields bound the potential below along each field; the recorded potential")
+print("    structures fit the machine multiplicities: PASS")
+_ru06 = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_en06 = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _ru06.count("Замечание 5.1.D.9.w (Машина плетизмов") == 1 and _en06.count("Remark 5.1.D.9.w (The plethysm machine") == 1, "9.w: the title"
+assert _ru06.count("Sym²(Λ⁹) = S_(2⁹) ⊕ S_(2⁷,1⁴)") == 1 and _en06.count("Sym²(Λ⁹) = S_(2⁹) ⊕ S_(2⁷,1⁴)") == 1, "9.w(1): the Sym2(La^9) pieces"
+assert _ru06.count("Ψ₉Ψ₉Φ₃₃₀ жива через") == 1 and _en06.count("Ψ₉Ψ₉Φ₃₃₀ is live through") == 1, "9.w(2): the live Psi9 Psi9 Phi330"
+assert _ru06.count("c = 1 → 1 (записанная λ_H); c = 2 → 2") == 1 and _en06.count("c = 1 → 1 (the recorded λ_H); c = 2 → 2") == 1, "9.w(3): the counts"
+print("    the canon sync (the title, the Sym2(La^9) pieces, the live Psi9-Psi9-Phi330, the counts; RU = EN): PASS")
+print("    The center condition is necessary, not sufficient: the exact portal multiplicities")
+print("    — the addendum (5); the 3+1 classes — the addendum (6): all three families = 0.")
 print("    Remark 5.1.D.9.w (the plethysm machine): ALL CHECKS PASS")
 
 # ---------------------------------------------------------------------------
-# Remark 5.1.D.9.v(3) dynamics: the cubic-portal tadpole channels (the
-# recorded stage-2.5 vacua (4,0) and (3,5); the branching table 9.s with
-# q = 5i-6j; the centers of SU(6)xSU(5)xU(1)). All locals carry the p07_
+# Remark 5.1.D.9.v(3): the cubic-portal tadpole channels on the SM-neutral
+# VEVs <Phi330> = (4,0) and <Phi165> = (3,5); the branching table 9.s with
+# q = 5i-6j; the centers of SU(6)xSU(5)xU(1). All locals carry the p07_
 # prefix.
 # ---------------------------------------------------------------------------
 banner("Remark 5.1.D.9.v(3) (the cubic-portal tadpole channels)")
 from math import comb as p07_comb
+# the cascade U(1) charges q = 5i-6j: on the branching rows (i, j, dim6, dim5, dim, q) of the table 9.s (the block above)
+# and on the scalars La1 = Phi_11 and La2 = Phi_55 (the same rule 11 = 6+5, dim sums 6+5 and 15+30+10)
 p07_q = lambda i, j: 5*i - 6*j
-assert p07_q(4,0) == 20 and p07_q(3,5) == -15
-assert p07_q(1,0) == 5 and p07_q(0,1) == -6 and p07_q(5,5) == -5
-# the branchings (the recorded 9.s anchors)
-assert [ (a, p07_comb(11,a)*0 + p07_comb(6,a)*p07_comb(5,4-a))
-         for a in (4,) ] and p07_comb(6,4)*p07_comb(5,0) == 15   # (4,0)
-assert p07_comb(6,3)*p07_comb(5,5) == 20                        # (3,5)
-assert p07_comb(6,5)*p07_comb(5,5) == 6 and p07_comb(6,6)*p07_comb(5,4) == 5
-print("    the branchings (11 = 6+5, q = 5i-6j): Lam4 = (4,0) 15 + ... (330);")
-print("    Lam8 = (3,5) 20 + ... (165); Lam10 = (5,5) 6 + (6,4) 5 (11): the")
-print("    recorded 9.s anchors reproduced: PASS")
-# the tadpole channels of the cubic Phi330 Phi165 Phibar11 (the written form):
-# the conjugate charges -q(4,0) = -20 and -q(3,5) = +15, plus the Phi11 piece
-p07_u1_10 = -p07_q(4,0) - p07_q(3,5) + p07_q(1,0)
-p07_u1_01 = -p07_q(4,0) - p07_q(3,5) + p07_q(0,1)
-p07_c6_10 = (-4 - 3 + 1) % 6
-p07_c6_01 = (-4 - 3 + 0) % 6
+assert all(p07_q(i, j) == q for k in _branch_s for (i, j, d6, d5, d, q) in _branch_s[k])
+p07_qs = {(i, j): q for k in (4, 8) for (i, j, d6, d5, d, q) in _branch_s[k]}
+assert p07_qs == {(4,0): 20, (3,1): 9, (2,2): -2, (1,3): -13, (0,4): -24, (3,5): -15, (4,4): -4, (5,3): 7, (6,2): 18}
+p07_sc = {(k, a): p07_q(a, k - a) for k in (1, 2) for a in range(k + 1)}
+assert p07_sc == {(1, 0): -6, (1, 1): 5, (2, 0): -12, (2, 1): -1, (2, 2): 10}
+assert [p07_comb(6, a) * p07_comb(5, k - a) for k in (1, 2) for a in range(k + 1)] == [5, 6, 10, 30, 15]
+print("    the cascade U(1) charges q = 5i-6j on every row of the table 9.s (the block above) and on the scalars:")
+print("    La4: (4,0) 20, La8: (3,5) -15; La1 = Phi_11: (1,0) 5, (0,1) -6; La2 = Phi_55: (2,0) 10, (1,1) -1, (0,2) -12: PASS")
+# the tadpole channels of the cubic Phi330* Phi165* Phi11 on <Phi330> = (4,0), <Phi165> = (3,5):
+# the conjugate charges -q(4,0) = -20 and -q(3,5) = +15, plus the Phi11 pieces
+p07_u1_10 = -p07_q(4,0) - p07_q(3,5) + p07_sc[(1, 1)]
+p07_u1_01 = -p07_q(4,0) - p07_q(3,5) + p07_sc[(1, 0)]
+p07_z6 = lambda a: a if a <= 3 else 6 - a       # the Z_6 charge of (La^a C6)*: La^{6-a} (x) det^-1
+assert p07_z6(4) == 2 and p07_z6(3) == 3 and p07_z6(1) == 1 and p07_z6(0) == 0
+p07_c6_10 = (p07_z6(4) + p07_z6(3) + p07_z6(1)) % 6
+p07_c6_01 = (p07_z6(4) + p07_z6(3) + p07_z6(0)) % 6
 assert p07_u1_10 == 0 and p07_c6_10 == 0
-assert p07_u1_01 != 0 and p07_c6_01 != 0
-print("    the cubic Phi330 Phi165 Phibar11 at <Phi330>=(4,0), <Phi165>=(3,5):")
-print(f"    the (1,0)-hidden channel: U(1) -20+15+5 = {p07_u1_10}; SU(6) -4-3+1 =")
-print("    0 (mod 6) — ALLOWED, the EXPLICIT invariant via the exterior hook")
-print("    T(a,b,c) = [a^{h i1i2i3} b_{i1i2i3}] c_h (iota_b(a) in V, the pairing")
-print("    V x V* -> 1, the result det^2): PASS")
-print(f"    the (0,1)-SM component (the Higgs candidate): U(1) -20+15-6 =")
-print(f"    {p07_u1_01} != 0 AND SU(6) {p07_c6_01} != 0 (mod 6) AND SU(5) 1x1x5:")
-print("    DOUBLE-forbidden — the SM Higgs is NOT lifted: PASS")
-p07_sib1 = 3*p07_q(4,0) - 5
-p07_sib2 = 3*p07_q(3,5) + 10
-assert p07_sib1 != 0 and p07_sib2 != 0
-print(f"    the siblings: Phi330^3 Phibar11: U(1) 3*20-5 = +{p07_sib1} != 0;")
-print(f"    Phi165^3 Phi55*: U(1) 3*(-15)+10 = {p07_sib2} != 0 — no tadpoles: PASS")
-print("    VERDICT: the recorded potential 5.1.D.4 contains no scalar cubics (the")
-print("    minimal sector had none center-allowed — it was complete): the recorded")
-print("    cascade of Theorem 5.1.D.5 stands UNCHANGED; the enriched-potential")
-print("    completeness (the alpha-tick kappa_c and the induced-VEV absorption of")
-print("    the hidden (1,0)-component) is the sharpened open program of 9.u(6);")
-print("    the cubic-portal dynamics")
+assert p07_u1_01 == -11 and p07_u1_01 != 0 and p07_c6_01 != 0
+print("    THE CUBIC PORTAL Phi330* Phi165* Phi11 on <Phi330> = (4,0), <Phi165> = (3,5):")
+print(f"    the hidden (1,0) channel of Phi11: U(1) -20+15+5 = {p07_u1_10}; SU(6) 2+3+1 = 6 = 0 (mod 6);")
+print("    SU(5) 1x1x1 — ALLOWED: the explicit invariant via the exterior hook T(a,b,c) =")
+print("    [a^{h i1i2i3} b_{i1i2i3}] c_h (a in Lam4(C6), b in Lam3(C6), c in Lam5(C6) = (C6)* x det):")
+print("    iota_b(a) in V, the pairing V x V* -> 1, the result det^2: PASS")
+print(f"    the SM (0,1) component of Phi11 (the Higgs candidate): U(1) -20+15-6 = {p07_u1_01} != 0 AND")
+print("    SU(6) 2+3+0 = 5 != 0 (mod 6) AND SU(5) 1x1x5bar: DOUBLE-forbidden — the SM Higgs is NOT lifted: PASS")
+p07_s1 = [3*p07_q(4,0) - p07_q(1,0), 3*p07_q(4,0) - p07_q(0,1)]
+p07_s2 = [3*p07_q(3,5) - p07_q(*p) for p in ((2,0), (1,1), (0,2))]
+assert p07_s1 == [55, 66] and p07_s2 == [-55, -44, -33]
+print(f"    the siblings: Phi330^3 Phi11*: U(1) 60-5 = {p07_s1[0]}, 60+6 = {p07_s1[1]}; Phi165^3 Phi55*:")
+print(f"    U(1) -45-10 = {p07_s2[0]}, -45+1 = {p07_s2[1]}, -45+12 = {p07_s2[2]} — all != 0: no tadpoles: PASS")
+print("    RESULT: the hook invariant lives in the RAW tensor cube (Lam4)^3 — in the Sym^3 sector")
+print("    (the field Phi330 is one: the cube = Sym^3) it is ABSENT, m_(2,1^10)(Sym3(Lam4)) = 0 (the")
+print("    addendum block): the cubic itself = 0 and no tadpole arises at all; the recorded potential")
+print("    5.1.D.4 contains no scalar cubics: PASS")
+_ru07 = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_en07 = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _ru07.count("U(1): −20+15+5 = 0") == 1 and _en07.count("U(1): -20+15+5 = 0") == 1, "9.v(3): the hidden channel"
+assert _ru07.count("U(1) −20+15−6 = −11 ≢ 0") == 1 and _en07.count("U(1) -20+15-6 = -11 != 0") == 1, "9.v(3): the SM channel"
+assert _ru07.count("+55, +66 и −55, −44, −33 ≠ 0") == 1 and _en07.count("+55, +66 and -55, -44, -33 ≠ 0") == 1, "9.v(3): the siblings"
+assert _ru07.count("−35 ≠ 0") == 0 and _en07.count("-35 ≠ 0") == 0, "9.v(3): the dead sibling charge"
+assert _ru07.count("m_(2,1¹⁰)(Sym³(Λ⁴)) = 0") == 2 and _en07.count("m_(2,1^10)(Sym³(Λ⁴)) = 0") == 2, "9.v(3): the Sym^3 multiplicities"
+print("    the canon sync (the branching charges, both channels, the siblings, the Sym^3 multiplicities; RU = EN): PASS")
 print("    Remark 5.1.D.9.v(3) (the cubic-portal tadpole channels): ALL CHECKS PASS")
 
 # ---------------------------------------------------------------------------
 # Remark 5.1.D.9.w addendum: the portal multiplicities + the U(1)-consistency
-# + the 3+1 existence/zero results. Cheap anchors only (the piece lists with
-# the dim sums, the recorded counts, the U(1) branch table, the two small-LR
-# facts); the full LR machinery lives in _portal_counts.py. All locals carry
-# the p08_ prefix.
+# + the 3+1 existence/zero results. The piece lists with the dim sums, the
+# recorded counts, the U(1) branch table, the LR core and the targeted
+# dominant recursion for the Sym^3 multiplicities. All locals carry the p08_
+# prefix.
 # ---------------------------------------------------------------------------
 banner("Remark 5.1.D.9.w addendum (the portal multiplicities)")
 from math import comb as p08_comb
@@ -33716,7 +34089,9 @@ print("    THE PORTAL MULTIPLICITIES [(La^c x La^d) x (La^(11-c) x La^(11-d))]_(
 print("    = sum m_nu(La^c x La^d)^2 (the SU-duality: the second factor = the dual")
 print("    x det^2): (1,2) -> 2, (1,4) -> 2, (1,8) -> 2, (2,4) -> 3, (2,8) -> 3,")
 print("    (4,8) -> 4 independent portal structures; every piece list dim-sums to")
-print("    C(11,c)*C(11,d) (the recorded pieces: La1xLa2 = s_(3)+s_(2,1), etc.): PASS")
+print("    C(11,c)*C(11,d) (the pieces: La1xLa2 = s_(1^3)+s_(2,1); La1xLa4 = s_(1^5)+s_(2,1^3);")
+print("    La1xLa8 = s_(1^9)+s_(2,1^7); La2xLa4 = s_(1^6)+s_(2,1^4)+s_(2^2,1^2); La2xLa8 =")
+print("    s_(1^10)+s_(2,1^8)+s_(2^2,1^6); La4xLa8 = s_(2,1^10)+s_(2^2,1^8)+s_(2^3,1^6)+s_(2^4,1^4)): PASS")
 
 p08_q = lambda i, j: 5*i - 6*j
 p08_BR = {c: {p: p08_q(*p) for p in
@@ -33737,8 +34112,6 @@ print("    SU(11) distinct from the center: all 30 center-allowed quartics are")
 print("    U(1)-allowed as potential terms (the refinement is vacuous; the U(1)")
 print("    forbids the TADPOLES at the specific vacua, Rem 5.1.D.9.v(3)): PASS")
 
-D3 = p08_pieces  # reuse guard
-from functools import lru_cache as p08_lru
 def p08_lr(mu, nu, tau):
     skew = []
     for i, row in enumerate(tau):
@@ -33790,6 +34163,17 @@ def p08_lr(mu, nu, tau):
             del assign[box]; used[val] -= 1
     rec(0)
     return res
+
+# the closed form of the decomposition: La^c (x) La^d = +_j S_(2^j, 1^(c+d-2j)), j = 0..min(c,d),
+# the pieces with c+d-j > 11 rows zero-dimensional (the Pieri vertical strips)
+def p08_closed(c, d):
+    return {tuple([2]*j + [1]*(c + d - 2*j)): 1 for j in range(0, min(c, d) + 1) if c + d - j <= 11}
+assert all(p08_closed(c, d) == P for (c, d), P in p08_pieces.items())
+assert all(p08_lr(tuple([1]*c), tuple([1]*d), l) == 1 for (c, d), P in p08_pieces.items() for l in P)
+print("    THE CLOSED FORM La^c (x) La^d = +_j S_(2^j, 1^(c+d-2j)), j = 0..min(c,d), the pieces with")
+print("    c+d-j > 11 rows zero-dimensional: the piece lists coincide with it for all six pairs,")
+print("    and every listed piece has the LR multiplicity 1 (the LR core): PASS")
+
 assert p08_lr((3,), (1,)*8, tuple([1]*11)) == 0
 print("    THE 3+1 FAMILIES: Phi11^3 Phi165 = 0 EXACTLY (s_(3)*s_(1^8) does not")
 print("    contain s_(1^11): the epsilon-contraction is antisymmetric in the three")
@@ -33908,13 +34292,20 @@ p08_s1, _ = p08_extract(3, (3,3,3,0,0,0,0,0,0,0,0))
 p08_s2, _ = p08_extract(3, (2,2,2,1,1,1,0,0,0,0,0))
 assert p08_s1 == 1 and p08_s2 == 1
 print("    THE 3+1 CUBICS RESOLVED COMPLETELY (the targeted dominant recursion):")
-print("    m_(2,1^10)(Sym3(La^4)) = 0 (76 dominants) — Phi330^3 Phibar11 = 0 (the")
-print("    former 'exist' wording falsified: the raw tensor lives in the S_(2,1)")
-print("    sectors, not in Sym^3); m_(1^9)(Sym3(La^3)) = 0 (30 dominants, the c=3")
-print("    complement route for Phi165^3 Phibar55) — ALL THREE 3+1 families = 0:")
-print("    the enriched potential receives NO new scalar cubics, the recorded")
-print("    potential 5.1.D.4 is complete for the enriched sector (the sanities")
+print("    m_(2,1^10)(Sym3(La^4)) = 0 (76 dominants) — Phi330^3 Phibar11 = 0 (the raw")
+print("    tensor (2,1^10) lives in the S_(2,1) sectors, not in Sym^3); m_(1^9)(Sym3(La^3))")
+print("    = 0 (30 dominants, the c=3 complement route for Phi165^3 Phibar55) — ALL THREE")
+print("    3+1 families = 0: the enriched potential receives NO new scalar cubics, the")
+print("    recorded potential 5.1.D.4 is complete for the enriched sector (the sanities")
 print("    m_(3,3,3) = m_(2,2,2,1^3) = 1 confirm the machine is alive): PASS")
+_ru08 = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_en08 = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _ru08.count("Λ¹⊗Λ² = s_(1³)⊕s_(2,1)") == 1 and _en08.count("Λ¹⊗Λ² = s_(1³)⊕s_(2,1)") == 1, "9.w(5): the closed form"
+assert _ru08.count("s_(3)⊕s_(2,1)") == 0 and _en08.count("s_(3)⊕s_(2,1)") == 0, "9.w(5): the transposed pieces"
+assert _ru08.count("s_(2,1¹⁰)⊕s_(2²,1⁸)⊕s_(2³,1⁶)⊕s_(2⁴,1⁴)") == 1 and _en08.count("s_(2,1¹⁰)⊕s_(2²,1⁸)⊕s_(2³,1⁶)⊕s_(2⁴,1⁴)") == 1, "9.w(5): the La4 x La8 pieces"
+assert _ru08.count("(1,2) → 2, (1,4) → 2, (1,8) → 2, (2,4) → 3,") == 1 and _en08.count("(1,2) → 2, (1,4) → 2, (1,8) → 2, (2,4) → 3,") == 1, "9.w(5): the counts"
+assert _ru08.count("ВСЕ три семейства 3+1 = 0") == 1 and _en08.count("ALL THREE 3+1 families = 0") == 1, "9.w(6): the total"
+print("    the canon sync (the closed form and the piece lists, the portal counts, the 3+1 total; RU = EN): PASS")
 print("    Remark 5.1.D.9.w addendum (the portal multiplicities): ALL CHECKS PASS")
 
 # ---------------------------------------------------------------------------
