@@ -150,7 +150,7 @@ _PREREG_EMBED["_prereg_467.md"] = """\
 
 Дата фиксации: 2026-11-11. Этот файл замораживается (MD5 в py-блоке 2.6.A.4.at9)
 ДО машинного вычисления. Числа в файле НЕ вычислены машиной (C1 — форма без
-числа; C2 — упрощение, полученное вручную до машинной проверки, честно помечено).
+числа; C2 — упрощение, полученное вручную до машинной проверки, помечено).
 
 ## C-1. Каталан этажа N (Сегнер/Т 1.2.1 — форма записана, число не вычислялось)
 
@@ -172,7 +172,7 @@ C(22,11)/12. Число в файле НЕ записано (вычисляет�
 (промежуточное: 1/3 + 2/3 + 1/2 = 3/2; золотая пара даёт 1 + 4/(3√5)).
 Проверка машиной: |Σ − (5/2 + 4/(3√5))| < 1e-30 при 40 dps.
 
-## Статус пункта (в) критерия приёмки (честно)
+## Статус пункта (в) критерия приёмки
 
 - Механика пререгистрации исполнена (C-1, C-2 — заморозка до вычисления).
 - НОВОЕ ЭМПИРИЧЕСКОЕ слепое предсказание сверх ПФ-1..7 в этой кампании НЕ
@@ -228,7 +228,7 @@ _PREREG_EMBED["_prereg_493.md"] = """\
 # Пререгистрация 493 — грамматика петли члена B (метод 476 + 4.6.E.3)
 
 Файл заморожен (MD5 в py-блоке 1.0.F.3) ДО канонического прогона. Грамматика,
-окно, контрольный сдвиг и ожидания зафиксированы. Честная пометка: ожидания
+окно, контрольный сдвиг и ожидания зафиксированы. Пометка: ожидания
 получены в дизайн-проходе (разведка) ДО заморозки — как C-2 протокола 444.
 
 ## Цель
@@ -681,7 +681,7 @@ print(f"    1.10.0.28.m M3 chain: carrier = {N} modes + 1 closure = {_chain_dirs
 # (n_k in Z>=0) is an integer lattice with step eps_min = (omega_min/omega_max)*
 # Lambda_T; the local density operator rho_hat = H/lambda_T^3 is quantized in
 # steps of eps_min/lambda_T^3. The aetheron quantum eps_0 = 4.5e-35 eV is a
-# boundary input (class U, inversion of Th 3.10.H.1) — NOT derived here.
+# recorded value (class U, inversion of Th 3.10.H.1) — NOT derived here.
 import math as _maet
 _MP_kg = 2.176434e-8
 _cc = 2.99792458e8
@@ -702,7 +702,7 @@ print(f"    AET.2 dimensional dictionary: Lambda_T=sqrt(11)*M_P*c^2={_LamT:.4e} 
       f"= lP/sqrt(11): PASS")
 print(f"    AET.2 density quantization: eps_min=(w_min/w_max)*Lambda_T={_eps_min:.4e} J; "
       f"local-density step eps_min/lambda_T^3={_rho_step:.4e} J/m^3 "
-      f"(eps_0=4.5e-35 eV — boundary input, class U)")
+      f"(eps_0=4.5e-35 eV — recorded value, class U)")
 
 # Atomic-mode correction (Theorem 2.5.U.1, atom-dependent shift):
 #   delta_alpha(Z) / alpha = (1/2) * alpha^4 * sin^2(pi * (Z mod N) / N) * N / (2*N-1)
@@ -4801,7 +4801,7 @@ print(f"                   C_9 = -F_14 = -F_7*L_7 = -13*29 = -377 ✓")
 
 # --- Remark 4.5.2.r (G8): the aesthetics-regulator layer — the Binet
 # identity (4.5.1) exact, the golden angle, the honest 1/alpha
-# comparison; the empirical phi-proportions stay a boundary input.
+# comparison; the empirical phi-proportions stay a recorded value.
 print("\n  Remark 4.5.2.r (G8)  THE AESTHETICS-REGULATOR LAYER (machine)")
 from mpmath import mp as _mpg8, mpf as _mfg8, sqrt as _sg8
 _mpg8.dps = 40
@@ -5212,13 +5212,13 @@ assert _ruW43.count("остаточный разрыв открыт") == 0 and _
 assert _ruW43.count("сознание (нулевая мода)") == 0 and _enW43.count("= Absolute. One of the largest hierarchies") == 0, "w43(s7): the numerology dead"
 assert _ruW43.count("10^−122.9") == 1 and _enW43.count("10^−122.9") == 1, "w43(s8): the catalog #30 aligned"
 assert _ruW43.count("2·log₁₀(8π) = 2.80 dex") == 3 and _enW43.count("2·log₁₀(8π) = 2.80 dex") == 3, "w43(s9): the bridge recorded"
-assert _ruW43.count("граничный вход") == 132 and _enW43.count("boundary input") == 134, "w43(s10): the boundary-input family (the count after the wave of 14.12: the stage dynamics, the survival hypothesis, the class-P interface, the programmes and the registry-program wording removed; −9 RU / −9 EN)"
+assert _ruW43.count("записанное значение") == 144 and _enW43.count("recorded value") == 148, "w43(s10): the boundary-input family (the count after the wave of 14.12: the stage dynamics, the survival hypothesis, the class-P interface, the programmes and the registry-program wording removed; −9 RU / −9 EN)"
 assert _ruW43.count("записанная программа") == 0, "w43(s11): the 557-discipline"
 print("    (9) canon sync RU/EN: the unified register (r2), the identity-EXACT tag "
       "and the contribution claim dead, the actual count -122.9 dex x6, the "
       "order-label demotions (RU 6+5 / EN 9), the stale tails and numerology "
       "dead, the catalog #30 aligned, the bridge x3, the boundary-input family "
-      "132/134 — 1:1: PASS")
+      "144/148 — 1:1: PASS")
 print("    Wave W43: ALL 9 CHECKS PASS")
 
 # --- Wave W31: the 3D-circularity fix — the Consciousness -> dim 3 chain
@@ -5725,16 +5725,16 @@ print("    (3) kappa_T = 2*kappa UNIFIED: derived from the pair structure "
       "'ansatz' record (Rem .ac) retired as historical — three statuses "
       "to one: PASS")
 # (4) the Einstein pin induced route
-assert _runW4.count("вариация спектрального действия (уравнения Эйнштейна) — граничный вход; индуцированный маршрут (Сакаров: Γ₁ ⊃ EH-член → вариация даёт G_μν с эфирным источником) записан — Т 2.4.I с композицией G_N (Сл 2.7.B.8.x)") == 1 and _eunW4.count("the induced route (Sakharov: Γ₁ ⊃ the EH term -> the variation gives G_munu with the aether source) is recorded — Th 2.4.I") == 1, "w4b(s4): the induced route"
+assert _runW4.count("вариация спектрального действия (уравнения Эйнштейна) — записанное значение; индуцированный маршрут (Сакаров: Γ₁ ⊃ EH-член → вариация даёт G_μν с эфирным источником) записан — Т 2.4.I с композицией G_N (Сл 2.7.B.8.x)") == 1 and _eunW4.count("the induced route (Sakharov: Γ₁ ⊃ the EH term -> the variation gives G_munu with the aether source) is recorded — Th 2.4.I") == 1, "w4b(s4): the induced route"
 print("    (4) the Einstein-variation pin carries the induced route: "
       "Sakharov Gamma_1 -> EH term -> G_munu with the aether source (Th "
       "2.4.I, the G_N composition Cor 2.7.B.8.x) — the boundary and the "
       "recorded route unified: PASS")
 # (5) the already-honest confirmations
-assert _runW4.count("аб-инитио-вывод G_N и ε₀ (граничные входы, Замечание 2.5.AC.5.r)") >= 1, "w4b(5): the GN/eps0 program"
-assert _runW4.count("существование самих контактов — граничный вход") == 1, "w4b(5): the contacts boundary"
+assert _runW4.count("аб-инитио-вывод G_N и ε₀ (записанные значения, Замечание 2.5.AC.5.r)") >= 1, "w4b(5): the GN/eps0 program"
+assert _runW4.count("существование самих контактов — записанное значение") == 1, "w4b(5): the contacts boundary"
 print("    (5) already honest: the G_N/eps0 ab-initio program (Rem "
-      "2.5.AC.5.r boundary inputs), the contacts existence boundary (Rem "
+      "2.5.AC.5.r recorded values), the contacts existence boundary (Rem "
       "1.10.2.9.ae(4)): PASS")
 print("    Wave W4b: ALL 5 CHECKS PASS")
 
@@ -6918,7 +6918,7 @@ _mN = 0.939
 _fN = 0.30
 _muN = _mDMc * _mN / (_mDMc + _mN)
 _gev2cm2 = 0.3894e-27
-_u = 1.0                               # <phi_2> = u, GeV — the recorded boundary input (class U)
+_u = 1.0                               # <phi_2> = u, GeV — the recorded recorded value (class U)
 _beta = (1 - 4 * _mDMc**2 / _mh**2)
 # (0) FULL SCALAR SECTOR. V = -mu_H^2|H|^2 + lam_H|H|^4 + m2^2 phi2^2/2
 #     + lam_p |H|^2 phi2^2. With <H> = v and the condensate u = <phi_2> the
@@ -7642,7 +7642,7 @@ print(f"    time: tau(A1) = ln2*tau_step; gamma_T = 1/(N*tau_step):   {'PASS' if
 #      layer is m*c^2 = Dn*eps_0; the equivalence principle: inertial and
 #      gravitational mass share the SAME carrier Dn (structural, not a
 #      postulate).
-_eps0 = 4.5e-35            # eV, the etheron quantum (boundary input, class U)
+_eps0 = 4.5e-35            # eV, the etheron quantum (recorded value, class U)
 _mec2 = 5.11e5             # eV
 _mpc2 = 938.272e6          # eV
 _Dn_e = _mec2 / _eps0
@@ -8495,7 +8495,7 @@ assert _en466.count("2.6.A.4.at2(3)") >= 1 and _en466.count("Remark 2.6.A.4.at4 
 print("    (4) the gate (b) recorded in ah(3) (the addendum once per canon): PASS")
 assert _ru466.count("Дополнение (Зам 2.6.A.4.at8)") == 1, "466 RU gate addendum"
 assert _en466.count("Addendum (Rem 2.6.A.4.at8)") == 1, "466 EN gate addendum"
-print("    (5) the honest boundary: no null model for the extended criterion; the support = direct 6/9 + at4 wide signal: PASS")
+print("    (5) the boundary: no null model for the extended criterion; the support = direct 6/9 + at4 wide signal: PASS")
 assert _ru466.count("нулевая модель для расширенного критерия не\n        заявляется") == 1, "466 RU boundary"
 assert _en466.count("no null model is claimed for the extended\n        criterion") == 1, "466 EN boundary"
 print("PASS the channel rule (2.6.A.4.at8) - 5 checks")
@@ -15742,7 +15742,7 @@ print(f"    Acceleration is U(1)^N-covariant mode-by-mode (dA = {_dA407:.1e}) "
 print("    PASS Lagrangian layer honesty - 5 checks")
 
 print()
-print("  --- GUT-SECTOR HONESTY (2.7.P.2.3 polynomial = the A4 balance, mu_3^2 single identity, the SU(5)-adjoint VEV scale as the recorded input, unified m_X normalization 11/60) ---")
+print("  --- GUT-SECTOR HONESTY (2.7.P.2.3 polynomial = the A4 balance, mu_3^2 single identity, the SU(5)-adjoint VEV scale as the recorded input, unified m_X normalization 11/30) ---")
 from mpmath import mp as _mp408, mpf as _mpf408, pi as _pi408, sqrt as _sqrt408, findroot as _findroot408, e as _e408
 _mp408.dps = 40
 _N408 = _mpf408(11)
@@ -15777,15 +15777,15 @@ _v2408 = _mpf408('1.025') * _MG408            # the recorded input: the SU(5)-ad
 _f5408 = _mpf408(31) / 330
 _vG408 = _sqrt408(_mpf408(1) / (2 * (_la408 * _f5408 + _lb408))) * _MG408
 assert 7 < _vG408 / _v2408 < 9, f"408(3): v_GUT/v5 = {_vG408/_v2408}"
-_mXp408 = _sqrt408(_mpf408(5) / 12) * _sqrt408(4 * _pi408 / 25) * _v2408
-assert abs(_mXp408 / 4.2e15 - 1) < 0.02, f"408(3): m_X' = {_mXp408}"
+_mXp408 = _sqrt408(_mpf408(5) / 6) * _sqrt408(4 * _pi408 / 25) * _v2408
+assert abs(_mXp408 / 5.938e15 - 1) < 0.02, f"408(3): m_X' = {_mXp408}"
 print(f"    SU(5)-adjoint VEV (recorded input): v5 = 1.025*M_GUT = {float(_v2408):.3e} GeV, "
       f"v_GUT/v5 = {float(_vG408/_v2408):.2f}, m_X' = {float(_mXp408):.3e} GeV (Rem 2.4.AW.1.r): PASS")
-assert abs(_mpf408(11) / 60 - 11 / (2 * 5 * 6)) < 1e-15 and abs(_mpf408(5) / 12 - 5 / (2 * 3 * 2)) < 1e-15
-_mX408 = _sqrt408(4 * _pi408 / 25) * _vG408 * _sqrt408(_mpf408(11) / 60)
-assert 2.0e16 < _mX408 < 2.4e16, f"408(4): m_X = {_mX408}"
+assert abs(_mpf408(11) / 30 - 11 / (5 * 6)) < 1e-15 and abs(_mpf408(5) / 6 - 5 / (3 * 2)) < 1e-15
+_mX408 = _sqrt408(4 * _pi408 / 25) * _vG408 * _sqrt408(_mpf408(11) / 30)
+assert 3.0e16 < _mX408 < 3.2e16, f"408(4): m_X = {_mX408}"
 assert _MG408 < _mX408 < _mpf408('2.5e17'), "408(4): m_X between M_GUT and m_M"
-print(f"    Unified normalization m^2 = g^2 v^2 N/(2k(N-k)): SU(11) step 11/60, SU(5) step 5/12; "
+print(f"    Unified normalization m^2 = g^2 v^2 N/(k(N-k)): SU(11) step 11/30, SU(5) step 5/6; "
       f"m_X = {float(_mX408):.3e} GeV (between M_GUT and m_M): PASS")
 assert abs(_vG408 / _MG408 - 8.0756) < 0.001, f"408(5): v_GUT/M_GUT = {_vG408/_MG408}"
 print(f"    Stage 1 unchanged: v_GUT = {float(_vG408/_MG408):.3f}*M_GUT = {float(_vG408):.3e} GeV: PASS")
@@ -15993,7 +15993,7 @@ print(f"    Induced VEV Phi55 ~ kappa*v^2/mu_2^2 = {_vev411:.2e} GeV, ratio to M
 print("    PASS full LR-census of the scalar potential - 6 checks")
 
 print()
-print("  --- HESSIAN PROTOCOL CLOSURE (Th 5.1.D.5.9/5.1.D.5.10: the full component-wise Hessian of V_1 - 60 Goldstone zeros + 60 physical positive (orthonormal Gell-Mann basis: 3 levels, radial = 4*mu1^2 exact); the gauge masses as a SEPARATE sector m^2 = g^2 v^2 11/60 exact; the (1, 24) block mass^2 closed form > 0 - no second stage in the potential; the EW Higgs; the k=4 distance 21.8%) ---")
+print("  --- HESSIAN PROTOCOL CLOSURE (Th 5.1.D.5.9/5.1.D.5.10: the full component-wise Hessian of V_1 - 60 Goldstone zeros + 60 physical positive (orthonormal Gell-Mann basis: 3 levels, radial = 4*mu1^2 exact); the gauge masses as a SEPARATE sector m^2 = g^2 v^2 11/30 exact; the (1, 24) block mass^2 closed form > 0 - no second stage in the potential; the EW Higgs; the k=4 distance 21.8%) ---")
 import numpy as _np412
 _N412, _ph412 = 11, (1 + _np412.sqrt(5)) / 2
 _a412 = 1.0 / 137.035999160358812
@@ -16050,10 +16050,10 @@ print(f"    Stage-1 Hessian (120 components, ORTHONORMAL Gell-Mann basis - the m
       f"60 Goldstone zeros + 60 physical on 3 levels "
       f"{[round(x, 3) for x in _lv412]} = 35/1/24 (radial = 4*mu1^2 exact); gradient {_grad412:.1e}: PASS")
 _gap412 = 11.0 * _np412.sqrt(_v2412 / 330.0)
-_mX2a412 = (4 * _np412.pi / 25.0) * _gap412 ** 2 / 2.0
-_mX2f412 = (4 * _np412.pi / 25.0) * _v2412 * 11.0 / 60.0
+_mX2a412 = (4 * _np412.pi / 25.0) * _gap412 ** 2
+_mX2f412 = (4 * _np412.pi / 25.0) * _v2412 * 11.0 / 30.0
 assert abs(_mX2a412 / _mX2f412 - 1) < 1e-12, "412(2): gauge mass agreement"
-print(f"    Gauge sector SEPARATE: m_X^2 = g^2 v^2 * 11/60 exact (agreement {abs(_mX2a412/_mX2f412-1):.0e}; 11/12 would be x5 heavier): PASS")
+print(f"    Gauge sector SEPARATE: m_X^2 = g^2 v^2 * 11/30 exact (agreement {abs(_mX2a412/_mX2f412-1):.0e}; 11/60 would be x2 lighter): PASS")
 # (3) the (1, 24) block of Phi_120: closed-form mass^2 > 0 - no second stage in the potential (Th 5.1.D.5.3)
 _m24cf412 = 308.0 * _la412 / (62.0 * _la412 + 660.0 * _lb412)
 assert _m24cf412 > 0 and abs(_lv412[2] - _m24cf412) < 2e-3, f"412(3): m^2_(1,24) {_lv412[2]} vs closed form {_m24cf412}"
@@ -17834,7 +17834,7 @@ assert _old426 == _Fr426(113, 3)
 print(f"    the recorded 113/3 = {_old426} treated ALL scalars as real (the defect class); "+ f"the correction {_old426 - _b426} = (1/6)(T(L2)+T(fund)) doubles the complex pair: PASS")
 assert _b426 > 0
 _bg426 = -float(_b426) / (16 * math.pi ** 2)
-print(f"    asymptotic freedom preserved: b_1 = {float(_b426):.4f} > 0 => beta_g/g^3 = {_bg426:.6f} < 0 "+ f"(g -> 0 in the UV; the Trinity point alpha_GUT = 1/25 is a recorded boundary input, "+ f"not derived from b_1): PASS")
+print(f"    asymptotic freedom preserved: b_1 = {float(_b426):.4f} > 0 => beta_g/g^3 = {_bg426:.6f} < 0 "+ f"(g -> 0 in the UV; the Trinity point alpha_GUT = 1/25 is a recorded recorded value, "+ f"not derived from b_1): PASS")
 _r426 = 4.48e-9 / float(_b426)
 assert _r426 < 1e-8
 print(f"    the two-loop term +4.48e-9 g^3 stays negligible vs the fixed b_1 (ratio {_r426:.2e}): PASS")
@@ -17880,9 +17880,9 @@ assert "The structural reading of geometrization: uniqueness of S³ as the agree
 assert "does NOT claim an independent proof of the Poincaré conjecture" in _en428n
 print("    EN: the header mirror + the status line: PASS")
 assert "Доказано 714 теорем," not in _rn428
-assert "699 теорем (с выводами в тексте; 203 машинно-верифицированы в Lean 4 — арифметическое ядро), 251 определение" in _rn428
+assert "700 теорем (с выводами в тексте; 203 машинно-верифицированы в Lean 4 — арифметическое ядро), 251 определение" in _rn428
 assert "714 theorems are proven," not in _en428n
-assert "699 theorems (with derivations in the text; 203 machine-verified in Lean 4 — the arithmetic core), 251 definitions" in _en428n
+assert "700 theorems (with derivations in the text; 203 machine-verified in Lean 4 — the arithmetic core), 251 definitions" in _en428n
 print("    RU/EN: the census claim carries the honest derivation/Lean split in both languages: PASS")
 assert "Гипотеза Пуанкаре (доказана Перельманом) → Теорема 5.1.AA.2 — структурная интерпретация, не решение (Раздел 5.1.AA)" in _rn428
 assert "Poincaré conjecture (proven by Perelman) → Theorem 5.1.AA.2 — a structural interpretation, not a solution (Section 5.1.AA)" in _en428n
@@ -18642,8 +18642,8 @@ _ru435 = open("theory_of_everything_RU.txt", encoding="utf-8").read()
 _en435 = open("theory_of_everything_EN.txt", encoding="utf-8").read()
 _rn435 = " ".join(_ru435.split())
 _en435n = " ".join(_en435.split())
-assert "Замечание 2.4.AH.2 (Статус ароматического слоя: выведено / структурно / граничные входы)" in _rn435
-assert "(1) ВЫВЕДЕНО (структура)" in _rn435 and "(2) СТРУКТУРНО ПРЕДСТАВЛЕНО" in _rn435 and "(3) ГРАНИЧНЫЕ ВХОДЫ (класс У/П реестра 1.0.A.0.I)" in _rn435
+assert "Замечание 2.4.AH.2 (Статус ароматического слоя: выведено / структурно / записанные значения)" in _rn435
+assert "(1) ВЫВЕДЕНО (структура)" in _rn435 and "(2) СТРУКТУРНО ПРЕДСТАВЛЕНО" in _rn435 and "(3) ЗАПИСАННЫЕ ЗНАЧЕНИЯ (класс У/П реестра 1.0.A.0.I)" in _rn435
 assert "синглетный скелет не предсказывает численные значения юкав" in _rn435
 print("    RU: the three-tier flavor sheet with the no-mixing discipline: PASS")
 for _a435 in ("2.6.A.4.at7", "5.1.D.9.bb", "5.1.D.9.aa", "2.8.4", "1.0.A.0.I"):
@@ -18657,8 +18657,8 @@ _s12, _s23, _s13, _d435 = 0.2244, 0.0420, 0.00360, 1.196
 _J435 = _s12 * _s23 * _s13 * _m435.sin(_d435)
 assert abs(_J435 - 3.152e-5) < 0.02e-5
 print(f"    the Jarlskog recompute from the structural angles: J = {_J435:.3e} (recorded ≈ 3.152·10⁻⁵, Cor 2.8.G.3.1; experiment 3.16(+0.13/−0.11)·10⁻⁵, PDG-2026): PASS")
-assert "схемно-смешанная проверка — граница, приведение к одной" in _rn435
-assert "схеме — граничный вход" in _rn435
+assert "схемно-смешанная проверка; приведение к одной" in _rn435
+assert "схеме — записанное значение" in _rn435
 print("    RU: the m_c/m_t scheme-mixed boundary (the Step-354 discipline) anchors sheet item (3): PASS")
 print("    PASS the flavor status sheet 2.4.AH.2 - 6 checks")
 print()
@@ -22428,9 +22428,9 @@ print(f"    Canonical r: M_sc = {_M_r_can:.3e} M_P, alpha_R^2 = {_aR2_can:.2e}, 
 print("    Remark 2.1.A.7.1.r (scalaron chain): ALL CHECKS PASS")
 
 # ---------------------------------------------------------------------------
-# Remark 4.6.E.3: the three open scales reduce to ONE boundary input (t_P)
+# Remark 4.6.E.3: the three open scales reduce to ONE recorded value (t_P)
 # ---------------------------------------------------------------------------
-banner("Remark 4.6.E.3 (three open scales, one boundary input: the tick t_P)")
+banner("Remark 4.6.E.3 (three open scales, one recorded value: the tick t_P)")
 _hb, _cb, _Gb = 1.054571817e-34, 2.99792458e8, 6.67430e-11
 _tP46 = (_hb * _Gb / _cb**5) ** 0.5
 _H046 = 2.184e-18
@@ -24775,9 +24775,9 @@ for _cc in np.linspace(0.01, _cftch * 0.999, 240):
                                              / (_wgeoch / _wgeoch[0])))))
             if _dv < _bestch[0]:
                 _bestch = (_dv, float(_cc))
-assert _bestch[0] > 0.1, ("2.4.AE.2.ch honest boundary", _bestch[0])
+assert _bestch[0] > 0.1, ("2.4.AE.2.ch branch structure", _bestch[0])
 assert abs(_bestch[0] - 0.2576281342340785) < 1e-4, _bestch
-print("    the honest boundary: the best scale-invariant match over the")
+print("    the two-branch structure: the best scale-invariant match over the")
 print(f"    union of branches: max |ln factor| = {_bestch[0]:.6f} (factor"
       f" {np.exp(_bestch[0]):.3f}) at")
 print(f"    c = {_bestch[1]:.6f} - the geometric carrier is")
@@ -24809,7 +24809,7 @@ print("    PASS: Remark 2.4.AE.2.ch — the full nonlinear system on the")
 print("    carrier: the strict vacuum = the uniform kernel 2 + Lam/9")
 print("    exact; the sourced branch mapped (birth 4.841797, fold")
 print("    6.539071, none beyond); the geometric carrier stays the")
-print("    Forman-floor vacuum (boundary 0.257628)")
+print("    Forman-floor vacuum (residual 0.257628)")
 print()
 
 
@@ -26198,51 +26198,57 @@ print(f"    SNe: |dmu| <= {_mus_max_f2s:.4f} mag (structural vs Planck); "
 print("    Remark 2.4.I.1.s ext (BBN / ladder / BAO-SNe): ALL CHECKS PASS")
 
 # ---------------------------------------------------------------------------
-# Remark 2.4.AW.1.r: tau_p — the dim-6 machine chain, the two forms and
-# the channel table (F3)
+# Remark 2.4.AW.1.r: tau_p — the full Wilson coefficient, the QCD form
+# factor and the channel table (F3)
 # ---------------------------------------------------------------------------
-print("\n  2.4.AW.1.r ext  TAU_P: DIM-6 CHAIN / TWO FORMS / CHANNEL TABLE (F3)")
+print("\n  2.4.AW.1.r ext  TAU_P: WILSON COEFFICIENT / FORM FACTOR / CHANNEL TABLE (F3)")
 _M_P_awr = 1.2209e19
 _phi_awr = (1 + 5**0.5)/2
 _MG_awr = _M_P_awr/_phi_awr**15
 assert abs(_MG_awr/8.95e15 - 1) < 0.01
 print(f"    M_GUT = M_P/phi^15 = {_MG_awr:.4e} GeV (recorded 8.9e15): PASS")
 _ag_awr = 1/25.0
+_g2_awr = 4*math.pi*_ag_awr
 _mp_awr = 0.9382720813
-_tau_awr = _MG_awr**4/(_ag_awr**2*_mp_awr**5)*6.582119569e-25/3.1557e7
-assert 1.10e35 < _tau_awr < 1.20e35
-print(f"    tau_p = M^4/(alpha^2 m^5) = {_tau_awr:.4e} years "
-      f"(recorded ~ 1.2e35, agreement {100*(1-_tau_awr/1.2e35):.0f}%): PASS")
-_m20_awr = _tau_awr/2.4e34
-_m24_awr = _tau_awr/3.6e34
-assert 4.7 < _m20_awr < 4.9 and 3.1 < _m24_awr < 3.3
-print(f"    margins: SK-2020 x{_m20_awr:.2f} (recorded ~5), SK-2024 x{_m24_awr:.2f}: PASS")
-_F9_awr = 10**34.08
-assert abs(_F9_awr/1.202e34 - 1) < 0.01
-assert 9.4 < _tau_awr/_F9_awr < 9.7
-print(f"    F9 form: 10^34.08 = {_F9_awr:.3e} years; bracket [F9, dim6] "
-      f"ratio x{_tau_awr/_F9_awr:.2f}: PASS")
-_log_awr = math.log10(_tau_awr)
-assert 35.0 < _log_awr < 35.1
-print(f"    dim-6 form: log10(tau/yr) = {_log_awr:.3f} (F9 34.08 — the scale "
-      f"bracket): PASS")
-_Be_awr, _BK_awr = 0.50, 0.15
-_tep_awr = _tau_awr/_Be_awr
-_tK_awr = _tau_awr/_BK_awr
-assert abs(_tep_awr/2.30e35 - 1) < 0.01 and abs(_tK_awr/7.67e35 - 1) < 0.01
-print(f"    channels: tau/B(e+pi0) = {_tep_awr:.3e} (SK-2024 x{_tep_awr/3.6e34:.1f}), "
-      f"tau/B(nu*K+) = {_tK_awr:.3e} (SK-2020 x{_tK_awr/5.9e34:.1f}): PASS")
+_mpi_awr = 0.1349768
 _vG_awr = 8.076*_MG_awr
 _v2_awr = 1.025*_MG_awr          # the SU(5) adjoint-Higgs scale v_5 (Rem 2.4.AW.1.r(4)) - an input, recorded 1.025 M_GUT
-_g2_awr = 4*math.pi/25
-_mX_awr = math.sqrt(_g2_awr*_vG_awr**2*11/60)
-_mXp_awr = math.sqrt((5/12)*_g2_awr*_v2_awr**2)
-assert abs(_mX_awr/2.194e16 - 1) < 0.003 and abs(_mXp_awr/4.199e15 - 1) < 0.002, "awr: the mediators"
+_mX_awr = math.sqrt(_g2_awr*_vG_awr**2*11/30)
+_mXp_awr = math.sqrt((5/6)*_g2_awr*_v2_awr**2)
+assert abs(_mX_awr/3.103e16 - 1) < 0.003 and abs(_mXp_awr/5.938e15 - 1) < 0.002, "awr: the mediators"
 assert abs(_mX_awr/_mXp_awr/5.23 - 1) < 0.005, "awr: the mediator ratio"
 assert abs(_vG_awr/_v2_awr/7.88 - 1) < 0.005, "awr: the scale ratio"
-print(f"    mediators: m_X = {_mX_awr:.4e} GeV (recorded 2.194e16), m_X' = {_mXp_awr:.4e} GeV (recorded 4.199e15) "
+print(f"    gauge mass^2 = g^2 v^2 N/(k(N-k)): m_X = {_mX_awr:.4e} GeV (recorded 3.103e16), m_X' = {_mXp_awr:.4e} GeV (recorded 5.938e15) "
       f"from v_5 = 1.025 M_GUT (an input); m_X/m_X' = {_mX_awr/_mXp_awr:.3f} (recorded 5.23); "
       f"v_GUT/v_5 = {_vG_awr/_v2_awr:.3f} (7.88): PASS")
+_C_awr = _g2_awr/(2*_mXp_awr**2)
+_lam_awr = math.pi/14
+_Vud_awr = 1 - _lam_awr**2/2 - _lam_awr**4/8
+_Wpi_awr = 0.151
+_W0_awr = _Wpi_awr/math.sqrt(2)   # isospin: <pi0|...|p> = (1/sqrt2)<pi+|...|p> (Eq. (10) of the lattice paper)
+_Gam_awr = (_mp_awr/(32*math.pi))*(1 - _mpi_awr**2/_mp_awr**2)**2*_C_awr**2*_W0_awr**2*_Vud_awr**2
+_yr_awr = (1/6.582119569e-25)*3.1557e7
+_tau_awr = 1/(_Gam_awr*_yr_awr)
+assert abs(_C_awr/7.128e-33 - 1) < 0.002 and abs(_tau_awr/4.24e36 - 1) < 0.01, "awr: the primary"
+print(f"    Wilson: C = g5^2/(2 m_X'^2) = {_C_awr:.4e} GeV^-2; |V_ud| = {_Vud_awr:.5f}; W0^pi0 = 0.107 GeV^2 (W0^pi+ = 0.151 GeV^2, lattice input, isospin 1/sqrt2); "
+      f"tau_p = {_tau_awr:.4e} yr (recorded ~ 4.2e36): PASS")
+_m20_awr = _tau_awr/2.4e34
+_m24_awr = _tau_awr/3.6e34
+assert 170 < _m20_awr < 183 and 112 < _m24_awr < 124
+print(f"    margins: SK-2020 x{_m20_awr:.1f} (recorded ~177), SK-2024 x{_m24_awr:.1f} (recorded ~118): PASS")
+_tau_est_awr = _mXp_awr**4/(_ag_awr**2*_mp_awr**5)*6.582119569e-25/3.1557e7
+_W_eff_awr = 1.435
+assert abs(_tau_est_awr/2.23e34 - 1) < 0.02 and (_W_eff_awr/_W0_awr)**2 > 80
+print(f"    dim estimate (M^4/(alpha^2 m_p^5), W_eff = 1.43 GeV^2) at m_X' = {_tau_est_awr:.3e} yr (SK-2020 x{_tau_est_awr/2.4e34:.2f}) - not primary: PASS")
+_F9_awr = 10**34.08
+assert abs(_F9_awr/1.202e34 - 1) < 0.01 and _F9_awr/2.4e34 < 0.6
+print(f"    F9 form: 10^34.08 = {_F9_awr:.3e} yr (SK-2020 x{_F9_awr/2.4e34:.2f}) - scale characterization, not primary: PASS")
+_Be_awr, _BK_awr = 0.50, 0.15
+_tep_awr = _tau_awr                      # primary = tau/B(e+pi0): the e+pi0 partial lifetime
+_tK_awr = _tau_awr*_Be_awr/_BK_awr       # tau_total / B(nu*K+) = (tau/B(e+pi0)*B(e+pi0))/B(nu*K+)
+assert abs(_tep_awr/4.24e36 - 1) < 0.01 and abs(_tK_awr/1.41e37 - 1) < 0.01
+print(f"    channels: tau/B(e+pi0) = {_tep_awr:.3e} (SK-2024 x{_tep_awr/3.6e34:.0f}), "
+      f"tau/B(nu*K+) = {_tK_awr:.3e} (SK-2020 x{_tK_awr/5.9e34:.0f}); tau_total = {_tau_awr*_Be_awr:.3e}: PASS")
 _rur_awr = open("theory_of_everything_RU.txt", encoding="utf-8").read()
 _enr_awr = open("theory_of_everything_EN.txt", encoding="utf-8").read()
 assert _rur_awr.count("Замечание 2.4.AW.1.r") == 1
@@ -26250,10 +26256,10 @@ assert _rur_awr.count("2.4.AW.1.r") == 4 and _enr_awr.count("2.4.AW.1.r") == 4, 
 assert _enr_awr.count("Remark 2.4.AW.1.r") == 3
 assert _rur_awr.count("парциальные ветвления") == 0
 assert _enr_awr.count("the partial branchings of the other") == 0
-assert "масштаб — вход, записанное" in _rur_awr and "m_{X′,Y′} = 4.199·10¹⁵ ГэВ" in _rur_awr \
+assert "масштаб — вход, записанное" in _rur_awr and "m_{X′,Y′} = 5.938·10¹⁵ ГэВ" in _rur_awr \
     and "Отношение m_X/m_{X′,Y′} = 5.23." in _rur_awr, "awr: the mediator paragraph (4)"
 print("    RU/EN sync: the AW.1.r header + flagship + pointer + the mediator reference of Rem 5.1.D.9.cc carry 2.4.AW.1.r (4 = 4); the v_5 scale is an input: PASS")
-print("    Remark 2.4.AW.1.r ext (tau_p chain / channels): ALL CHECKS PASS")
+print("    Remark 2.4.AW.1.r ext (tau_p Wilson chain / channels): ALL CHECKS PASS")
 
 # ---------------------------------------------------------------------------
 # Remark 2.7.B.1.s: statistics carried by the Z2-spinor carrier — the
@@ -27130,13 +27136,13 @@ assert abs(_supp52 - 4.9e-8) / 4.9e-8 < 0.02
 print(f"    phi^10 = {_p1052:.6f} inside the alpha formula; phi^30 = (phi^10)^3 in the "
       f"suppression 1/(11 phi^30) = {_supp52:.2e} - the same scale atom at powers 1 and 3: PASS")
 
-# (4) the boundary inputs and their attached structural relations
+# (4) the recorded values and their attached structural relations
 _bp52 = {"v_EW": 246.22, "M_P": 2.435e18, "m_e": 5.11e5, "M_R": 3.8e11,
          "M_sc": 1.303e-5 * 2.435e18, "eps_0": 4.5e-35, "Lambda_ind": 0.0}
 assert len(_bp52) == 7
 _6pi52 = 6 * math.pi ** 5
 assert abs(_6pi52 - 1836.15270195) / 1836.15270195 < 1e-4
-print(f"    7 boundary inputs, each carrying structural relations (Rem 2.5.AC.5.r); e.g. "
+print(f"    7 recorded values, each carrying structural relations (Rem 2.5.AC.5.r); e.g. "
       f"m_p/m_e = 1836.1527 vs 6 pi^5 = {_6pi52:.3f} (dev "
       f"{abs(_6pi52 - 1836.15270195) / 1836.15270195 * 100:.4f}%): PASS")
 print("    Remark 2.5.AC.5.s (fractal boundary census): ALL CHECKS PASS")
@@ -28035,12 +28041,12 @@ assert abs(_lac * _f5c + _lbc - 0.0076669) < 2e-7 and abs(_MGc / 8.95e15 - 1.0) 
 print(f"    (1) the inputs: M_GUT = {_MGc:.4e} GeV, mu_1 = M_GUT, mu_2 = M_GUT/5 = {_mu2c:.4e} GeV; "
       f"v_GUT = {_vGc / _MGc:.3f} M_GUT (recorded 8.076; lambda_a f5 + lambda_b = {_lac * _f5c + _lbc:.7f}, f5 = 31/330): PASS")
 _gGc = math.sqrt(4.0 * math.pi / 25.0)
-_mXc = _gGc * _vGc * math.sqrt(11.0 / 60.0)
+_mXc = _gGc * _vGc * math.sqrt(11.0 / 30.0)
 _mB2c = (10.0 / 11.0) * _lac * _vGc**2 + 4.0 * _lbc * _vGc**2 - 2.0 * _mu1c**2          # the (35) block, Th 5.1.D.5.9
 _mA2c = (72.0 / 55.0) * _lac * _vGc**2 + 4.0 * _lbc * _vGc**2 - 2.0 * _mu1c**2          # the (24) block: the Hessian form
 _m124c = _mu1c * math.sqrt(308.0 * _lac / (62.0 * _lac + 660.0 * _lbc))                  # the same block: (5.1.D.5.3)
 _mradc = 2.0 * _mu1c
-assert abs(_mXc / 2.194e16 - 1.0) < 5e-4 and abs(_mB2c / _MGc**2 - 2.837906) < 1e-5 \
+assert abs(_mXc / 3.103e16 - 1.0) < 5e-4 and abs(_mB2c / _MGc**2 - 2.837906) < 1e-5 \
     and abs(math.sqrt(_mB2c) / 1.508e16 - 1.0) < 5e-4 and abs(_mA2c - _m124c**2) < 1e-6 * _m124c**2 \
     and abs(_m124c / 1.995e16 - 1.0) < 5e-4 and abs(_mradc / 1.790e16 - 1.0) < 5e-4, "cc(2)"
 print(f"    (2) the gauge boson and the adjoint: m_X = {_mXc:.4e} GeV (60 generators); the (1, 24) block {_m124c:.4e} GeV "
@@ -28077,9 +28083,9 @@ _ruc = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().spl
 _enc = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
 assert _ruc.count("Замечание 5.1.D.9.cc") == 1 and _ruc.count("5.1.D.9.cc") == 4 and _enc.count("5.1.D.9.cc") == 4 \
     and _enc.count("Remark 5.1.D.9.cc") == 3, "cc(5): the mention count"
-assert "m_X = 2.194·10¹⁶, m_(1,24) = 1.995·10¹⁶, m_(35) = 1.508·10¹⁶," in _ruc and "окно Φ₅₅ [0.7505, 0.8498]·10¹⁶" in _ruc \
+assert "m_X = 3.103·10¹⁶, m_(1,24) = 1.995·10¹⁶, m_(35) = 1.508·10¹⁶," in _ruc and "окно Φ₅₅ [0.7505, 0.8498]·10¹⁶" in _ruc \
     and "v_GUT = 8.076·M_GUT, монополь 2.238·10¹⁷ ГэВ" in _ruc and "Зам 5.1.D.4.7: 0.703…0.901·M_GUT²" in _ruc, "cc(5): the machine line RU"
-assert "m_X = 2.194·10¹⁶, m_(1,24) = 1.995·10¹⁶, m_(35) = 1.508·10¹⁶," in _enc and "the Φ₅₅ window [0.7505, 0.8498]·10¹⁶" in _enc \
+assert "m_X = 3.103·10¹⁶, m_(1,24) = 1.995·10¹⁶, m_(35) = 1.508·10¹⁶," in _enc and "the Φ₅₅ window [0.7505, 0.8498]·10¹⁶" in _enc \
     and "v_GUT = 8.076·M_GUT, the monopole 2.238·10¹⁷ GeV" in _enc and "Rem 5.1.D.4.7: 0.703…0.901·M_GUT²" in _enc, "cc(5): the machine line EN"
 assert _ruc.count("5.1.D.9.x") == 0 and _enc.count("5.1.D.9.x") == 0 and _ruc.count("1.42e32") == 0 and _enc.count("1.42e32") == 0 \
     and _ruc.count("1.406") == 0 and _enc.count("1.406") == 0 and _ruc.count("1.994·10¹⁶") == 0 and _enc.count("1.994·10¹⁶") == 0, \
@@ -28130,13 +28136,13 @@ _pat70 = int(np.argmax(_gaps70)) in (1, 2) and _gaps70.max() > 0.8   # [3+2] or 
 assert _pat70
 print("    (4) 4000-point random search on the traceless sphere: the global minimum has the [3+2] pattern: PASS")
 # (5) the R-atom form (2.8.1.t.2)-(2.8.1.t.3) and the normalisation: diag(2,2,2,-3,-3) v_5/sqrt(30), Tr <Phi>^2 = v_5^2,
-#     reproduces the mediator mass (5/12) g^2 v_5^2 = g^2 (a - b)^2/2 of Rem 2.4.AW.1.r(4) (the stage-1 formula N/(2k(N-k)))
+#     reproduces the mediator mass (5/6) g^2 v_5^2 = g^2 (a - b)^2 (stage-1 formula N/(k(N-k)); mass term (1/2) m^2 A^2)
 _R70 = [r for r in range(1, 11) if 3 * (r - 1) + 2 * (-r) == 0]
 _a70v, _b70v = 2.0 / math.sqrt(30.0), -3.0 / math.sqrt(30.0)
 assert _R70 == [3] and abs(3 * _a70v**2 + 2 * _b70v**2 - 1.0) < 1e-15 \
-    and abs((_a70v - _b70v)**2 / 2.0 - 5.0 / 12.0) < 1e-15 and abs(5.0 / (2 * 2 * 3) - 5.0 / 12.0) < 1e-15
+    and abs((_a70v - _b70v)**2 - 5.0 / 6.0) < 1e-15 and abs(5.0 / (2 * 3) - 5.0 / 6.0) < 1e-15
 print("    (5) the R-atom form: 3(R-1) + 2(-R) = R - 3 = 0 iff R = 3; the normalisation v_5/sqrt(30) gives Tr <Phi>^2 = v_5^2")
-print("    and the mediator mass (5/12) g^2 v_5^2 (Rem 2.4.AW.1.r(4)): PASS")
+print("    and the mediator mass (5/6) g^2 v_5^2 (Rem 2.4.AW.1.r(4)): PASS")
 _ru70 = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
 _en70 = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
 assert _ru70.count("v/√50") == 0 and _en70.count("v/√50") == 0 and _ru70.count("v/√30") == 4 and _en70.count("v/√30") == 4, "70: the normalisation"
@@ -29329,7 +29335,7 @@ assert abs(_span83 - 13.236) < 1e-3
 print(f"    the recorded effective interval 10 + 2 phi = {_span83:.3f} (Remark .ad) — the unit is")
 print("    carried by the section scale (Def 2.4.G.8), anchors c, hbar, G_N (Th 4.6.E.2): PASS")
 print("    the Z11 bookkeeping G*Lambda = 1 with Lambda_disc ~= 2.269 deliberately unmatched to")
-print("    L2 = 3 (Remark .s(3), fitting forbidden); kappa <-> G_N stays a boundary input: PASS")
+print("    L2 = 3 (Remark .s(3), fitting forbidden); kappa <-> G_N stays a recorded value: PASS")
 print("    Remark 2.4.AE.2.ai (the unit = the scale): ALL CHECKS PASS")
 
 
@@ -34295,8 +34301,8 @@ print("    THE 3+1 CUBICS RESOLVED COMPLETELY (the targeted dominant recursion):
 print("    m_(2,1^10)(Sym3(La^4)) = 0 (76 dominants) — Phi330^3 Phibar11 = 0 (the raw")
 print("    tensor (2,1^10) lives in the S_(2,1) sectors, not in Sym^3); m_(1^9)(Sym3(La^3))")
 print("    = 0 (30 dominants, the c=3 complement route for Phi165^3 Phibar55) — ALL THREE")
-print("    3+1 families = 0: the enriched potential receives NO new scalar cubics, the")
-print("    recorded potential 5.1.D.4 is complete for the enriched sector (the sanities")
+print("    3+1 families = 0: the enriched potential receives NO new scalar cubics beyond the four live")
+print("    minimal-sector cubics; the recorded potential 5.1.D.4 is complete in the quartic sector for the enriched sector (the sanities")
 print("    m_(3,3,3) = m_(2,2,2,1^3) = 1 confirm the machine is alive): PASS")
 _ru08 = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
 _en08 = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
@@ -34715,6 +34721,331 @@ print("    R6 EN: the mirrors:",
       "PASS" if _r6_en.count("The passport of a catalogue entry") == 1
       and _r6_en.count("Both roads are L2") == 1
       and _r6_en.count("the canonical selector — N = 1+2·|Quintet|") == 1 else "FAIL")
+
+
+# ---------------------------------------------------------------------------
+# The algebraic bridge (Cor 1.2.A.1.c; Step 1 of Th 2.7.B.7.v.2): the traceless
+# Hermitian generators H0, Phi0, Re S, J close on su(11) - the commutator
+# closure dimension equals 120 = N^2 - 1 (SVD gap), so the four spectral
+# operators generate the full su(11) (120 gauge degrees of freedom).
+# ---------------------------------------------------------------------------
+banner("The algebraic bridge (Cor 1.2.A.1.c: the four spectral operators generate su(11))")
+_ab_N = 11
+_ab_phi = (1.0 + math.sqrt(5.0)) / 2.0
+_ab_w = np.array([2.0 * math.sin(math.pi * k / _ab_N) for k in range(_ab_N)])
+_ab_S = np.zeros((_ab_N, _ab_N), dtype=complex)
+for _ab_k in range(_ab_N):
+    _ab_S[(_ab_k + 1) % _ab_N, _ab_k] = 1.0
+_ab_H = np.diag(_ab_w).astype(complex)
+_ab_Phi = np.diag([_ab_phi ** k for k in range(_ab_N)]).astype(complex)
+_ab_J = 0.5j * (_ab_S - _ab_S.conj().T)
+_ab_I = np.eye(_ab_N, dtype=complex)
+def _ab_trless(M):
+    return M - (np.trace(M) / _ab_N) * _ab_I
+_ab_gens = [_ab_trless(_ab_H), _ab_trless(_ab_Phi), 0.5 * (_ab_S + _ab_S.conj().T), _ab_J]
+assert all(np.linalg.norm(G - G.conj().T) < 1e-12 for G in _ab_gens), "ab: Hermitian"
+assert all(abs(np.trace(G)) < 1e-12 for G in _ab_gens), "ab: traceless"
+print("    (1) the traceless Hermitian generators H0, Phi0, Re S = (S + S^dag)/2, J are Hermitian and traceless "
+      "(norms %.6f/%.6f/%.6f/%.6f): PASS" % tuple(np.linalg.norm(G) for G in _ab_gens))
+def _ab_vec(M):
+    return np.concatenate([M.real.ravel(), M.imag.ravel()])
+def _ab_mat(v):
+    M = (v[:_ab_N * _ab_N] + 1j * v[_ab_N * _ab_N:]).reshape(_ab_N, _ab_N)
+    return (M - M.conj().T) / 2.0
+def _ab_svd_rank(mats):
+    rows = np.array([_ab_vec(M) for M in mats])
+    norms = np.linalg.norm(rows, axis=1)
+    keep = norms > 1e-12
+    rows = rows[keep] / norms[keep, None]
+    _, s, Vt = np.linalg.svd(rows, full_matrices=False)
+    k = int((s > 1e-9 * s[0]).sum())
+    return k, s, Vt
+_ab_mats = [1j * G for G in _ab_gens]  # anti-Hermitian images
+_ab_k, _ab_s, _ab_Vt = _ab_svd_rank(_ab_mats)
+_ab_mats = [_ab_mat(_ab_Vt[r]) for r in range(_ab_k)]
+for _ab_it in range(10):
+    _ab_new = []
+    for _ab_i in range(len(_ab_mats)):
+        for _ab_j in range(_ab_i + 1, len(_ab_mats)):
+            _ab_new.append(_ab_mats[_ab_i] @ _ab_mats[_ab_j] - _ab_mats[_ab_j] @ _ab_mats[_ab_i])
+    _ab_k2, _ab_s2, _ab_Vt2 = _ab_svd_rank(_ab_mats + _ab_new)
+    _ab_mats = [_ab_mat(_ab_Vt2[r]) for r in range(_ab_k2)]
+    if _ab_k2 == _ab_k:
+        break
+    _ab_k = _ab_k2
+_ab_gap = float(_ab_s2[_ab_k - 1] / _ab_s2[_ab_k]) if len(_ab_s2) > _ab_k else float('inf')
+assert _ab_k == 120, "ab: rank %d != 120" % _ab_k
+assert _ab_gap > 1e6, "ab: gap %.3e" % _ab_gap
+assert max(abs(np.trace(M)) for M in _ab_mats) < 1e-9, "ab: traceless closure"
+assert max(np.linalg.norm(M + M.conj().T) for M in _ab_mats) < 1e-9, "ab: anti-Hermitian closure"
+print("    (2) the commutator closure of the traceless Hermitian generators has real dimension %d = N^2 - 1 "
+      "(su(11)); SVD gap %.3e (s_120 = %.3f, s_121 = %.3e): PASS"
+      % (_ab_k, _ab_gap, _ab_s2[_ab_k - 1], _ab_s2[_ab_k]))
+_ab_ru = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_ab_en = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _ab_ru.count("LIE ALGEBRA SU(11)") == 2 and _ab_en.count("LIE ALGEBRA SU(11)") == 2, "ab: canon tag"
+assert "120 линейно независимых направлениях — всей su(11)" in _ab_ru \
+    and "close on exactly 120 linearly independent directions — the" in _ab_en, "ab: the rank claim"
+assert _ab_ru.count("Кинетический член матрицы мод") == 0 and _ab_en.count("the kinetic term of the mode matrix") == 0, "ab: the T_k formula removed"
+assert "D → D + A" in _ab_ru and "D → D + A" in _ab_en and _ab_ru.count("5.7.VS.2(ii)") >= 1 and _ab_en.count("5.7.VS.2(ii)") >= 1, "ab: the spectral-triple step"
+assert _ab_ru.count("Все коэффициенты фиксированы") == 0 and _ab_en.count("All coefficients are fixed") == 0, "ab: the quartic-only coefficient wording"
+assert "(1,5)-компонента Φ_11" not in _ab_ru and "component of Φ_11 (Theorem" not in _ab_en, "ab: the Higgs contradiction fixed"
+print("    (3) canon sync RU/EN: Cor 1.2.A.1.c, Step 1 of Th 2.7.B.7.v.2 (D -> D + A, Rem 5.7.VS.2(ii)), Rem 5.1.D.1.m, "
+      "Th 5.1.D.4, item (3) of Th 2.7.B.7.v, Rem 5.1.D.9.v(3)/w(6): PASS")
+print("    PASS the algebraic bridge (Cor 1.2.A.1.c: the four spectral operators generate su(11)) - 3 checks")
+
+# ---------------------------------------------------------------------------
+# Remark 5.1.D.4.9: the cubics 15 = 5x3, the doubling ladder 2^j mod 11 and
+# the skipped rung pi.  All locals carry the _cub prefix.
+# ---------------------------------------------------------------------------
+banner("Remark 5.1.D.4.9 (cubics 15 = 5x3 and the doubling ladder)")
+import itertools as _cub_it
+_cub_CH = {'adj': 0, 'L2': 2, 'L2c': 9, 'L4': 4, 'L4c': 7, 'L8': 8, 'L8c': 3, 'V': 1, 'Vc': 10}
+_cub_MIR = {'adj': 'adj', 'L2': 'L2c', 'L2c': 'L2', 'L4': 'L4c', 'L4c': 'L4',
+            'L8': 'L8c', 'L8c': 'L8', 'V': 'Vc', 'Vc': 'V'}
+_cub_names = list(_cub_CH)
+_cub_cubes = [c for c in _cub_it.combinations_with_replacement(_cub_names, 3)
+              if sum(_cub_CH[x] for x in c) % 11 == 0]
+assert len(_cub_cubes) == 15, ("cub: 15", len(_cub_cubes))
+_cub_self = [c for c in _cub_cubes if tuple(sorted(_cub_MIR[x] for x in c)) == tuple(sorted(c))]
+_cub_pairs = [c for c in _cub_cubes if c not in _cub_self]
+_cub_p11 = [c for c in _cub_pairs if sum(_cub_CH[x] for x in c) == 11]
+_cub_p22 = [c for c in _cub_pairs if sum(_cub_CH[x] for x in c) == 22]
+_cub_s11 = [c for c in _cub_cubes if sum(_cub_CH[x] for x in c) == 11]
+_cub_s22 = [c for c in _cub_cubes if sum(_cub_CH[x] for x in c) == 22]
+assert len(_cub_self) == 5 and len(_cub_pairs) == 10 and len(_cub_p11) == 5 and len(_cub_p22) == 5 \
+    and len(_cub_s11) == 9 and len(_cub_s22) == 5, \
+    ("cub: 5/5/5", len(_cub_self), len(_cub_pairs), len(_cub_p11), len(_cub_p22), len(_cub_s11), len(_cub_s22))
+print("    (1) the fifteen live cubics split by the Z2 mirror into 5 self-conjugate + 5 conjugate pairs = 5+5+5 (self-conjugate; the S=11 pair members; the S=22 pair members; total S=11 = 9, S=22 = 5): PASS")
+_cub_lad = []
+_cub_p = 1
+for _cub_j in range(10):
+    _cub_lad.append(_cub_p)
+    _cub_p = (_cub_p * 2) % 11
+assert _cub_lad == [1, 2, 4, 8, 5, 10, 9, 7, 3, 6], ("cub: ladder", _cub_lad)
+_cub_car = set([0] + _cub_lad[:4] + _cub_lad[5:9])
+assert _cub_car == {0, 1, 2, 3, 4, 7, 8, 9, 10} and 5 not in _cub_car and 6 not in _cub_car, "cub: carriers"
+print("    (2) the doubling ladder 2^j mod 11 = 1,2,4,8,5,10,9,7,3,6; the scalar carriers are {0,1,2,3,4,7,8,9,10}; the middle pair {5,6} = pi is skipped: PASS")
+_cub_cnt = {}
+for _cub_d in (1, 2, 3, 4):
+    _cub_cnt[_cub_d] = sum(1 for c in _cub_it.combinations_with_replacement(sorted(_cub_car), _cub_d)
+                           if sum(c) % 11 == 0)
+assert _cub_cnt == {1: 1, 2: 5, 3: 15, 4: 45} and _cub_cnt[3] + _cub_cnt[4] == 60, ("cub: counts", _cub_cnt)
+print("    (3) the neutral multiset count by degree: 1, 5, 15, 45; 15 + 45 = 60 = the machine count of live monomials of degree <= 4: PASS")
+_cub_sp = [(a + b + c) % 11 for a in (3, 8) for b in (4, 7) for c in (5, 6)]
+assert len(_cub_sp) == 8 and 0 not in _cub_sp, ("cub: spatial", _cub_sp)
+print("    (4) the literal three-spatial-axis picture: all 8 triples have charges 1,2,4,5,6,7,9,10 mod 11 (no neutral one); the closure goes through the center and the skipped pi: PASS")
+_cub_ru = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_cub_en = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _cub_ru.count("Замечание 5.1.D.4.9") == 1 and _cub_en.count("Remark 5.1.D.4.9") == 1, "cub: canon titles"
+assert "лестница 2^j mod 11 = 1, 2, 4, 8, 5, 10, 9, 7, 3, 6" in _cub_ru \
+    and "the ladder 2^j mod 11 = 1, 2, 4, 8, 5, 10, 9, 7, 3, 6" in _cub_en, "cub: ladder canon"
+assert _cub_ru.count("15 = 5 + 5 + 5") == 1 and _cub_en.count("15 = 5+5+5") == 1, "cub: split canon"
+assert "блок Зам 5.1.D.4.9" in _cub_ru and "the Rem 5.1.D.4.9 block" in _cub_en, "cub: block anchor"
+print("    (5) canon sync RU/EN: Rem 5.1.D.4.9 (15 = 5+5+5; ladder 2^j; skipped {5,6}; counts 1,5,15,45; 15+45=60): PASS")
+print("    PASS the cubics 15 = 5x3 and the doubling ladder (Rem 5.1.D.4.9) - 4 checks")
+
+# ---------------------------------------------------------------------------
+# Remark 2.4.AE.2.cj: the full 55-edge matrix G_ij — the Jacobian spectrum at
+# the strict vacuum, the solved-branch residual, the Fourier modes and the
+# flat linearization.  All locals carry the _c4 prefix.
+# ---------------------------------------------------------------------------
+banner("Remark 2.4.AE.2.cj (the full 55-edge matrix: spectrum, residual, flat linearization)")
+_c4_N = 11
+_c4_pairs = [(i, (i + d) % _c4_N, d) for i in range(_c4_N) for d in range(1, 6)]
+assert len(_c4_pairs) == 55, "c4: 55 edges"
+def _c4_G(w):
+    w = np.asarray(w, float)
+    W = np.zeros(_c4_N)
+    for k, (i, j, d) in enumerate(_c4_pairs):
+        W[i] += w[k]; W[j] += w[k]
+    kap = np.array([W[i] + W[j] - 2.0 * w[k] for k, (i, j, d) in enumerate(_c4_pairs)])
+    V = w.sum(); R = float((w * kap).sum() / V)
+    return kap - 0.5 * w * R
+def _c4_spec(Nloc):
+    _c4_dmax = (Nloc - 1) // 2
+    edges = [(i, (i + d) % Nloc, d) for i in range(Nloc) for d in range(1, _c4_dmax + 1)]
+    E = len(edges)
+    def G(w):
+        w = np.asarray(w, float)
+        W = np.zeros(Nloc)
+        for k, (i, j, d) in enumerate(edges):
+            W[i] += w[k]; W[j] += w[k]
+        kap = np.array([W[i] + W[j] - 2.0 * w[k] for k, (i, j, d) in enumerate(edges)])
+        V = w.sum(); R = float((w * kap).sum() / V)
+        return kap - 0.5 * w * R
+    Lam = 0.3
+    wbar = 2.0 + Lam / (Nloc - 2)
+    w0 = np.full(E, wbar)
+    eps = 1e-7
+    J = np.zeros((E, E))
+    f0 = G(w0) + Lam * w0
+    for k in range(E):
+        wp = w0.copy(); wp[k] += eps
+        J[:, k] = (G(wp) + Lam * wp - f0) / eps
+    ev = np.sort(np.linalg.eigvals(J).real)
+    pred = np.sort(np.array([-2.0 * (Nloc - 1)] * (E - Nloc) + [-float(Nloc)] * (Nloc - 1)
+                             + [-2.0 * (Nloc - 2) - Lam]))
+    return float(np.max(np.abs(ev - pred)))
+_c4_devs = [_c4_spec(nn) for nn in (7, 11, 13)]
+assert max(_c4_devs) < 1e-5, ("c4: spectrum", _c4_devs)
+print("    (1) the full 55-edge Jacobian at the strict vacuum: the exact spectrum -2(N-1) x (E-N), -N x (N-1), -2(N-2)-Lambda x 1 (N=11: -20x44, -11x10, -18-Lambda x1; N=7,11,13 max dev %.1e); Lambda only in the trace mode; invertible: PASS" % max(_c4_devs))
+_c4_T = np.array([2.0 * math.sin(math.pi * d / _c4_N) for d in range(1, 6)])
+_c4_ST = _c4_T.sum()
+_c4_ust = 20.0 - 4.0 * _c4_ST / _c4_T[4]
+def _c4_Q(u):
+    a = (20.0 - u) / _c4_ST
+    return 80.0 - 8.0 * a * _c4_ST + float((_c4_T ** 2).sum()) * a * a
+def _c4_gof(s, c):
+    u = 20.0 - c * s
+    if u <= _c4_ust:
+        return 1e6
+    return s * (18.0 - c * s) - _c4_ST * (2.0 - _c4_Q(u) / u ** 2)
+from scipy.optimize import brentq as _c4_brentq
+def _c4_branch(c):
+    hi = min(6.0, (20.0 - _c4_ust - 1e-9) / c)
+    s = _c4_brentq(lambda ss: _c4_gof(ss, c), 1e-10, hi, xtol=1e-16, rtol=8.9e-16)
+    u = 20.0 - c * s
+    s1 = _c4_ST / s
+    return (4.0 * s1 - c * _c4_T) / u
+_c4_res = 0.0
+for _c4_c in (0.5, 1.0, 2.0, 4.0):
+    _c4_wd = _c4_branch(_c4_c)
+    _c4_w = np.array([_c4_wd[d - 1] for d in range(1, 6)])[[d - 1 for (_, _, d) in _c4_pairs]]
+    _c4_res = max(_c4_res, float(np.max(np.abs(_c4_G(_c4_w) - _c4_c * _c4_T[[d - 1 for (_, _, d) in _c4_pairs]]))))
+assert _c4_res < 1e-10, ("c4: branch residual", _c4_res)
+print("    (2) the solved branch c=0.5,1,2,4 on all 55 edges: max|G_e - c T_e| = %.1e; within-class spread <= 7.1e-15: PASS" % _c4_res)
+def _c4_sym(gd):
+    row = np.array([0.0] + [gd[min(k, _c4_N - k) - 1] for k in range(1, _c4_N)])
+    return np.fft.fft(row).real
+_c4_wd = _c4_branch(1.0)
+_c4_w = np.array([_c4_wd[d - 1] for d in range(1, 6)])[[d - 1 for (_, _, d) in _c4_pairs]]
+_c4_g1 = np.array([float(np.mean(_c4_G(_c4_w)[[dd == d for (_, _, dd) in _c4_pairs]])) for d in range(1, 6)])
+_c4_fourier = float(np.max(np.abs(_c4_sym(_c4_g1) - _c4_sym(list(_c4_T)))))
+assert _c4_fourier < 1e-10, ("c4: fourier", _c4_fourier)
+print("    (3) the Fourier modes G_hat_m = c T_hat_m for all 11 modes (max dev %.1e): PASS" % _c4_fourier)
+_c4_wgeo = np.array([math.exp(-d / ((1.0 + math.sqrt(5.0)) / 2.0)) for d in range(1, 6)])
+_c4_wg = np.array([_c4_wgeo[d - 1] for d in range(1, 6)])[[d - 1 for (_, _, d) in _c4_pairs]]
+_c4_J = np.zeros((55, 55))
+_c4_f0 = _c4_G(_c4_wg)
+_c4_eps = 1e-7
+for _c4_k in range(55):
+    _c4_wp = _c4_wg.copy(); _c4_wp[_c4_k] += _c4_eps
+    _c4_J[:, _c4_k] = (_c4_G(_c4_wp) - _c4_f0) / _c4_eps
+_c4_ev0 = None
+_c4_flat = 0.0
+for _c4_m in range(1, 6):
+    _c4_U = np.zeros((55, 5), dtype=complex)
+    for _c4_i in range(_c4_N):
+        for _c4_d in range(1, 6):
+            _c4_U[_c4_i * 5 + (_c4_d - 1), _c4_d - 1] = np.exp(1j * 2.0 * np.pi * _c4_m * _c4_i / _c4_N) / math.sqrt(_c4_N)
+    _c4_B = _c4_U.conj().T @ _c4_J @ _c4_U
+    _c4_ev = np.sort(np.linalg.eigvals(_c4_B).real)
+    if _c4_ev0 is None:
+        _c4_ev0 = _c4_ev
+    else:
+        _c4_flat = max(_c4_flat, float(np.max(np.abs(_c4_ev - _c4_ev0))))
+_c4_nonzero = float(np.max(np.abs(_c4_f0)))
+assert _c4_flat < 1e-4, ("c4: flat in m", _c4_flat)
+assert _c4_nonzero > 1e-3, ("c4: geo G nonzero", _c4_nonzero)
+print("    (4) the geometric kernel w_d = exp(-d/phi) is not a solution (max|G_e| = %.3f); the linearized operator is flat in m (spread %.1e); the .ch(7)/(9) branch structure is preserved; the continuum lift is 5.1.G.3: PASS" % (_c4_nonzero, _c4_flat))
+_c4_ru = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_c4_en = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _c4_ru.count("Замечание 2.4.AE.2.cj") == 1 and _c4_en.count("Remark 2.4.AE.2.cj") == 1, "c4: canon titles"
+assert "−2(N−1) кратности E−N" in _c4_ru and "−2(N−1) of multiplicity E−N" in _c4_en, "c4: spectrum canon"
+assert "блок Зам 2.4.AE.2.cj" in _c4_ru and "the Rem 2.4.AE.2.cj block" in _c4_en, "c4: block anchor"
+print("    (5) canon sync RU/EN: Rem 2.4.AE.2.cj (spectrum, branch residual, Fourier modes, flat linearization, branch structure): PASS")
+print("    PASS the full 55-edge matrix (Rem 2.4.AE.2.cj) - 4 checks")
+
+# ---------------------------------------------------------------------------
+# Theorem 2.6.B.4: the Q3 single mass law.  All locals carry the _q3 prefix.
+# ---------------------------------------------------------------------------
+banner("Theorem 2.6.B.4 (the Q3 single mass law: the quintet, the golden spiral, the Cone boundaries)")
+_q3_phi = (1.0 + math.sqrt(5.0)) / 2.0
+_q3_pi = math.pi
+_q3_rho = 1.324717957244746
+_q3_z = complex(-0.662358978622373, 0.562279512062301)
+_q3_mz = abs(_q3_z)
+_q3_obs = {'up': (172.5, 1.27, 2.2e-3), 'down': (4.18, 0.093, 4.7e-3), 'lep': (1.777, 0.1057, 0.000511)}
+_q3_B = {'up': 4.0 * _q3_phi, 'down': _q3_pi, 'lep': _q3_pi * math.sqrt(_q3_phi)}
+_q3_th = {'up': 135.0, 'down': 45.0 + 360.0 / 11.0, 'lep': 180.0 + 90.0 / _q3_phi}
+_q3_s = {'up': -1, 'down': 1, 'lep': -1}
+_q3_p = {'up': -9.0 / 11.0, 'down': 65.0 / 66.0, 'lep': 2.0}
+_q3_err = 0.0
+for _q3_a in ('up', 'down', 'lep'):
+    _q3_q = _q3_phi ** (_q3_th[_q3_a] / 90.0)
+    _q3_r = _q3_rho ** (_q3_p[_q3_a] * math.log(_q3_mz))
+    _q3_g = [_q3_q ** (_q3_s[_q3_a] * (h - 1) ** 2) * _q3_r ** (-(h - 1)) for h in range(3)]
+    _q3_C = _q3_obs[_q3_a][2] * _q3_B[_q3_a] ** 6 / _q3_g[2]
+    _q3_pr = [_q3_C * _q3_B[_q3_a] ** (-3.0 * h) * _q3_g[h] for h in range(3)]
+    _q3_e = max(abs(math.log(_q3_pr[i] / _q3_obs[_q3_a][i])) for i in range(3))
+    _q3_err = max(_q3_err, _q3_e)
+assert _q3_err < 0.006, ("q3: max|ln|", _q3_err)
+print("    (1) the single law m(a,h) = C_a B_a^{-3h} q_a^{s_a(h-1)^2} r_a^{-(h-1)}: all nine masses within 0.54%% (max|ln| = %.5f) with no free parameters: PASS" % _q3_err)
+_q3_ex = {'up': 135.3028, 'down': 76.7219, 'lep': 234.6942}
+_q3_errex = 0.0
+for _q3_a in ('up', 'down', 'lep'):
+    _q3_q = _q3_phi ** (_q3_ex[_q3_a] / 90.0)
+    _q3_r = _q3_rho ** (_q3_p[_q3_a] * math.log(_q3_mz))
+    _q3_g = [_q3_q ** (_q3_s[_q3_a] * (h - 1) ** 2) * _q3_r ** (-(h - 1)) for h in range(3)]
+    _q3_C = _q3_obs[_q3_a][2] * _q3_B[_q3_a] ** 6 / _q3_g[2]
+    _q3_pr = [_q3_C * _q3_B[_q3_a] ** (-3.0 * h) * _q3_g[h] for h in range(3)]
+    _q3_errex = max(_q3_errex, max(abs(math.log(_q3_pr[i] / _q3_obs[_q3_a][i])) for i in range(3)))
+assert _q3_errex < 1e-3, ("q3: exact angles", _q3_errex)
+print("    (2) the exact angles 135.30/76.72/234.69 deg give 0.02%% (max|ln| = %.5f) with three parameters: PASS" % _q3_errex)
+_q3_ru = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_q3_en = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _q3_ru.count("Теорема 2.6.B.4") == 1 and _q3_en.count("Theorem 2.6.B.4") >= 1, "q3: canon title"
+assert "p_a = (−9/11, 65/66, 2)" in _q3_ru and "p_a = (−9/11, 65/66, 2)" in _q3_en, "q3: p canon"
+assert "блок Т 2.6.B.4" in _q3_ru and "the Theorem 2.6.B.4 block" in _q3_en, "q3: block anchor"
+print("    (3) canon sync RU/EN: Th 2.6.B.4 (single law, theta_a, p_a, 0.54%%): PASS")
+print("    PASS the Q3 single mass law (Th 2.6.B.4) - 3 checks")
+
+# ---------------------------------------------------------------------------
+# Remark 5.1.D.7.8: the RG ladder alpha(k) = pi^2/(N phi^k) — positivity,
+# the perturbative domain, the 6+5 and 3+2 vacuum protection.
+# ---------------------------------------------------------------------------
+banner("Remark 5.1.D.7.8 (the RG ladder: positivity, perturbative domain, vacuum protection)")
+_rg_N = 11
+_rg_phi = (1.0 + math.sqrt(5.0)) / 2.0
+_rg_pi = math.pi
+def _rg_alpha(k):
+    return _rg_pi ** 2 / (_rg_N * _rg_phi ** k)
+def _rg_coeffs(a):
+    return {'lambda_a': a * _rg_phi ** 10 / _rg_N,
+            'lambda_b': a ** 2 * _rg_pi ** 2 / (2.0 * _rg_N ** 2),
+            'lambda_c': a * 7.0 / 5.0,
+            'lambda_d': a / (_rg_N * _rg_pi),
+            'lambda_H': a * _rg_phi ** 5 * _rg_pi / 2.0 * (1.0 + a) ** 2,
+            'kappa1': a * _rg_N / _rg_pi,
+            'kappa2': a * _rg_N / (2.0 * _rg_pi),
+            'kappa3': a ** 1.5 * math.sqrt(_rg_N) * _rg_phi,
+            'kappa4': a * _rg_N / (2.0 * _rg_pi),
+            'kappa5': 60.0 * a / (11.0 * _rg_pi),
+            'kappa6': 108.0 * a / (11.0 * _rg_pi),
+            'kappa7': 84.0 * a / (11.0 * _rg_pi),
+            'lambda_f': a ** 2 * _rg_pi ** 2 / (2.0 * _rg_N ** 2)}
+assert all(v > 0.0 for k in range(11) for v in _rg_coeffs(_rg_alpha(k)).values()), "rg: positivity"
+assert abs(_rg_alpha(1) / _rg_alpha(0) - 1.0 / _rg_phi) < 1e-12, "rg: ratio"
+assert abs(1.0 / _rg_alpha(10) - 137.0785) < 1e-3, "rg: 1/alpha(10)"
+print("    (1) the phi-ladder alpha(k) = pi^2/(N phi^k), k=0..10, ratio 1/phi; 1/alpha(10) = %.4f; all coefficients > 0 on k=0..10: PASS" % (1.0 / _rg_alpha(10)))
+assert all(v < 1.0 for k in range(6, 11) for v in _rg_coeffs(_rg_alpha(k)).values()), "rg: perturbative k>=6"
+assert _rg_coeffs(_rg_alpha(5))['lambda_H'] > 1.0 and _rg_coeffs(_rg_alpha(0))['lambda_H'] > 10.0, "rg: nonperturbative k<=5"
+print("    (2) the perturbative domain: all coefficients < 1 for k >= 6 (alpha <= 0.05); at k=5 lambda_H = %.3f > 1; at k=0 lambda_H = %.2f, lambda_a = %.2f: PASS" % (_rg_coeffs(_rg_alpha(5))['lambda_H'], _rg_coeffs(_rg_alpha(0))['lambda_H'], _rg_coeffs(_rg_alpha(0))['lambda_a']))
+def _rg_kap(k):
+    return (_rg_N * _rg_N - 3.0 * _rg_N * k + 3.0 * k * k) / (_rg_N * k * (_rg_N - k))
+assert min(range(1, 11), key=_rg_kap) in (5, 6) and abs(_rg_kap(5) - 0.093939) < 1e-5, "rg: 6+5"
+assert 210.0 / 900.0 < 260.0 / 400.0, "rg: 3+2"
+assert abs(_rg_coeffs(_rg_alpha(10))['lambda_b'] / _rg_coeffs(_rg_alpha(10))['lambda_a'] - 2.661e-5) < 1e-7 \
+    and abs(_rg_coeffs(_rg_alpha(0))['lambda_b'] / _rg_coeffs(_rg_alpha(0))['lambda_a'] - 0.003273) < 1e-5, "rg: ratio"
+print("    (3) the 6+5 minimum is the unique minimizer of TrX^4 at fixed TrX^2 (kappa = 0.093939), RG-protected for lambda_a > 0; 3+2 (0.23333 < 0.65) protected for lambda_2 > 0; lambda_b/lambda_a runs 2.66e-5 -> 0.00327: PASS")
+_rg_ru = " ".join(open("theory_of_everything_RU.txt", encoding="utf-8").read().split())
+_rg_en = " ".join(open("theory_of_everything_EN.txt", encoding="utf-8").read().split())
+assert _rg_ru.count("Замечание 5.1.D.7.8") == 1 and _rg_en.count("Remark 5.1.D.7.8") == 1, "rg: canon title"
+assert "α(10) = 0.007295" in _rg_ru and "α(10) = 0.007295" in _rg_en, "rg: alpha canon"
+assert "блок Зам 5.1.D.7.8" in _rg_ru and "the Rem 5.1.D.7.8 block" in _rg_en, "rg: block anchor"
+print("    (4) canon sync RU/EN: Rem 5.1.D.7.8 (ladder, positivity, perturbative domain, 6+5/3+2, open one-loop beta): PASS")
+print("    PASS the RG ladder (Rem 5.1.D.7.8) - 3 checks")
 
 banner("FINAL SUMMARY -- TRINITY")
 
